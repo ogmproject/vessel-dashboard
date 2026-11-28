@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-11-28T22:30:56+00:00",
+  "generated_at": "2026-11-28T23:30:50+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - HONG TAI 656",
-        "code": "647S / 647S",
-        "atb": "27/11/2026 23:02",
-        "etd": "29/11/2026 07:00",
-        "verified": false
-      },
       {
         "name": "I3 - WAN HAI 327",
         "code": "S071 / N071",
@@ -211,6 +204,11 @@
     ],
     "movement": [
       {
+        "name": "HONG TAI 656",
+        "berth": "27/11/2026 23:02",
+        "dep": "29/11/2026 06:05"
+      },
+      {
         "name": "KMTC HAIPHONG",
         "berth": "27/11/2026 12:50",
         "dep": "28/11/2026 03:35",
@@ -244,7 +242,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
         "atb": "28/11/2026 20:00",
-        "etd": "29/11/2026 13:00"
+        "etd": "29/11/2026 16:00"
       },
       {
         "name": "CHENNAI VOYAGER",
@@ -253,17 +251,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MARINA ONE",
-        "code": "MAON005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "29/11/2026 16:00",
-        "etd": "30/11/2026 12:30",
-        "openstack": "24/11/2026 16:00",
-        "closeC": "29/11/2026 11:00"
-      },
       {
         "name": "KMTC HOCHIMINH",
         "code": "KMHO013",
@@ -276,6 +263,17 @@
         "closeC": "30/11/2026 08:30",
         "mmsi": "440147000",
         "imo": "9314923"
+      },
+      {
+        "name": "MARINA ONE",
+        "code": "MAON005",
+        "voyage": "0005S        / 0005N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "etb": "01/12/2026 03:00",
+        "etd": "01/12/2026 23:00",
+        "openstack": "24/11/2026 16:00",
+        "closeC": "29/11/2026 11:00"
       },
       {
         "name": "YUAN XIANG FEN JIN",
