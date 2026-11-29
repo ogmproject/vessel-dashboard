@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:30:42+00:00",
+  "generated_at": "2026-11-29T15:01:05+00:00",
   "tps": {
     "alongside": [
       {
@@ -299,6 +299,16 @@
         "etd": "03/12/2026 03:30",
         "openstack": "27/11/2026 16:00",
         "closeC": "01/12/2026 22:00"
+      },
+      {
+        "name": "COSCO HOUSTON",
+        "code": "COHO054",
+        "voyage": "145S         / 145N",
+        "type": "INTERNATIONAL",
+        "etb": "04/12/2026 08:00",
+        "etd": "05/12/2026 10:30",
+        "openstack": "29/11/2026 08:00",
+        "closeC": "04/12/2026 03:00"
       },
       {
         "name": "SURABAYA VOYAGER",
