@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-11-29T02:30:48+00:00",
+  "generated_at": "2026-11-29T03:01:04+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I2 - WANEN",
+        "code": "IDX020N / IDX030S",
+        "atb": "29/11/2026 09:40",
+        "etd": "30/11/2026 08:30",
+        "verified": false
+      },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "104S / 104N",
@@ -44,16 +51,6 @@
         "verified": false,
         "mmsi": "477401900",
         "imo": "9845738"
-      },
-      {
-        "name": "WANEN",
-        "code": "IDX020N / IDX030S",
-        "eta": "29/11/2026 03:00",
-        "etd": "30/11/2026 08:30",
-        "openstack": "21/11/2026 01:00",
-        "closeC": "25/11/2026 19:00",
-        "closeD": "25/11/2026 22:00",
-        "verified": false
       },
       {
         "name": "EVER OPTIMA",

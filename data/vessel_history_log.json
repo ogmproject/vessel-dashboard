@@ -3351,5 +3351,12 @@
     "arrival": "2026-11-28T20:00:00",
     "departure": null,
     "recorded_at": "2026-11-28T13:30:45.525722"
+  },
+  {
+    "vessel_name": "WANEN",
+    "terminal": "TPS",
+    "arrival": "2026-11-29T09:40:00",
+    "departure": null,
+    "recorded_at": "2026-11-29T03:01:04.741813"
   }
 ]
