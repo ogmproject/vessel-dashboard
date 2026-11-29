@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-29T17:30:57+00:00",
+  "generated_at": "2026-11-29T18:00:56+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER OPTIMA",
         "code": "0502-052S / 0502-052N",
         "atb": "29/11/2026 11:04",
-        "etd": "30/11/2026 12:00",
+        "etd": "30/11/2026 13:00",
         "verified": false
       },
       {
         "name": "I3 - SITC BATANGAS",
         "code": "2622S / 2623N",
         "atb": "29/11/2026 12:02",
-        "etd": "30/11/2026 11:00",
+        "etd": "30/11/2026 13:00",
         "verified": false
       },
       {
         "name": "I2 - WANEN",
         "code": "IDX020N / IDX030S",
         "atb": "29/11/2026 09:40",
-        "etd": "30/11/2026 13:00",
+        "etd": "30/11/2026 14:00",
         "verified": false
       },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "104S / 104N",
         "atb": "28/11/2026 07:20",
-        "etd": "30/11/2026 10:00",
+        "etd": "30/11/2026 12:00",
         "verified": false
       }
     ],
