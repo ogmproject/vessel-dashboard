@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T12:30:47+00:00",
+  "generated_at": "2026-11-29T14:00:53+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER OPTIMA",
         "code": "0502-052S / 0502-052N",
         "atb": "29/11/2026 11:04",
-        "etd": "30/11/2026 16:30",
+        "etd": "30/11/2026 18:30",
         "verified": false
       },
       {
@@ -221,22 +221,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "CHENNAI VOYAGER",
-        "code": "CHVO012",
-        "voyage": "2610S        / 2610N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "atb": "28/11/2026 20:00",
-        "etd": "29/11/2026 17:00"
-      },
-      {
-        "name": "CHENNAI VOYAGER",
-        "code": "CHVO012",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "KMTC HOCHIMINH",
@@ -327,7 +312,17 @@
         "closeC": "04/12/2026 07:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "CHENNAI VOYAGER",
+        "code": "CHVO012",
+        "voyage": "2610S        / 2610N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "atb": "28/11/2026 20:00",
+        "atd": "29/11/2026 19:07"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
