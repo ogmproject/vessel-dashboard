@@ -3300,8 +3300,8 @@
     "vessel_name": "CMA CGM POINTE DU PITON",
     "terminal": "TPS",
     "arrival": "2026-11-27T03:30:00",
-    "departure": null,
-    "recorded_at": "2026-11-26T21:00:56.640786"
+    "departure": "2026-11-29T07:23:00",
+    "recorded_at": "2026-11-29T01:01:02.262505"
   },
   {
     "vessel_name": "AS CAROLINA",

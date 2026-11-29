@@ -1,18 +1,11 @@
 {
-  "generated_at": "2026-11-29T00:30:54+00:00",
+  "generated_at": "2026-11-29T01:01:02+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I3 - WAN HAI 327",
         "code": "S071 / N071",
         "atb": "27/11/2026 23:20",
-        "etd": "29/11/2026 07:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - CMA CGM POINTE DU PITON",
-        "code": "KCS000S / KCS010N",
-        "atb": "27/11/2026 03:30",
         "etd": "29/11/2026 07:00",
         "verified": false
       },
@@ -203,6 +196,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "CMA CGM POINTE DU PITON",
+        "berth": "27/11/2026 03:30",
+        "dep": "29/11/2026 07:23"
+      },
       {
         "name": "HONG TAI 656",
         "berth": "27/11/2026 23:02",
