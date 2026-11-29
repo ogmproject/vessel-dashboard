@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:30:57+00:00",
+  "generated_at": "2026-11-29T17:00:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -201,21 +201,6 @@
         "dep": "28/11/2026 03:35",
         "mmsi": "538007503",
         "imo": "9793806"
-      },
-      {
-        "name": "MSC VAIGA III",
-        "berth": "26/11/2026 14:40",
-        "dep": "27/11/2026 22:05"
-      },
-      {
-        "name": "MSC WIND II",
-        "berth": "26/11/2026 19:15",
-        "dep": "27/11/2026 20:00"
-      },
-      {
-        "name": "WHUTTHI BHUM",
-        "berth": "26/11/2026 12:05",
-        "dep": "27/11/2026 10:28"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
