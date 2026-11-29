@@ -3328,8 +3328,8 @@
     "vessel_name": "WAN HAI 327",
     "terminal": "TPS",
     "arrival": "2026-11-27T23:20:00",
-    "departure": null,
-    "recorded_at": "2026-11-27T17:01:01.821943"
+    "departure": "2026-11-29T07:55:00",
+    "recorded_at": "2026-11-29T01:30:57.694887"
   },
   {
     "vessel_name": "ERASMUS JUSTICE",

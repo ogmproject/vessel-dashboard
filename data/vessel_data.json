@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-11-29T01:01:02+00:00",
+  "generated_at": "2026-11-29T01:30:57+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - WAN HAI 327",
-        "code": "S071 / N071",
-        "atb": "27/11/2026 23:20",
-        "etd": "29/11/2026 07:00",
-        "verified": false
-      },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "104S / 104N",
@@ -196,6 +189,13 @@
       }
     ],
     "movement": [
+      {
+        "name": "WAN HAI 327",
+        "berth": "27/11/2026 23:20",
+        "dep": "29/11/2026 07:55",
+        "mmsi": "563124300",
+        "imo": "9871490"
+      },
       {
         "name": "CMA CGM POINTE DU PITON",
         "berth": "27/11/2026 03:30",
