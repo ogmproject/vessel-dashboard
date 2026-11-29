@@ -3358,5 +3358,12 @@
     "arrival": "2026-11-29T09:40:00",
     "departure": null,
     "recorded_at": "2026-11-29T03:01:04.741813"
+  },
+  {
+    "vessel_name": "EVER OPTIMA",
+    "terminal": "TPS",
+    "arrival": "2026-11-29T11:04:00",
+    "departure": null,
+    "recorded_at": "2026-11-29T04:30:54.950378"
   }
 ]

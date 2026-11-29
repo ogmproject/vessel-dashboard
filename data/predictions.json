@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:01:00.421109",
+  "generated_at": "2026-11-29T04:30:54.950378",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -87,17 +87,6 @@
       "interval_stddev_days": 10.6,
       "avg_dwelling_hours": 24.9,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "EVER OPTIMA",
-      "terminal": "TPS",
-      "last_arrival": "2026-10-26T08:50:00",
-      "predicted_next_arrival": "2026-11-26T21:40:00",
-      "avg_interval_days": 31.5,
-      "interval_stddev_days": 1.2,
-      "avg_dwelling_hours": 14.2,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -946,6 +935,17 @@
       "avg_dwelling_hours": 30.7,
       "visits_recorded": 3,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "EVER OPTIMA",
+      "terminal": "TPS",
+      "last_arrival": "2026-11-29T11:04:00",
+      "predicted_next_arrival": "2026-12-31T20:22:00",
+      "avg_interval_days": 32.4,
+      "interval_stddev_days": 1.6,
+      "avg_dwelling_hours": 14.2,
+      "visits_recorded": 4,
+      "confidence": "high"
     },
     {
       "vessel_name": "KMTC HAIPHONG",
