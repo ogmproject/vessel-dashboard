@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:00:55.961973",
+  "generated_at": "2026-11-29T05:30:51.002631",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -165,17 +165,6 @@
       "avg_dwelling_hours": 32.4,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "SITC BATANGAS",
-      "terminal": "TPS",
-      "last_arrival": "2026-10-31T00:20:00",
-      "predicted_next_arrival": "2026-11-29T15:55:00",
-      "avg_interval_days": 29.6,
-      "interval_stddev_days": 3.6,
-      "avg_dwelling_hours": 22.6,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "EVER BEAMY",
@@ -912,6 +901,17 @@
       "interval_stddev_days": 0.1,
       "avg_dwelling_hours": 25.0,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "SITC BATANGAS",
+      "terminal": "TPS",
+      "last_arrival": "2026-11-29T12:02:00",
+      "predicted_next_arrival": "2026-12-29T02:19:20",
+      "avg_interval_days": 29.6,
+      "interval_stddev_days": 2.9,
+      "avg_dwelling_hours": 22.6,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {

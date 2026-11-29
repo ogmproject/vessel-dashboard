@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:00:55+00:00",
+  "generated_at": "2026-11-29T05:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "0502-052S / 0502-052N",
         "atb": "29/11/2026 11:04",
         "etd": "30/11/2026 00:30",
+        "verified": false
+      },
+      {
+        "name": "I3 - SITC BATANGAS",
+        "code": "2622S / 2623N",
+        "atb": "29/11/2026 12:02",
+        "etd": "29/11/2026 13:30",
         "verified": false
       },
       {
@@ -46,18 +53,6 @@
         "verified": false,
         "mmsi": "563169200",
         "imo": "9771664"
-      },
-      {
-        "name": "SITC BATANGAS",
-        "code": "2622S / 2623N",
-        "eta": "28/11/2026 22:00",
-        "etd": "29/11/2026 13:30",
-        "openstack": "23/11/2026 01:00",
-        "closeC": "27/11/2026 19:00",
-        "closeD": "27/11/2026 22:00",
-        "verified": false,
-        "mmsi": "477401900",
-        "imo": "9845738"
       },
       {
         "name": "EVER BLISS",
