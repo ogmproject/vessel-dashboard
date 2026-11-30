@@ -3342,8 +3342,8 @@
     "vessel_name": "SINAR SULAWESI",
     "terminal": "TPS",
     "arrival": "2026-11-28T07:20:00",
-    "departure": null,
-    "recorded_at": "2026-11-28T00:30:49.790379"
+    "departure": "2026-11-30T17:40:00",
+    "recorded_at": "2026-11-30T11:30:58.530455"
   },
   {
     "vessel_name": "CHENNAI VOYAGER",
@@ -3370,7 +3370,7 @@
     "vessel_name": "SITC BATANGAS",
     "terminal": "TPS",
     "arrival": "2026-11-29T12:02:00",
-    "departure": null,
-    "recorded_at": "2026-11-29T05:30:51.002631"
+    "departure": "2026-11-30T17:52:00",
+    "recorded_at": "2026-11-30T11:30:58.530455"
   }
 ]
