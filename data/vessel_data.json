@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-30T12:01:07+00:00",
+  "generated_at": "2026-11-30T12:30:58+00:00",
   "tps": {
-    "alongside": [],
+    "alongside": [
+      {
+        "name": "I2 - SEASPAN CALICANTO",
+        "code": "645S / 648N",
+        "atb": "30/11/2026 19:22",
+        "etd": "01/12/2026 23:00",
+        "verified": false
+      }
+    ],
     "schedule": [
       {
         "name": "HONG TAI 656",
@@ -39,7 +47,7 @@
         "name": "APL PUSAN",
         "code": "CS20S0S / CS20T0N",
         "eta": "30/11/2026 17:00",
-        "etd": "01/12/2026 23:00",
+        "etd": "01/12/2026 12:00",
         "openstack": "23/11/2026 01:00",
         "closeC": "27/11/2026 19:00",
         "closeD": "27/11/2026 22:00",
@@ -53,16 +61,6 @@
         "openstack": "24/11/2026 12:00",
         "closeC": "29/11/2026 06:00",
         "closeD": "29/11/2026 09:00",
-        "verified": false
-      },
-      {
-        "name": "SEASPAN CALICANTO",
-        "code": "645S / 648N",
-        "eta": "30/11/2026 19:00",
-        "etd": "01/12/2026 23:00",
-        "openstack": "23/11/2026 23:00",
-        "closeC": "28/11/2026 17:00",
-        "closeD": "28/11/2026 20:00",
         "verified": false
       },
       {
@@ -249,21 +247,27 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "KMTC HOCHIMINH",
         "code": "KMHO013",
         "voyage": "2611S        / 2611N",
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "30/11/2026 18:00",
+        "atb": "30/11/2026 18:58",
         "etd": "01/12/2026 13:00",
-        "openstack": "25/11/2026 18:00",
-        "closeC": "30/11/2026 19:15",
         "mmsi": "440147000",
         "imo": "9314923"
       },
+      {
+        "name": "KMTC HOCHIMINH",
+        "code": "KMHO013",
+        "type": "INTERNATIONAL",
+        "mmsi": "440147000",
+        "imo": "9314923"
+      }
+    ],
+    "schedule": [
       {
         "name": "MARINA ONE",
         "code": "MAON005",
@@ -350,17 +354,7 @@
         "closeC": "04/12/2026 07:00"
       }
     ],
-    "departed": [
-      {
-        "name": "CHENNAI VOYAGER",
-        "code": "CHVO012",
-        "voyage": "2610S        / 2610N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "atb": "28/11/2026 20:00",
-        "atd": "29/11/2026 19:07"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
