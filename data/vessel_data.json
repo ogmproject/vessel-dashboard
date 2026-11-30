@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T09:31:03+00:00",
+  "generated_at": "2026-11-30T10:01:03+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I3 - SITC BATANGAS",
         "code": "2622S / 2623N",
         "atb": "29/11/2026 12:02",
-        "etd": "30/11/2026 13:00",
+        "etd": "30/11/2026 17:00",
         "verified": false
       },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "104S / 104N",
         "atb": "28/11/2026 07:20",
-        "etd": "30/11/2026 14:00",
+        "etd": "30/11/2026 17:00",
         "verified": false
       }
     ],
