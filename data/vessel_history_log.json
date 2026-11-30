@@ -3386,5 +3386,12 @@
     "arrival": "2026-11-30T19:22:00",
     "departure": null,
     "recorded_at": "2026-11-30T12:30:58.770937"
+  },
+  {
+    "vessel_name": "APL PUSAN",
+    "terminal": "TPS",
+    "arrival": "2026-11-30T19:50:00",
+    "departure": null,
+    "recorded_at": "2026-11-30T13:30:57.832434"
   }
 ]

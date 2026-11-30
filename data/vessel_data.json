@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-11-30T13:01:07+00:00",
+  "generated_at": "2026-11-30T13:30:57+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - APL PUSAN",
+        "code": "CS20S0S / CS20T0N",
+        "atb": "30/11/2026 19:50",
+        "etd": "01/12/2026 12:00",
+        "verified": false
+      },
       {
         "name": "I2 - SEASPAN CALICANTO",
         "code": "645S / 648N",
@@ -42,16 +49,6 @@
         "verified": false,
         "mmsi": "563169200",
         "imo": "9771664"
-      },
-      {
-        "name": "APL PUSAN",
-        "code": "CS20S0S / CS20T0N",
-        "eta": "30/11/2026 17:00",
-        "etd": "01/12/2026 12:00",
-        "openstack": "23/11/2026 01:00",
-        "closeC": "27/11/2026 19:00",
-        "closeD": "27/11/2026 22:00",
-        "verified": false
       },
       {
         "name": "EVER BLISS",
@@ -255,7 +252,7 @@
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "30/11/2026 18:58",
-        "etd": "01/12/2026 13:00",
+        "etd": "01/12/2026 14:00",
         "mmsi": "440147000",
         "imo": "9314923"
       },
