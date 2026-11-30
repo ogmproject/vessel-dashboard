@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:01:05+00:00",
+  "generated_at": "2026-11-30T22:30:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -241,6 +241,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "MARINA ONE",
+        "code": "MAON005",
+        "voyage": "0005S        / 0005N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "atb": "01/12/2026 05:06",
+        "etd": "02/12/2026 01:00"
+      },
+      {
         "name": "KMTC HOCHIMINH",
         "code": "KMHO013",
         "voyage": "2611S        / 2611N",
@@ -252,6 +261,11 @@
         "imo": "9314923"
       },
       {
+        "name": "MARINA ONE",
+        "code": "MAON005",
+        "type": "INTERNATIONAL"
+      },
+      {
         "name": "0426",
         "code": "0426",
         "carrier": "PT. MENTARI MAS MULTIMODA",
@@ -260,17 +274,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MARINA ONE",
-        "code": "MAON005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "01/12/2026 03:00",
-        "etd": "02/12/2026 01:00",
-        "openstack": "24/11/2026 16:00",
-        "closeC": "29/11/2026 22:00"
-      },
       {
         "name": "YUAN XIANG FEN JIN",
         "code": "YUFJ001",
