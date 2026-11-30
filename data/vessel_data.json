@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:31:05+00:00",
+  "generated_at": "2026-11-30T17:30:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -234,13 +234,6 @@
         "name": "HONG TAI 656",
         "berth": "27/11/2026 23:02",
         "dep": "29/11/2026 06:05"
-      },
-      {
-        "name": "KMTC HAIPHONG",
-        "berth": "27/11/2026 12:50",
-        "dep": "28/11/2026 03:35",
-        "mmsi": "538007503",
-        "imo": "9793806"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
