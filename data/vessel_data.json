@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T18:31:00+00:00",
+  "generated_at": "2026-11-30T19:01:01+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS20S0S / CS20T0N",
         "atb": "30/11/2026 19:50",
-        "etd": "01/12/2026 13:00",
+        "etd": "01/12/2026 16:00",
         "verified": false
       },
       {
@@ -20,14 +20,14 @@
         "name": "I2 - SEASPAN CALICANTO",
         "code": "645S / 648N",
         "atb": "30/11/2026 19:22",
-        "etd": "01/12/2026 10:00",
+        "etd": "01/12/2026 12:00",
         "verified": false
       },
       {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
         "atb": "30/11/2026 21:41",
-        "etd": "01/12/2026 19:00",
+        "etd": "01/12/2026 20:00",
         "verified": false
       }
     ],
