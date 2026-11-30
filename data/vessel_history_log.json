@@ -3393,5 +3393,12 @@
     "arrival": "2026-11-30T19:50:00",
     "departure": null,
     "recorded_at": "2026-11-30T13:30:57.832434"
+  },
+  {
+    "vessel_name": "INTERASIA ENGAGE",
+    "terminal": "TPS",
+    "arrival": "2026-11-30T21:41:00",
+    "departure": null,
+    "recorded_at": "2026-11-30T15:01:02.594298"
   }
 ]

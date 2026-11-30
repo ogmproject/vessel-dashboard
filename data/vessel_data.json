@@ -1,19 +1,26 @@
 {
-  "generated_at": "2026-11-30T14:01:06+00:00",
+  "generated_at": "2026-11-30T15:01:02+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS20S0S / CS20T0N",
         "atb": "30/11/2026 19:50",
-        "etd": "01/12/2026 12:00",
+        "etd": "01/12/2026 16:00",
         "verified": false
       },
       {
         "name": "I2 - SEASPAN CALICANTO",
         "code": "645S / 648N",
         "atb": "30/11/2026 19:22",
-        "etd": "01/12/2026 13:00",
+        "etd": "02/12/2026 20:30",
+        "verified": false
+      },
+      {
+        "name": "I1 - INTERASIA ENGAGE",
+        "code": "S046 / N046",
+        "atb": "30/11/2026 21:41",
+        "etd": "01/12/2026 18:00",
         "verified": false
       }
     ],
@@ -37,18 +44,6 @@
         "closeC": "30/11/2026 10:00",
         "closeD": "30/11/2026 13:00",
         "verified": false
-      },
-      {
-        "name": "INTERASIA ENGAGE",
-        "code": "S046 / N046",
-        "eta": "30/11/2026 16:00",
-        "etd": "01/12/2026 23:00",
-        "openstack": "23/11/2026 14:00",
-        "closeC": "28/11/2026 08:00",
-        "closeD": "28/11/2026 11:00",
-        "verified": false,
-        "mmsi": "563169200",
-        "imo": "9771664"
       },
       {
         "name": "EVER BLISS",
