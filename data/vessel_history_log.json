@@ -3363,8 +3363,8 @@
     "vessel_name": "EVER OPTIMA",
     "terminal": "TPS",
     "arrival": "2026-11-29T11:04:00",
-    "departure": null,
-    "recorded_at": "2026-11-29T04:30:54.950378"
+    "departure": "2026-11-30T16:10:00",
+    "recorded_at": "2026-11-30T09:31:04.009877"
   },
   {
     "vessel_name": "SITC BATANGAS",
