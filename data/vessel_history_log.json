@@ -3356,8 +3356,8 @@
     "vessel_name": "WANEN",
     "terminal": "TPS",
     "arrival": "2026-11-29T09:40:00",
-    "departure": null,
-    "recorded_at": "2026-11-29T03:01:04.741813"
+    "departure": "2026-11-30T14:50:00",
+    "recorded_at": "2026-11-30T08:31:04.339202"
   },
   {
     "vessel_name": "EVER OPTIMA",
