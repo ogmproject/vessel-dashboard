@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-01T21:01:03+00:00",
+  "generated_at": "2026-12-01T22:01:05+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - MSC COLETTE III",
+        "code": "XF649R / XF649R",
+        "atb": "02/12/2026 04:52",
+        "etd": "03/12/2026 06:00",
+        "verified": false
+      },
       {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
@@ -22,20 +29,10 @@
         "verified": false
       },
       {
-        "name": "MSC COLETTE III",
-        "code": "XF649R / XF649R",
-        "eta": "02/12/2026 00:00",
-        "etd": "03/12/2026 02:00",
-        "openstack": "26/11/2026 16:00",
-        "closeC": "01/12/2026 10:00",
-        "closeD": "01/12/2026 13:00",
-        "verified": false
-      },
-      {
         "name": "HONG TAI 656",
         "code": "648N / 648N",
         "eta": "02/12/2026 02:00",
-        "etd": "03/12/2026 04:00",
+        "etd": "05/12/2026 04:00",
         "openstack": "25/11/2026 11:00",
         "closeC": "30/11/2026 05:00",
         "closeD": "30/11/2026 08:00",
@@ -245,7 +242,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "etb": "02/12/2026 04:00",
-        "etd": "03/12/2026 00:00",
+        "etd": "03/12/2026 04:00",
         "openstack": "27/11/2026 06:00",
         "closeC": "01/12/2026 22:00"
       },
@@ -258,7 +255,7 @@
         "etb": "02/12/2026 08:00",
         "etd": "03/12/2026 01:30",
         "openstack": "27/11/2026 08:00",
-        "closeC": "02/12/2026 02:00"
+        "closeC": "02/12/2026 08:00"
       },
       {
         "name": "XIN YANG PU",
@@ -268,7 +265,7 @@
         "etb": "02/12/2026 11:00",
         "etd": "03/12/2026 22:30",
         "openstack": "27/11/2026 11:00",
-        "closeC": "02/12/2026 03:00"
+        "closeC": "02/12/2026 08:00"
       },
       {
         "name": "YUAN XIANG FEN JIN",
