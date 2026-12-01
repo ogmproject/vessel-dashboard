@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:00:51+00:00",
+  "generated_at": "2026-12-01T13:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -17,6 +17,13 @@
         "verified": false
       },
       {
+        "name": "I2 - KOTA HIDAYAH",
+        "code": "2636S / 2636S",
+        "atb": "01/12/2026 19:35",
+        "etd": "02/12/2026 00:00",
+        "verified": false
+      },
+      {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
         "atb": "30/11/2026 21:41",
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "KOTA HIDAYAH",
-        "code": "2636S / 2636S",
-        "eta": "01/12/2026 18:00",
-        "etd": "02/12/2026 00:00",
-        "openstack": "26/11/2026 09:00",
-        "closeC": "01/12/2026 03:00",
-        "closeD": "01/12/2026 06:00",
-        "verified": false
-      },
       {
         "name": "EVER CONSIST",
         "code": "0563-072S / 0563-072N",
@@ -255,7 +252,7 @@
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
         "atb": "01/12/2026 05:06",
-        "etd": "02/12/2026 03:00"
+        "etd": "02/12/2026 00:00"
       },
       {
         "name": "6326",
