@@ -3435,5 +3435,12 @@
     "arrival": "2026-12-02T04:52:00",
     "departure": null,
     "recorded_at": "2026-12-01T22:01:05.927081"
+  },
+  {
+    "vessel_name": "EVER CONSIST",
+    "terminal": "TPS",
+    "arrival": "2026-12-02T05:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-01T23:30:50.448153"
   }
 ]
