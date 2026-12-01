@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T01:01:29+00:00",
+  "generated_at": "2026-12-01T01:30:53+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS20S0S / CS20T0N",
         "atb": "30/11/2026 19:50",
-        "etd": "01/12/2026 16:00",
+        "etd": "01/12/2026 17:00",
         "verified": false
       },
       {
         "name": "I3 - EVER BLISS",
         "code": "1216-117B / 1216-117B",
         "atb": "30/11/2026 22:50",
-        "etd": "02/12/2026 14:00",
+        "etd": "01/12/2026 17:00",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
         "atb": "30/11/2026 21:41",
-        "etd": "01/12/2026 20:00",
+        "etd": "02/12/2026 00:00",
         "verified": false
       }
     ],
