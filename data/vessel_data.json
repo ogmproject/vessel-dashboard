@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:01:07+00:00",
+  "generated_at": "2026-12-01T11:30:46+00:00",
   "tps": {
     "alongside": [
       {
@@ -349,6 +349,17 @@
         "etd": "07/12/2026 10:30",
         "openstack": "01/12/2026 16:00",
         "closeC": "06/12/2026 00:00"
+      },
+      {
+        "name": "HAPPY LUCKY",
+        "code": "HAKY013",
+        "voyage": "2646S        / 2646N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. FORECASTLE INDONESIA",
+        "etb": "08/12/2026 02:00",
+        "etd": "09/12/2026 02:00",
+        "openstack": "03/12/2026 02:00",
+        "closeC": "07/12/2026 21:00"
       }
     ],
     "departed": [
