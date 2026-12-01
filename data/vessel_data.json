@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:01:00+00:00",
+  "generated_at": "2026-12-01T17:30:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,14 +20,14 @@
         "name": "I2 - KOTA HIDAYAH",
         "code": "2636S / 2636S",
         "atb": "01/12/2026 19:35",
-        "etd": "02/12/2026 00:00",
+        "etd": "02/12/2026 03:00",
         "verified": false
       },
       {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
         "atb": "30/11/2026 21:41",
-        "etd": "02/12/2026 02:00",
+        "etd": "02/12/2026 06:00",
         "verified": false
       }
     ],
