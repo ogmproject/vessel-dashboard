@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:01:00+00:00",
+  "generated_at": "2026-12-01T02:31:05+00:00",
   "tps": {
     "alongside": [
       {
@@ -261,8 +261,10 @@
         "imo": "9314923"
       },
       {
-        "name": "MARINA ONE",
-        "code": "MAON005",
+        "name": "6326",
+        "code": "6326",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "MARINA ONE / MAON005",
         "type": "INTERNATIONAL"
       },
       {
