@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:31:01.272084",
+  "generated_at": "2026-12-01T19:00:58.538228",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -750,17 +750,6 @@
       "confidence": "medium"
     },
     {
-      "vessel_name": "MERATUS KAIMANA",
-      "terminal": "TL",
-      "last_arrival": "2026-11-22T07:45:00",
-      "predicted_next_arrival": "2026-12-23T09:37:20",
-      "avg_interval_days": 31.1,
-      "interval_stddev_days": 15.5,
-      "avg_dwelling_hours": 30.8,
-      "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
       "vessel_name": "KMTC SHIMIZU",
       "terminal": "TL",
       "last_arrival": "2026-11-20T05:50:00",
@@ -835,6 +824,17 @@
       "interval_stddev_days": 3.6,
       "avg_dwelling_hours": 22.7,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MERATUS KAIMANA",
+      "terminal": "TL",
+      "last_arrival": "2026-12-02T01:33:00",
+      "predicted_next_arrival": "2026-12-27T19:24:15",
+      "avg_interval_days": 25.7,
+      "interval_stddev_days": 16.3,
+      "avg_dwelling_hours": 30.8,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {

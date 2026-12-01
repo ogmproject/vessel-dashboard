@@ -3421,5 +3421,12 @@
     "arrival": "2026-12-01T19:35:00",
     "departure": null,
     "recorded_at": "2026-12-01T13:01:01.038756"
+  },
+  {
+    "vessel_name": "MERATUS KAIMANA",
+    "terminal": "TL",
+    "arrival": "2026-12-02T01:33:00",
+    "departure": null,
+    "recorded_at": "2026-12-01T19:00:58.538228"
   }
 ]
