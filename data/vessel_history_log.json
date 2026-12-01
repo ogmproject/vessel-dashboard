@@ -3377,8 +3377,8 @@
     "vessel_name": "KMTC HOCHIMINH",
     "terminal": "TL",
     "arrival": "2026-11-30T18:58:00",
-    "departure": null,
-    "recorded_at": "2026-11-30T12:30:58.770937"
+    "departure": "2026-12-01T14:19:00",
+    "recorded_at": "2026-12-01T07:30:57.417673"
   },
   {
     "vessel_name": "SEASPAN CALICANTO",

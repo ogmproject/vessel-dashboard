@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:31:01+00:00",
+  "generated_at": "2026-12-01T07:30:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -250,28 +250,10 @@
         "etd": "02/12/2026 01:00"
       },
       {
-        "name": "KMTC HOCHIMINH",
-        "code": "KMHO013",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "30/11/2026 18:58",
-        "etd": "01/12/2026 14:00",
-        "mmsi": "440147000",
-        "imo": "9314923"
-      },
-      {
         "name": "6326",
         "code": "6326",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "MARINA ONE / MAON005",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "0426",
-        "code": "0426",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "KMTC HOCHIMINH / KMHO013",
         "type": "INTERNATIONAL"
       }
     ],
@@ -351,7 +333,19 @@
         "closeC": "04/12/2026 07:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "KMTC HOCHIMINH",
+        "code": "KMHO013",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "30/11/2026 18:58",
+        "atd": "01/12/2026 14:19",
+        "mmsi": "440147000",
+        "imo": "9314923"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
