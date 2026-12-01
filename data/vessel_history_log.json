@@ -3391,8 +3391,8 @@
     "vessel_name": "APL PUSAN",
     "terminal": "TPS",
     "arrival": "2026-11-30T19:50:00",
-    "departure": null,
-    "recorded_at": "2026-11-30T13:30:57.832434"
+    "departure": "2026-12-02T00:25:00",
+    "recorded_at": "2026-12-01T18:00:49.885021"
   },
   {
     "vessel_name": "INTERASIA ENGAGE",

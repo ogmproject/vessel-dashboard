@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-01T17:30:57+00:00",
+  "generated_at": "2026-12-01T18:00:49+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - APL PUSAN",
-        "code": "CS20S0S / CS20T0N",
-        "atb": "30/11/2026 19:50",
-        "etd": "01/12/2026 21:00",
-        "verified": false
-      },
       {
         "name": "I3 - EVER BLISS",
         "code": "1216-117B / 1216-117B",
@@ -36,7 +29,7 @@
         "name": "EVER CONSIST",
         "code": "0563-072S / 0563-072N",
         "eta": "01/12/2026 23:00",
-        "etd": "02/12/2026 11:00",
+        "etd": "03/12/2026 11:00",
         "openstack": "25/11/2026 16:00",
         "closeC": "30/11/2026 10:00",
         "closeD": "30/11/2026 13:00",
@@ -196,6 +189,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "APL PUSAN",
+        "berth": "30/11/2026 19:50",
+        "dep": "02/12/2026 00:25"
+      },
       {
         "name": "SEASPAN CALICANTO",
         "berth": "30/11/2026 19:22",
