@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-01T20:00:54+00:00",
+  "generated_at": "2026-12-01T20:30:49+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I2 - KOTA HIDAYAH",
-        "code": "2636S / 2636S",
-        "atb": "01/12/2026 19:35",
-        "etd": "02/12/2026 02:00",
-        "verified": false
-      },
       {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
@@ -182,6 +175,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "KOTA HIDAYAH",
+        "berth": "01/12/2026 19:35",
+        "dep": "02/12/2026 03:05"
+      },
       {
         "name": "EVER BLISS",
         "berth": "30/11/2026 22:50",
