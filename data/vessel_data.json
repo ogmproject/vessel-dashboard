@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-01T19:00:58+00:00",
+  "generated_at": "2026-12-01T20:00:54+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - EVER BLISS",
-        "code": "1216-117B / 1216-117B",
-        "atb": "30/11/2026 22:50",
-        "etd": "02/12/2026 02:00",
-        "verified": false
-      },
       {
         "name": "I2 - KOTA HIDAYAH",
         "code": "2636S / 2636S",
@@ -190,6 +183,11 @@
     ],
     "movement": [
       {
+        "name": "EVER BLISS",
+        "berth": "30/11/2026 22:50",
+        "dep": "02/12/2026 02:38"
+      },
+      {
         "name": "APL PUSAN",
         "berth": "30/11/2026 19:50",
         "dep": "02/12/2026 00:25"
@@ -235,26 +233,10 @@
         "etd": "03/12/2026 08:00"
       },
       {
-        "name": "MARINA ONE",
-        "code": "MAON005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "atb": "01/12/2026 05:06",
-        "etd": "02/12/2026 02:00"
-      },
-      {
         "name": "MERATUS KAIMANA",
         "code": "MEAI030",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE"
-      },
-      {
-        "name": "6326",
-        "code": "6326",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "MARINA ONE / MAON005",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -345,6 +327,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "MARINA ONE",
+        "code": "MAON005",
+        "voyage": "0005S        / 0005N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "atb": "01/12/2026 05:06",
+        "atd": "02/12/2026 02:06"
+      },
       {
         "name": "KMTC HOCHIMINH",
         "code": "KMHO013",
