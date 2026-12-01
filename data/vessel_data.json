@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:30:55+00:00",
+  "generated_at": "2026-12-01T14:01:03+00:00",
   "tps": {
     "alongside": [
       {
@@ -252,7 +252,7 @@
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
         "atb": "01/12/2026 05:06",
-        "etd": "02/12/2026 00:00"
+        "etd": "02/12/2026 02:00"
       },
       {
         "name": "6326",
@@ -279,8 +279,8 @@
         "voyage": "S031         / N031",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "02/12/2026 05:00",
-        "etd": "03/12/2026 01:00",
+        "etb": "02/12/2026 04:00",
+        "etd": "03/12/2026 00:00",
         "openstack": "27/11/2026 06:00",
         "closeC": "01/12/2026 22:00"
       },
