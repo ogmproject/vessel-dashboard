@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:30:53+00:00",
+  "generated_at": "2026-12-02T04:31:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -231,8 +231,10 @@
         "etd": "03/12/2026 06:00"
       },
       {
-        "name": "WAN HAI 373",
-        "code": "WA73011",
+        "name": "7026",
+        "code": "7026",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "WAN HAI 373 / WA73011",
         "type": "INTERNATIONAL"
       },
       {
