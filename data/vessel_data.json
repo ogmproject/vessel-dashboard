@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:01:02+00:00",
+  "generated_at": "2026-12-02T19:30:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -324,17 +324,7 @@
         "closeC": "07/12/2026 20:00"
       }
     ],
-    "departed": [
-      {
-        "name": "MARINA ONE",
-        "code": "MAON005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "atb": "01/12/2026 05:06",
-        "atd": "02/12/2026 02:06"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
