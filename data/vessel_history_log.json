@@ -3398,8 +3398,8 @@
     "vessel_name": "INTERASIA ENGAGE",
     "terminal": "TPS",
     "arrival": "2026-11-30T21:41:00",
-    "departure": null,
-    "recorded_at": "2026-11-30T15:01:02.594298"
+    "departure": "2026-12-02T07:30:00",
+    "recorded_at": "2026-12-02T01:00:57.192865"
   },
   {
     "vessel_name": "EVER BLISS",
