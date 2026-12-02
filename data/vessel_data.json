@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:30:55+00:00",
+  "generated_at": "2026-12-02T07:30:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -228,7 +228,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "02/12/2026 01:33",
-        "etd": "03/12/2026 06:00"
+        "etd": "03/12/2026 02:00"
       },
       {
         "name": "7026",
@@ -252,8 +252,8 @@
         "voyage": "26002        / 26002",
         "type": "INTERNATIONAL",
         "carrier": "PT. PELAYARAN KARANA LINE",
-        "etb": "02/12/2026 23:00",
-        "etd": "03/12/2026 10:00",
+        "etb": "02/12/2026 20:00",
+        "etd": "03/12/2026 08:00",
         "openstack": "26/11/2026 08:00",
         "closeC": "01/12/2026 18:00"
       },
@@ -263,10 +263,10 @@
         "voyage": "0017S        / 0017N",
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
-        "etb": "03/12/2026 08:00",
-        "etd": "03/12/2026 22:00",
+        "etb": "03/12/2026 04:00",
+        "etd": "03/12/2026 16:00",
         "openstack": "27/11/2026 08:00",
-        "closeC": "02/12/2026 08:00"
+        "closeC": "02/12/2026 16:00"
       },
       {
         "name": "XIN YANG PU",
@@ -310,15 +310,607 @@
         "closeC": "06/12/2026 00:00"
       },
       {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SATU VISI PUTRA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. KORMAN WAHANA TRANSINDO",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MEROKE TETAP JAYA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT NX LEMO INDONESIA LOGISTIK",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT JAKSON NIAGATAMA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. TUNGYA PERKASA FREIGHT FORWARDING",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. AMAN WORLD LOGISTICS",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SOPANUSA TISSUE",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. LEZEN INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MAKMUR META GRAHA DINAMIKA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT INDO VEGETABLE OIL INDUSTRI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "SUNRISE STEEL, PT.",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MEGA EVA INDAH",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.BUMI  NUSA MAKMUR",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.DINAMIKA NUSANTARA PERKASA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MEGA SURYA ERATAMA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. TRUST TRADING INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SAMUDERA NAGA GLOBAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT PERDANA MINA MANDIRI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. TEGUHWIBAWA BHAKTIPERSADA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. PUTIH BUMI KARYA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT SURYA TRITUNGGAL ABADI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SINAR BARU ABADI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. UNITED CHEMICALS INTER ANEKA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.  CAHAYA BINTANG OLYMPIC",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. ANUGERAH ALAM TANI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. IMCD INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. HOME CENTER INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. GREE ELECTRIC APPLIANCES INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. KUBOTA MACHINERY INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. CENTURY BEARINDO INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT SURYAMASINKA SEMESTARAYA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT KUALIMAS ADITAMA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SHOU FONG LASTINDO",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MULTI DUTA UTARI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT JEBEKOKO",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT ANGKASA KARYA SEJAHTERA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. INDOPLAST MAKMUR FORTUNA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT . BANGUNPERKASA ADHITAMASENTRA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT ROYAL COCONUT",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.SATA TEMBAKAU INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT BUMI SAKTI ENERGI NUSANTARA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. WAHYU KHARISMA SEJAHTERA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. FORMOSA SEJATI LOGISTICS",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "BERDIKARI OPTIMA SUKSES",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT SMART CHEMICALS INDONESIA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. BADAN JAYA WARINDO ABADI",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MEVA SRI IWAK",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. SURYA GALAXY SEJAHTERA",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. GODAJI INTERNASIONAL TRADING",
+        "etb": "07/12/2026 16:00",
+        "etd": "08/12/2026 05:30",
+        "openstack": "02/12/2026 16:00",
+        "closeC": "05/12/2026 03:00"
+      },
+      {
+        "name": "KMTC YOKOHAMA",
+        "code": "KMHA032",
+        "voyage": "2611E        / 2612W",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "etb": "07/12/2026 20:00",
+        "etd": "08/12/2026 13:30",
+        "openstack": "02/12/2026 20:00",
+        "closeC": "07/12/2026 04:00"
+      },
+      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
         "voyage": "2646S        / 2646N",
         "type": "INTERNATIONAL",
         "carrier": "PT. FORECASTLE INDONESIA",
         "etb": "08/12/2026 02:00",
-        "etd": "09/12/2026 02:00",
+        "etd": "08/12/2026 20:30",
         "openstack": "03/12/2026 02:00",
-        "closeC": "07/12/2026 21:00"
+        "closeC": "07/12/2026 20:00"
       }
     ],
     "departed": [
@@ -330,17 +922,6 @@
         "carrier": "HMM CO.,LTD",
         "atb": "01/12/2026 05:06",
         "atd": "02/12/2026 02:06"
-      },
-      {
-        "name": "KMTC HOCHIMINH",
-        "code": "KMHO013",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "30/11/2026 18:58",
-        "atd": "01/12/2026 14:19",
-        "mmsi": "440147000",
-        "imo": "9314923"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
