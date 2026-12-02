@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:30:56+00:00",
+  "generated_at": "2026-12-02T20:30:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -209,7 +209,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "02/12/2026 06:30",
-        "etd": "03/12/2026 03:00"
+        "etd": "03/12/2026 05:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -217,7 +217,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "02/12/2026 01:33",
-        "etd": "03/12/2026 07:00"
+        "etd": "03/12/2026 08:00"
       },
       {
         "name": "YUAN XIANG FEN JIN",
