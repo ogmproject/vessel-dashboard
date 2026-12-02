@@ -3456,5 +3456,12 @@
     "arrival": "2026-12-02T06:52:00",
     "departure": null,
     "recorded_at": "2026-12-02T00:30:40.433954"
+  },
+  {
+    "vessel_name": "MSC ALIZEE III",
+    "terminal": "TPS",
+    "arrival": "2026-12-02T17:00:00",
+    "departure": null,
+    "recorded_at": "2026-12-02T10:30:57.741600"
   }
 ]

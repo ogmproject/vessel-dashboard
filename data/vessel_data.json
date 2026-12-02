@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:01:06+00:00",
+  "generated_at": "2026-12-02T10:30:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,19 +22,16 @@
         "atb": "02/12/2026 06:52",
         "etd": "05/12/2026 04:00",
         "verified": false
+      },
+      {
+        "name": "I1 - MSC ALIZEE III",
+        "code": "HF646A / HF648R",
+        "atb": "02/12/2026 17:00",
+        "etd": "03/12/2026 20:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "MSC ALIZEE III",
-        "code": "HF646A / HF648R",
-        "eta": "02/12/2026 14:00",
-        "etd": "03/12/2026 20:00",
-        "openstack": "27/11/2026 16:00",
-        "closeC": "02/12/2026 10:00",
-        "closeD": "02/12/2026 13:00",
-        "verified": false
-      },
       {
         "name": "SINAR SUNDA",
         "code": "251S / 251N",
