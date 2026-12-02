@@ -3442,5 +3442,19 @@
     "arrival": "2026-12-02T05:30:00",
     "departure": null,
     "recorded_at": "2026-12-01T23:30:50.448153"
+  },
+  {
+    "vessel_name": "WAN HAI 373",
+    "terminal": "TL",
+    "arrival": "2026-12-02T06:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-02T00:30:40.433954"
+  },
+  {
+    "vessel_name": "HONG TAI 656",
+    "terminal": "TPS",
+    "arrival": "2026-12-02T06:52:00",
+    "departure": null,
+    "recorded_at": "2026-12-02T00:30:40.433954"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:30:50+00:00",
+  "generated_at": "2026-12-02T00:30:40+00:00",
   "tps": {
     "alongside": [
       {
@@ -17,6 +17,13 @@
         "verified": false
       },
       {
+        "name": "I2 - HONG TAI 656",
+        "code": "648N / 648N",
+        "atb": "02/12/2026 06:52",
+        "etd": "05/12/2026 04:00",
+        "verified": false
+      },
+      {
         "name": "I1 - INTERASIA ENGAGE",
         "code": "S046 / N046",
         "atb": "30/11/2026 21:41",
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "HONG TAI 656",
-        "code": "648N / 648N",
-        "eta": "02/12/2026 02:00",
-        "etd": "05/12/2026 04:00",
-        "openstack": "25/11/2026 11:00",
-        "closeC": "30/11/2026 05:00",
-        "closeD": "30/11/2026 08:00",
-        "verified": false
-      },
       {
         "name": "MSC ALIZEE III",
         "code": "HF646A / HF648R",
@@ -217,12 +214,26 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "WAN HAI 373",
+        "code": "WA73011",
+        "voyage": "S031         / N031",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "02/12/2026 06:30",
+        "etd": "03/12/2026 00:00"
+      },
+      {
         "name": "MERATUS KAIMANA",
         "code": "MEAI030",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "02/12/2026 01:33",
         "etd": "03/12/2026 08:00"
+      },
+      {
+        "name": "WAN HAI 373",
+        "code": "WA73011",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "BKL 0132S",
@@ -233,17 +244,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "WAN HAI 373",
-        "code": "WA73011",
-        "voyage": "S031         / N031",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "02/12/2026 04:00",
-        "etd": "03/12/2026 04:00",
-        "openstack": "27/11/2026 06:00",
-        "closeC": "01/12/2026 22:00"
-      },
       {
         "name": "HMM HARVEST",
         "code": "HMAR008",
