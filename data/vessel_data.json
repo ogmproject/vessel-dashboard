@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:00:57+00:00",
+  "generated_at": "2026-12-02T01:31:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -220,7 +220,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "02/12/2026 06:30",
-        "etd": "03/12/2026 00:00"
+        "etd": "03/12/2026 02:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -228,7 +228,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "02/12/2026 01:33",
-        "etd": "03/12/2026 08:00"
+        "etd": "03/12/2026 06:00"
       },
       {
         "name": "WAN HAI 373",
@@ -245,27 +245,6 @@
     ],
     "schedule": [
       {
-        "name": "HMM HARVEST",
-        "code": "HMAR008",
-        "voyage": "0017S        / 0017N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "02/12/2026 08:00",
-        "etd": "03/12/2026 01:30",
-        "openstack": "27/11/2026 08:00",
-        "closeC": "02/12/2026 08:00"
-      },
-      {
-        "name": "XIN YANG PU",
-        "code": "XIPU008",
-        "voyage": "207E         / 208W",
-        "type": "INTERNATIONAL",
-        "etb": "02/12/2026 11:00",
-        "etd": "03/12/2026 22:30",
-        "openstack": "27/11/2026 11:00",
-        "closeC": "02/12/2026 08:00"
-      },
-      {
         "name": "YUAN XIANG FEN JIN",
         "code": "YUFJ001",
         "voyage": "26002        / 26002",
@@ -275,6 +254,27 @@
         "etd": "03/12/2026 10:00",
         "openstack": "26/11/2026 08:00",
         "closeC": "01/12/2026 18:00"
+      },
+      {
+        "name": "HMM HARVEST",
+        "code": "HMAR008",
+        "voyage": "0017S        / 0017N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "etb": "03/12/2026 08:00",
+        "etd": "03/12/2026 22:00",
+        "openstack": "27/11/2026 08:00",
+        "closeC": "02/12/2026 08:00"
+      },
+      {
+        "name": "XIN YANG PU",
+        "code": "XIPU008",
+        "voyage": "207E         / 208W",
+        "type": "INTERNATIONAL",
+        "etb": "03/12/2026 16:00",
+        "etd": "05/12/2026 02:00",
+        "openstack": "27/11/2026 11:00",
+        "closeC": "02/12/2026 08:00"
       },
       {
         "name": "COSCO HOUSTON",
