@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:30:49+00:00",
+  "generated_at": "2026-12-02T16:01:08+00:00",
   "tps": {
     "alongside": [
       {
@@ -254,9 +254,9 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "BKL 0132S",
-        "code": "BKL0132N",
-        "carrier": "PT. PULAU LAUT LINE",
+        "name": "S031",
+        "code": "N031",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "voyage": "MERATUS KAIMANA / MEAI030",
         "type": "INTERNATIONAL"
       }
