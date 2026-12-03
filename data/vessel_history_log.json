@@ -3505,5 +3505,12 @@
     "arrival": "2026-12-03T20:30:00",
     "departure": null,
     "recorded_at": "2026-12-03T15:01:03.715906"
+  },
+  {
+    "vessel_name": "CMA CGM INDIAN",
+    "terminal": "TPS",
+    "arrival": "2026-12-04T01:00:00",
+    "departure": null,
+    "recorded_at": "2026-12-03T18:30:52.652623"
   }
 ]
