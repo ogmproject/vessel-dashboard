@@ -3498,5 +3498,12 @@
     "arrival": "2026-12-03T19:52:00",
     "departure": null,
     "recorded_at": "2026-12-03T13:00:57.230838"
+  },
+  {
+    "vessel_name": "XIN YANG PU",
+    "terminal": "TL",
+    "arrival": "2026-12-03T20:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-03T15:01:03.715906"
   }
 ]
