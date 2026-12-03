@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:00:54+00:00",
+  "generated_at": "2026-12-03T06:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -95,16 +95,6 @@
         "verified": false
       },
       {
-        "name": "GSL MAMITSA",
-        "code": "023S / 023N",
-        "eta": "05/12/2026 12:00",
-        "etd": "06/12/2026 07:30",
-        "openstack": "30/11/2026 12:00",
-        "closeC": "05/12/2026 06:00",
-        "closeD": "05/12/2026 09:00",
-        "verified": false
-      },
-      {
         "name": "AS PIA",
         "code": "646S / 649N",
         "eta": "05/12/2026 23:00",
@@ -132,6 +122,16 @@
         "openstack": "02/12/2026 00:00",
         "closeC": "06/12/2026 18:00",
         "closeD": "06/12/2026 21:00",
+        "verified": false
+      },
+      {
+        "name": "GSL MAMITSA",
+        "code": "023S / 023N",
+        "eta": "07/12/2026 18:00",
+        "etd": "08/12/2026 10:00",
+        "openstack": "30/11/2026 12:00",
+        "closeC": "05/12/2026 06:00",
+        "closeD": "05/12/2026 09:00",
         "verified": false
       },
       {
