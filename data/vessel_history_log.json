@@ -3454,8 +3454,8 @@
     "vessel_name": "HONG TAI 656",
     "terminal": "TPS",
     "arrival": "2026-12-02T06:52:00",
-    "departure": null,
-    "recorded_at": "2026-12-02T00:30:40.433954"
+    "departure": "2026-12-03T22:40:00",
+    "recorded_at": "2026-12-03T17:00:59.948091"
   },
   {
     "vessel_name": "MSC ALIZEE III",

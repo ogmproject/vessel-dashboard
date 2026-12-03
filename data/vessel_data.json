@@ -1,33 +1,26 @@
 {
-  "generated_at": "2026-12-03T16:01:04+00:00",
+  "generated_at": "2026-12-03T17:00:59+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - SINAR SUNDA",
         "code": "251S / 251N",
         "atb": "02/12/2026 20:00",
-        "etd": "04/12/2026 12:00",
+        "etd": "04/12/2026 14:00",
         "verified": false
       },
       {
         "name": "I3 - EVER BEFIT",
         "code": "1219-083A / 1219-083A",
         "atb": "03/12/2026 10:15",
-        "etd": "04/12/2026 05:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - HONG TAI 656",
-        "code": "648N / 648N",
-        "atb": "02/12/2026 06:52",
-        "etd": "03/12/2026 17:00",
+        "etd": "04/12/2026 07:00",
         "verified": false
       },
       {
         "name": "I1 - MSC ALIZEE III",
         "code": "HF646A / HF648R",
         "atb": "02/12/2026 17:00",
-        "etd": "04/12/2026 03:00",
+        "etd": "04/12/2026 06:00",
         "verified": false
       }
     ],
@@ -167,6 +160,11 @@
     ],
     "movement": [
       {
+        "name": "HONG TAI 656",
+        "berth": "02/12/2026 06:52",
+        "dep": "03/12/2026 22:40"
+      },
+      {
         "name": "MSC COLETTE III",
         "berth": "02/12/2026 04:52",
         "dep": "03/12/2026 07:50"
@@ -197,11 +195,6 @@
         "name": "APL PUSAN",
         "berth": "30/11/2026 19:50",
         "dep": "02/12/2026 00:25"
-      },
-      {
-        "name": "SEASPAN CALICANTO",
-        "berth": "30/11/2026 19:22",
-        "dep": "01/12/2026 16:58"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
