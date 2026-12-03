@@ -3426,8 +3426,8 @@
     "vessel_name": "MERATUS KAIMANA",
     "terminal": "TL",
     "arrival": "2026-12-02T01:33:00",
-    "departure": null,
-    "recorded_at": "2026-12-01T19:00:58.538228"
+    "departure": "2026-12-03T15:50:00",
+    "recorded_at": "2026-12-03T10:00:54.656258"
   },
   {
     "vessel_name": "MSC COLETTE III",
@@ -3475,8 +3475,8 @@
     "vessel_name": "YUAN XIANG FEN JIN",
     "terminal": "TL",
     "arrival": "2026-12-02T21:48:00",
-    "departure": null,
-    "recorded_at": "2026-12-02T15:00:54.408212"
+    "departure": "2026-12-03T16:15:00",
+    "recorded_at": "2026-12-03T10:00:54.656258"
   },
   {
     "vessel_name": "EVER BEFIT",

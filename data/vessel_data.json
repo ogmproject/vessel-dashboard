@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:00:56+00:00",
+  "generated_at": "2026-12-03T10:00:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -207,39 +207,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "YUAN XIANG FEN JIN",
-        "code": "YUFJ001",
-        "voyage": "26002        / 26002",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. PELAYARAN KARANA LINE",
-        "atb": "02/12/2026 21:48",
-        "etd": "03/12/2026 16:00"
-      },
-      {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI030",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "02/12/2026 01:33",
-        "etd": "03/12/2026 15:00"
-      },
-      {
-        "name": "451",
-        "code": "452",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "voyage": "YUAN XIANG FEN JIN / YUFJ001",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "26002",
-        "code": "26002",
-        "carrier": "PT. PELAYARAN KARANA LINE",
-        "voyage": "MERATUS KAIMANA / MEAI030",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "HMM HARVEST",
@@ -350,6 +318,15 @@
     ],
     "departed": [
       {
+        "name": "YUAN XIANG FEN JIN",
+        "code": "YUFJ001",
+        "voyage": "26002        / 26002",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. PELAYARAN KARANA LINE",
+        "atb": "02/12/2026 21:48",
+        "atd": "03/12/2026 16:15"
+      },
+      {
         "name": "WAN HAI 373",
         "code": "WA73011",
         "voyage": "S031         / N031",
@@ -357,6 +334,14 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "02/12/2026 06:30",
         "atd": "03/12/2026 07:03"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI030",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "02/12/2026 01:33",
+        "atd": "03/12/2026 15:50"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
