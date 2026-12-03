@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:00:52+00:00",
+  "generated_at": "2026-12-03T00:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -153,6 +153,16 @@
         "closeC": "07/12/2026 19:00",
         "closeD": "07/12/2026 22:00",
         "verified": false
+      },
+      {
+        "name": "SEVILLIA",
+        "code": "2126S / 2126S",
+        "eta": "08/12/2026 02:00",
+        "etd": "08/12/2026 10:30",
+        "openstack": "03/12/2026 02:00",
+        "closeC": "07/12/2026 20:00",
+        "closeD": "07/12/2026 23:00",
+        "verified": false
       }
     ],
     "movement": [
@@ -200,16 +210,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. PELAYARAN KARANA LINE",
         "atb": "02/12/2026 21:48",
-        "etd": "03/12/2026 10:00"
-      },
-      {
-        "name": "WAN HAI 373",
-        "code": "WA73011",
-        "voyage": "S031         / N031",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "02/12/2026 06:30",
-        "etd": "03/12/2026 06:00"
+        "etd": "03/12/2026 16:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -217,7 +218,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "02/12/2026 01:33",
-        "etd": "03/12/2026 09:00"
+        "etd": "03/12/2026 12:00"
       },
       {
         "name": "YUAN XIANG FEN JIN",
@@ -228,13 +229,6 @@
         "name": "7026",
         "code": "7026",
         "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "WAN HAI 373 / WA73011",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "S031",
-        "code": "N031",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "voyage": "MERATUS KAIMANA / MEAI030",
         "type": "INTERNATIONAL"
       }
@@ -324,7 +318,17 @@
         "closeC": "07/12/2026 20:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "WAN HAI 373",
+        "code": "WA73011",
+        "voyage": "S031         / N031",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "02/12/2026 06:30",
+        "atd": "03/12/2026 07:03"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
