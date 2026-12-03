@@ -3477,5 +3477,12 @@
     "arrival": "2026-12-02T21:48:00",
     "departure": null,
     "recorded_at": "2026-12-02T15:00:54.408212"
+  },
+  {
+    "vessel_name": "EVER BEFIT",
+    "terminal": "TPS",
+    "arrival": "2026-12-03T10:15:00",
+    "departure": null,
+    "recorded_at": "2026-12-03T03:30:47.883294"
   }
 ]
