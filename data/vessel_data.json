@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:00:57+00:00",
+  "generated_at": "2026-12-03T13:30:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -214,8 +214,8 @@
         "voyage": "0017S        / 0017N",
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
-        "atb": "03/12/2026 19:52",
-        "etd": "04/12/2026 06:00"
+        "atb": "03/12/2026 19:36",
+        "etd": "04/12/2026 08:00"
       },
       {
         "name": "HMM HARVEST",
@@ -229,8 +229,8 @@
         "code": "XIPU008",
         "voyage": "207E         / 208W",
         "type": "INTERNATIONAL",
-        "etb": "03/12/2026 18:00",
-        "etd": "05/12/2026 06:00",
+        "etb": "03/12/2026 20:45",
+        "etd": "05/12/2026 07:00",
         "openstack": "27/11/2026 11:00",
         "closeC": "02/12/2026 15:00"
       },
@@ -250,8 +250,8 @@
         "voyage": "2615S        / 2615N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "04/12/2026 22:00",
-        "etd": "05/12/2026 14:00",
+        "etb": "05/12/2026 00:00",
+        "etd": "05/12/2026 16:00",
         "openstack": "29/11/2026 12:00",
         "closeC": "04/12/2026 07:00"
       },
