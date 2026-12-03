@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:00:51+00:00",
+  "generated_at": "2026-12-03T07:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,7 +13,7 @@
         "name": "I3 - EVER BEFIT",
         "code": "1219-083A / 1219-083A",
         "atb": "03/12/2026 10:15",
-        "etd": "04/12/2026 02:00",
+        "etd": "04/12/2026 04:00",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - MSC ALIZEE III",
         "code": "HF646A / HF648R",
         "atb": "02/12/2026 17:00",
-        "etd": "04/12/2026 06:00",
+        "etd": "04/12/2026 02:00",
         "verified": false
       }
     ],
@@ -153,6 +153,16 @@
         "closeC": "07/12/2026 20:00",
         "closeD": "07/12/2026 23:00",
         "verified": false
+      },
+      {
+        "name": "MSC ELBA III",
+        "code": "XI649A / XI649A",
+        "eta": "09/12/2026 02:00",
+        "etd": "10/12/2026 08:30",
+        "openstack": "04/12/2026 02:00",
+        "closeC": "08/12/2026 20:00",
+        "closeD": "08/12/2026 23:00",
+        "verified": false
       }
     ],
     "movement": [
@@ -221,9 +231,9 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "7026",
-        "code": "7026",
-        "carrier": "PT. TEMAS SHIPPING",
+        "name": "26002",
+        "code": "26002",
+        "carrier": "PT. PELAYARAN KARANA LINE",
         "voyage": "MERATUS KAIMANA / MEAI030",
         "type": "INTERNATIONAL"
       }
