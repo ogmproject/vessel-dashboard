@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:30:55+00:00",
+  "generated_at": "2026-12-03T09:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -226,8 +226,10 @@
         "etd": "03/12/2026 15:00"
       },
       {
-        "name": "YUAN XIANG FEN JIN",
-        "code": "YUFJ001",
+        "name": "451",
+        "code": "452",
+        "carrier": "PT PBM TANTOKARYA UTAMA",
+        "voyage": "YUAN XIANG FEN JIN / YUFJ001",
         "type": "INTERNATIONAL"
       },
       {
