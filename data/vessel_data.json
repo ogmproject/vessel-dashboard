@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:00:54+00:00",
+  "generated_at": "2026-12-03T10:30:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -210,17 +210,6 @@
     "alongside": [],
     "schedule": [
       {
-        "name": "HMM HARVEST",
-        "code": "HMAR008",
-        "voyage": "0017S        / 0017N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "03/12/2026 17:00",
-        "etd": "04/12/2026 05:00",
-        "openstack": "27/11/2026 08:00",
-        "closeC": "02/12/2026 16:00"
-      },
-      {
         "name": "XIN YANG PU",
         "code": "XIPU008",
         "voyage": "207E         / 208W",
@@ -229,6 +218,17 @@
         "etd": "05/12/2026 06:00",
         "openstack": "27/11/2026 11:00",
         "closeC": "02/12/2026 15:00"
+      },
+      {
+        "name": "HMM HARVEST",
+        "code": "HMAR008",
+        "voyage": "0017S        / 0017N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "etb": "03/12/2026 18:00",
+        "etd": "04/12/2026 06:00",
+        "openstack": "27/11/2026 08:00",
+        "closeC": "02/12/2026 16:00"
       },
       {
         "name": "COSCO HOUSTON",
@@ -246,8 +246,8 @@
         "voyage": "2615S        / 2615N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "04/12/2026 21:00",
-        "etd": "05/12/2026 13:00",
+        "etb": "04/12/2026 22:00",
+        "etd": "05/12/2026 14:00",
         "openstack": "29/11/2026 12:00",
         "closeC": "04/12/2026 07:00"
       },
@@ -308,10 +308,10 @@
         "voyage": "2611S        / 2611N",
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "08/12/2026 19:00",
-        "etd": "09/12/2026 13:30",
-        "openstack": "03/12/2026 19:00",
-        "closeC": "08/11/2026 11:00",
+        "etb": "09/12/2026 16:00",
+        "etd": "10/12/2026 10:00",
+        "openstack": "04/12/2026 16:00",
+        "closeC": "09/12/2026 11:00",
         "mmsi": "477883500",
         "imo": "9412828"
       }
