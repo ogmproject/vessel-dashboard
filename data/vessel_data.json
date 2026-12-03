@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T12:30:59+00:00",
+  "generated_at": "2026-12-03T13:00:57+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - SINAR SUNDA",
         "code": "251S / 251N",
         "atb": "02/12/2026 20:00",
-        "etd": "04/12/2026 10:00",
+        "etd": "04/12/2026 12:00",
         "verified": false
       },
       {
         "name": "I3 - EVER BEFIT",
         "code": "1219-083A / 1219-083A",
         "atb": "03/12/2026 10:15",
-        "etd": "04/12/2026 04:00",
+        "etd": "04/12/2026 05:00",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - MSC ALIZEE III",
         "code": "HF646A / HF648R",
         "atb": "02/12/2026 17:00",
-        "etd": "04/12/2026 02:00",
+        "etd": "04/12/2026 03:00",
         "verified": false
       }
     ],
@@ -207,7 +207,22 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
+    "alongside": [
+      {
+        "name": "HMM HARVEST",
+        "code": "HMAR008",
+        "voyage": "0017S        / 0017N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "atb": "03/12/2026 19:52",
+        "etd": "04/12/2026 06:00"
+      },
+      {
+        "name": "HMM HARVEST",
+        "code": "HMAR008",
+        "type": "INTERNATIONAL"
+      }
+    ],
     "schedule": [
       {
         "name": "XIN YANG PU",
@@ -218,17 +233,6 @@
         "etd": "05/12/2026 06:00",
         "openstack": "27/11/2026 11:00",
         "closeC": "02/12/2026 15:00"
-      },
-      {
-        "name": "HMM HARVEST",
-        "code": "HMAR008",
-        "voyage": "0017S        / 0017N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "03/12/2026 18:00",
-        "etd": "04/12/2026 06:00",
-        "openstack": "27/11/2026 08:00",
-        "closeC": "02/12/2026 16:00"
       },
       {
         "name": "COSCO HOUSTON",

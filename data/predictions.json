@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:30:59.754408",
+  "generated_at": "2026-12-03T13:00:57.230838",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -858,6 +858,17 @@
       "avg_dwelling_hours": 25.2,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "HMM HARVEST",
+      "terminal": "TL",
+      "last_arrival": "2026-12-03T19:52:00",
+      "predicted_next_arrival": "2026-12-30T08:35:30",
+      "avg_interval_days": 26.5,
+      "interval_stddev_days": 1.8,
+      "avg_dwelling_hours": 13.6,
+      "visits_recorded": 3,
+      "confidence": "medium"
     },
     {
       "vessel_name": "ZHONG GU FU ZHOU",

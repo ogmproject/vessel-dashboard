@@ -3484,5 +3484,12 @@
     "arrival": "2026-12-03T10:15:00",
     "departure": null,
     "recorded_at": "2026-12-03T03:30:47.883294"
+  },
+  {
+    "vessel_name": "HMM HARVEST",
+    "terminal": "TL",
+    "arrival": "2026-12-03T19:52:00",
+    "departure": null,
+    "recorded_at": "2026-12-03T13:00:57.230838"
   }
 ]
