@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T01:01:40+00:00",
+  "generated_at": "2026-12-04T01:30:52+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - SINAR SUNDA",
         "code": "251S / 251N",
         "atb": "02/12/2026 20:00",
-        "etd": "04/12/2026 14:00",
+        "etd": "04/12/2026 16:00",
         "verified": false
       },
       {
         "name": "I3 - EVER BEFIT",
         "code": "1219-083A / 1219-083A",
         "atb": "03/12/2026 10:15",
-        "etd": "04/12/2026 07:00",
+        "etd": "04/12/2026 14:00",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - MSC ALIZEE III",
         "code": "HF646A / HF648R",
         "atb": "02/12/2026 17:00",
-        "etd": "04/12/2026 06:00",
+        "etd": "04/12/2026 11:00",
         "verified": false
       }
     ],
