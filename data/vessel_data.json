@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:01:00+00:00",
+  "generated_at": "2026-12-04T09:30:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -352,15 +352,6 @@
         "carrier": "HMM CO.,LTD",
         "atb": "03/12/2026 19:36",
         "atd": "04/12/2026 11:30"
-      },
-      {
-        "name": "YUAN XIANG FEN JIN",
-        "code": "YUFJ001",
-        "voyage": "26002        / 26002",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. PELAYARAN KARANA LINE",
-        "atb": "02/12/2026 21:48",
-        "atd": "03/12/2026 16:15"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
