@@ -3461,8 +3461,8 @@
     "vessel_name": "MSC ALIZEE III",
     "terminal": "TPS",
     "arrival": "2026-12-02T17:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-02T10:30:57.741600"
+    "departure": "2026-12-04T14:59:00",
+    "recorded_at": "2026-12-04T08:53:13.569982"
   },
   {
     "vessel_name": "SINAR SUNDA",

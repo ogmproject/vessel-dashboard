@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:00:48+00:00",
+  "generated_at": "2026-12-04T08:53:13+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,56 +22,27 @@
         "atb": "04/12/2026 01:00",
         "etd": "05/12/2026 08:00",
         "verified": false
-      },
-      {
-        "name": "I1 - MSC ALIZEE III",
-        "code": "HF646A / HF648R",
-        "atb": "02/12/2026 17:00",
-        "etd": "04/12/2026 13:30",
-        "verified": false
       }
     ],
     "schedule": [
       {
-        "name": "XIN YAN TAI",
-        "code": "276S / 276N",
-        "eta": "03/12/2026 00:00",
-        "etd": "04/12/2026 13:30",
-        "openstack": "28/11/2026 00:00",
-        "closeC": "02/12/2026 18:00",
-        "closeD": "02/12/2026 21:00",
-        "verified": false,
-        "mmsi": "413125000",
-        "imo": "9304801"
-      },
-      {
-        "name": "EVER BLINK",
-        "code": "1215-085B / 1215-085B",
-        "eta": "03/12/2026 16:00",
-        "etd": "04/12/2026 23:30",
-        "openstack": "28/11/2026 16:00",
-        "closeC": "03/12/2026 10:00",
-        "closeD": "03/12/2026 13:00",
-        "verified": false
-      },
-      {
         "name": "ES TREASURE",
         "code": "648S / 648S",
-        "eta": "03/12/2026 18:00",
-        "etd": "05/12/2026 04:00",
+        "eta": "04/12/2026 16:00",
+        "etd": "05/12/2026 14:00",
         "openstack": "28/11/2026 18:00",
         "closeC": "03/12/2026 12:00",
         "closeD": "03/12/2026 15:00",
         "verified": false
       },
       {
-        "name": "BRIGHT COSMOS",
-        "code": "036S / 036N",
-        "eta": "04/12/2026 21:00",
-        "etd": "05/12/2026 12:30",
-        "openstack": "29/11/2026 21:00",
-        "closeC": "04/12/2026 15:00",
-        "closeD": "04/12/2026 18:00",
+        "name": "EVER BLINK",
+        "code": "1215-085B / 1215-085B",
+        "eta": "04/12/2026 19:00",
+        "etd": "05/12/2026 08:00",
+        "openstack": "28/11/2026 16:00",
+        "closeC": "03/12/2026 10:00",
+        "closeD": "03/12/2026 13:00",
         "verified": false
       },
       {
@@ -82,6 +53,28 @@
         "openstack": "30/11/2026 03:00",
         "closeC": "04/12/2026 21:00",
         "closeD": "05/12/2026 00:00",
+        "verified": false
+      },
+      {
+        "name": "XIN YAN TAI",
+        "code": "276S / 276N",
+        "eta": "05/12/2026 10:00",
+        "etd": "06/12/2026 14:00",
+        "openstack": "28/11/2026 00:00",
+        "closeC": "02/12/2026 18:00",
+        "closeD": "02/12/2026 21:00",
+        "verified": false,
+        "mmsi": "413125000",
+        "imo": "9304801"
+      },
+      {
+        "name": "BRIGHT COSMOS",
+        "code": "036S / 036N",
+        "eta": "05/12/2026 12:00",
+        "etd": "05/12/2026 22:00",
+        "openstack": "29/11/2026 21:00",
+        "closeC": "04/12/2026 15:00",
+        "closeD": "04/12/2026 18:00",
         "verified": false
       },
       {
@@ -176,6 +169,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC ALIZEE III",
+        "berth": "02/12/2026 17:00",
+        "dep": "04/12/2026 14:59"
+      },
       {
         "name": "HONG TAI 656",
         "berth": "02/12/2026 06:52",
@@ -317,6 +315,32 @@
         "closeC": "09/12/2026 11:00",
         "mmsi": "477883500",
         "imo": "9412828"
+      },
+      {
+        "name": "YM CENTENNIAL",
+        "code": "YMAL009",
+        "voyage": "073S         / 073N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.YANG MING SHIPPING INDONESIA",
+        "etb": "10/12/2026 04:00",
+        "etd": "10/12/2026 22:30",
+        "openstack": "05/12/2026 04:00",
+        "closeC": "09/12/2026 23:00",
+        "mmsi": "636019895",
+        "imo": "9864538"
+      },
+      {
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "voyage": "036E         / 037W",
+        "type": "INTERNATIONAL",
+        "etb": "10/12/2026 08:00",
+        "etd": "11/12/2026 02:00",
+        "openstack": "05/12/2026 08:00",
+        "closeC": "10/12/2026 02:00",
+        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik.",
+        "mmsi": "538011074",
+        "imo": "9969948"
       }
     ],
     "departed": [
@@ -337,14 +361,6 @@
         "carrier": "PT. PELAYARAN KARANA LINE",
         "atb": "02/12/2026 21:48",
         "atd": "03/12/2026 16:15"
-      },
-      {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI030",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "02/12/2026 01:33",
-        "atd": "03/12/2026 15:50"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
