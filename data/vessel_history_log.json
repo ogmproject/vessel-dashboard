@@ -3482,8 +3482,8 @@
     "vessel_name": "EVER BEFIT",
     "terminal": "TPS",
     "arrival": "2026-12-03T10:15:00",
-    "departure": null,
-    "recorded_at": "2026-12-03T03:30:47.883294"
+    "departure": "2026-12-04T22:39:00",
+    "recorded_at": "2026-12-04T16:31:01.010060"
   },
   {
     "vessel_name": "HMM HARVEST",
