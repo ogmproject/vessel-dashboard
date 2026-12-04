@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:01:03+00:00",
+  "generated_at": "2026-12-04T00:01:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,7 +20,7 @@
         "name": "I2 - CMA CGM INDIAN",
         "code": "KCS020S / KCS030N",
         "atb": "04/12/2026 01:00",
-        "etd": "04/12/2026 14:30",
+        "etd": "05/12/2026 08:00",
         "verified": false
       },
       {
