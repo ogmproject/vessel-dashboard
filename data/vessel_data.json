@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:30:52+00:00",
+  "generated_at": "2026-12-04T04:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -273,10 +273,10 @@
         "name": "KABONGA BARU II",
         "code": "KARU001",
         "type": "INTERNATIONAL",
-        "etb": "07/12/2026 16:00",
-        "etd": "07/12/2026 16:30",
-        "openstack": "02/12/2026 16:00",
-        "closeC": "05/12/2026 03:00"
+        "etb": "07/12/2026 10:00",
+        "etd": "08/12/2026 07:30",
+        "openstack": "02/12/2026 10:00",
+        "closeC": "07/12/2026 00:00"
       },
       {
         "name": "KMTC YOKOHAMA",
