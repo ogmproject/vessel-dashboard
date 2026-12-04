@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:01:02+00:00",
+  "generated_at": "2026-12-04T00:31:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -204,7 +204,7 @@
         "voyage": "207E         / 208W",
         "type": "INTERNATIONAL",
         "atb": "03/12/2026 20:30",
-        "etd": "05/12/2026 07:00"
+        "etd": "05/12/2026 08:00"
       },
       {
         "name": "HMM HARVEST",
@@ -213,7 +213,7 @@
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
         "atb": "03/12/2026 19:36",
-        "etd": "04/12/2026 10:00"
+        "etd": "04/12/2026 11:00"
       },
       {
         "name": "XIN YANG PU",
@@ -323,15 +323,6 @@
         "carrier": "PT. PELAYARAN KARANA LINE",
         "atb": "02/12/2026 21:48",
         "atd": "03/12/2026 16:15"
-      },
-      {
-        "name": "WAN HAI 373",
-        "code": "WA73011",
-        "voyage": "S031         / N031",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "02/12/2026 06:30",
-        "atd": "03/12/2026 07:03"
       },
       {
         "name": "MERATUS KAIMANA",
