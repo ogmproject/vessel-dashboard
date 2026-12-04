@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:30:59+00:00",
+  "generated_at": "2026-12-04T10:31:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,19 +22,16 @@
         "atb": "04/12/2026 01:00",
         "etd": "05/12/2026 08:00",
         "verified": false
+      },
+      {
+        "name": "I1 - ES TREASURE",
+        "code": "648S / 648S",
+        "atb": "04/12/2026 16:50",
+        "etd": "05/12/2026 14:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "ES TREASURE",
-        "code": "648S / 648S",
-        "eta": "04/12/2026 16:00",
-        "etd": "05/12/2026 14:00",
-        "openstack": "28/11/2026 18:00",
-        "closeC": "03/12/2026 12:00",
-        "closeD": "03/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "EVER BLINK",
         "code": "1215-085B / 1215-085B",

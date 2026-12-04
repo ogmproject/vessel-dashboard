@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:00:50.567370",
+  "generated_at": "2026-12-04T10:31:00.385212",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -120,17 +120,6 @@
       "interval_stddev_days": 3.2,
       "avg_dwelling_hours": 30.8,
       "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "ES TREASURE",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-24T19:12:00",
-      "predicted_next_arrival": "2026-12-01T19:27:32.307692",
-      "avg_interval_days": 7.0,
-      "interval_stddev_days": 3.7,
-      "avg_dwelling_hours": 27.9,
-      "visits_recorded": 14,
       "confidence": "medium"
     },
     {
@@ -363,6 +352,17 @@
       "avg_dwelling_hours": 41.8,
       "visits_recorded": 10,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "ES TREASURE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-04T16:50:00",
+      "predicted_next_arrival": "2026-12-11T22:02:51.428571",
+      "avg_interval_days": 7.2,
+      "interval_stddev_days": 3.6,
+      "avg_dwelling_hours": 27.9,
+      "visits_recorded": 15,
+      "confidence": "medium"
     },
     {
       "vessel_name": "SIMAG SHANGHAI",
