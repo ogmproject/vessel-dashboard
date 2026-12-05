@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T19:30:51+00:00",
+  "generated_at": "2026-12-05T20:30:48+00:00",
   "tps": {
     "alongside": [
       {
-        "name": "I2 - CMA CGM INDIAN",
-        "code": "KCS020S / KCS030N",
-        "atb": "04/12/2026 01:00",
-        "etd": "06/12/2026 02:00",
+        "name": "I4 - XIN YAN TAI",
+        "code": "276S / 276N",
+        "atb": "06/12/2026 02:40",
+        "etd": "07/12/2026 16:00",
         "verified": false
       },
       {
@@ -37,18 +37,6 @@
         "closeC": "04/12/2026 15:00",
         "closeD": "04/12/2026 18:00",
         "verified": false
-      },
-      {
-        "name": "XIN YAN TAI",
-        "code": "276S / 276N",
-        "eta": "05/12/2026 23:00",
-        "etd": "07/12/2026 16:00",
-        "openstack": "28/11/2026 00:00",
-        "closeC": "02/12/2026 18:00",
-        "closeD": "02/12/2026 21:00",
-        "verified": false,
-        "mmsi": "413125000",
-        "imo": "9304801"
       },
       {
         "name": "AS PIA",
@@ -172,6 +160,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "CMA CGM INDIAN",
+        "berth": "04/12/2026 01:00",
+        "dep": "06/12/2026 03:15"
+      },
       {
         "name": "EVER BLINK",
         "berth": "05/12/2026 02:56",

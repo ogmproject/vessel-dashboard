@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:00:47.400585",
+  "generated_at": "2026-12-05T20:30:48.916636",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -383,17 +383,6 @@
       "avg_interval_days": 33.5,
       "interval_stddev_days": 0.8,
       "avg_dwelling_hours": 22.4,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "XIN YAN TAI",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-10T00:38:00",
-      "predicted_next_arrival": "2026-12-14T02:57:00",
-      "avg_interval_days": 34.1,
-      "interval_stddev_days": 2.4,
-      "avg_dwelling_hours": 24.8,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -988,6 +977,17 @@
       "avg_interval_days": 34.9,
       "interval_stddev_days": 5.2,
       "avg_dwelling_hours": 23.5,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "XIN YAN TAI",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-06T02:40:00",
+      "predicted_next_arrival": "2027-01-06T12:53:20",
+      "avg_interval_days": 31.4,
+      "interval_stddev_days": 4.3,
+      "avg_dwelling_hours": 24.8,
       "visits_recorded": 4,
       "confidence": "medium"
     },

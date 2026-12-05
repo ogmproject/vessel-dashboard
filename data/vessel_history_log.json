@@ -3510,8 +3510,8 @@
     "vessel_name": "CMA CGM INDIAN",
     "terminal": "TPS",
     "arrival": "2026-12-04T01:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-03T18:30:52.652623"
+    "departure": "2026-12-06T03:15:00",
+    "recorded_at": "2026-12-05T20:30:48.916636"
   },
   {
     "vessel_name": "ES TREASURE",
@@ -3533,5 +3533,12 @@
     "arrival": "2026-12-05T11:52:00",
     "departure": null,
     "recorded_at": "2026-12-05T05:01:01.276945"
+  },
+  {
+    "vessel_name": "XIN YAN TAI",
+    "terminal": "TPS",
+    "arrival": "2026-12-06T02:40:00",
+    "departure": null,
+    "recorded_at": "2026-12-05T20:30:48.916636"
   }
 ]
