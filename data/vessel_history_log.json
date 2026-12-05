@@ -3540,5 +3540,12 @@
     "arrival": "2026-12-06T02:40:00",
     "departure": null,
     "recorded_at": "2026-12-05T20:30:48.916636"
+  },
+  {
+    "vessel_name": "BRIGHT COSMOS",
+    "terminal": "TPS",
+    "arrival": "2026-12-06T06:20:00",
+    "departure": null,
+    "recorded_at": "2026-12-05T23:30:52.921309"
   }
 ]

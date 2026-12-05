@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:00:55.301269",
+  "generated_at": "2026-12-05T23:30:52.921309",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -119,17 +119,6 @@
       "avg_interval_days": 31.6,
       "interval_stddev_days": 3.2,
       "avg_dwelling_hours": 30.8,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "BRIGHT COSMOS",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-13T21:15:00",
-      "predicted_next_arrival": "2026-12-01T22:09:00",
-      "avg_interval_days": 18.0,
-      "interval_stddev_days": 0.9,
-      "avg_dwelling_hours": 10.7,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -725,6 +714,17 @@
       "interval_stddev_days": 0.2,
       "avg_dwelling_hours": 22.5,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "BRIGHT COSMOS",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-06T06:20:00",
+      "predicted_next_arrival": "2026-12-25T17:57:40",
+      "avg_interval_days": 19.5,
+      "interval_stddev_days": 2.2,
+      "avg_dwelling_hours": 10.7,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {

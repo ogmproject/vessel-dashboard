@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:00:55+00:00",
+  "generated_at": "2026-12-05T23:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "276S / 276N",
         "atb": "06/12/2026 02:40",
         "etd": "07/12/2026 16:00",
+        "verified": false
+      },
+      {
+        "name": "I3 - BRIGHT COSMOS",
+        "code": "036S / 036N",
+        "atb": "06/12/2026 06:20",
+        "etd": "05/12/2026 22:00",
         "verified": false
       },
       {
@@ -26,16 +33,6 @@
         "openstack": "30/11/2026 03:00",
         "closeC": "04/12/2026 21:00",
         "closeD": "05/12/2026 00:00",
-        "verified": false
-      },
-      {
-        "name": "BRIGHT COSMOS",
-        "code": "036S / 036N",
-        "eta": "05/12/2026 12:00",
-        "etd": "05/12/2026 22:00",
-        "openstack": "29/11/2026 21:00",
-        "closeC": "04/12/2026 15:00",
-        "closeD": "04/12/2026 18:00",
         "verified": false
       },
       {
@@ -146,6 +143,16 @@
         "openstack": "05/12/2026 16:00",
         "closeC": "10/12/2026 10:00",
         "closeD": "10/12/2026 13:00",
+        "verified": false
+      },
+      {
+        "name": "SIMAG SHANGHAI",
+        "code": "2647S / 2637S",
+        "eta": "11/12/2026 02:00",
+        "etd": "11/12/2026 15:30",
+        "openstack": "06/12/2026 02:00",
+        "closeC": "10/12/2026 20:00",
+        "closeD": "10/12/2026 23:00",
         "verified": false
       },
       {
