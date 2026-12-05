@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:30:48+00:00",
+  "generated_at": "2026-12-05T05:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -178,19 +178,23 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "SURABAYA VOYAGER",
         "code": "SUER009",
         "voyage": "2615S        / 2615N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "05/12/2026 11:00",
-        "etd": "06/12/2026 05:00",
-        "openstack": "29/11/2026 12:00",
-        "closeC": "04/12/2026 16:00"
+        "atb": "05/12/2026 11:52",
+        "etd": "06/12/2026 05:00"
       },
+      {
+        "name": "SURABAYA VOYAGER",
+        "code": "SUER009",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "COSCO HOUSTON",
         "code": "COHO054",

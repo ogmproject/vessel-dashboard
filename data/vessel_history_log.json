@@ -3526,5 +3526,12 @@
     "arrival": "2026-12-05T02:56:00",
     "departure": null,
     "recorded_at": "2026-12-04T20:00:59.358759"
+  },
+  {
+    "vessel_name": "SURABAYA VOYAGER",
+    "terminal": "TL",
+    "arrival": "2026-12-05T11:52:00",
+    "departure": null,
+    "recorded_at": "2026-12-05T05:01:01.276945"
   }
 ]
