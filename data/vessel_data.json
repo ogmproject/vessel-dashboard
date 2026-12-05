@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-05T15:30:44+00:00",
+  "generated_at": "2026-12-05T16:00:55+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - EVER BLINK",
-        "code": "1215-085B / 1215-085B",
-        "atb": "05/12/2026 02:56",
-        "etd": "05/12/2026 21:00",
-        "verified": false
-      },
       {
         "name": "I2 - CMA CGM INDIAN",
         "code": "KCS020S / KCS030N",
@@ -179,6 +172,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER BLINK",
+        "berth": "05/12/2026 02:56",
+        "dep": "05/12/2026 21:40"
+      },
       {
         "name": "SINAR SUNDA",
         "berth": "02/12/2026 20:00",

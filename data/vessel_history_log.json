@@ -3524,8 +3524,8 @@
     "vessel_name": "EVER BLINK",
     "terminal": "TPS",
     "arrival": "2026-12-05T02:56:00",
-    "departure": null,
-    "recorded_at": "2026-12-04T20:00:59.358759"
+    "departure": "2026-12-05T21:40:00",
+    "recorded_at": "2026-12-05T16:00:55.994155"
   },
   {
     "vessel_name": "SURABAYA VOYAGER",
