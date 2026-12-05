@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:30:53+00:00",
+  "generated_at": "2026-12-05T04:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -178,21 +178,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "XIN YANG PU",
-        "code": "XIPU008",
-        "voyage": "207E         / 208W",
-        "type": "INTERNATIONAL",
-        "atb": "03/12/2026 20:30",
-        "etd": "05/12/2026 09:00"
-      },
-      {
-        "name": "XIN YANG PU",
-        "code": "XIPU008",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "SURABAYA VOYAGER",
@@ -308,13 +294,12 @@
     ],
     "departed": [
       {
-        "name": "HMM HARVEST",
-        "code": "HMAR008",
-        "voyage": "0017S        / 0017N",
+        "name": "XIN YANG PU",
+        "code": "XIPU008",
+        "voyage": "207E         / 208W",
         "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "atb": "03/12/2026 19:36",
-        "atd": "04/12/2026 11:30"
+        "atb": "03/12/2026 20:30",
+        "atd": "05/12/2026 10:28"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
