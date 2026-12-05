@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:30:41+00:00",
+  "generated_at": "2026-12-05T22:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -189,22 +189,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "SURABAYA VOYAGER",
-        "code": "SUER009",
-        "voyage": "2615S        / 2615N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "atb": "05/12/2026 11:52",
-        "etd": "06/12/2026 04:00"
-      },
-      {
-        "name": "SURABAYA VOYAGER",
-        "code": "SUER009",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "COSCO HOUSTON",
@@ -307,6 +292,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "SURABAYA VOYAGER",
+        "code": "SUER009",
+        "voyage": "2615S        / 2615N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "atb": "05/12/2026 11:52",
+        "atd": "06/12/2026 04:30"
+      },
       {
         "name": "XIN YANG PU",
         "code": "XIPU008",
