@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:00:58+00:00",
+  "generated_at": "2026-12-05T11:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -321,7 +321,6 @@
         "etd": "11/12/2026 02:00",
         "openstack": "05/12/2026 08:00",
         "closeC": "10/12/2026 02:00",
-        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik.",
         "mmsi": "538011074",
         "imo": "9969948"
       }
