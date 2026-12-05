@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:00:54+00:00",
+  "generated_at": "2026-12-05T19:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -204,7 +204,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
         "atb": "05/12/2026 11:52",
-        "etd": "06/12/2026 05:00"
+        "etd": "06/12/2026 04:00"
       },
       {
         "name": "SURABAYA VOYAGER",
