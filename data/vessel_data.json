@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-05T00:42:33+00:00",
+  "generated_at": "2026-12-05T01:00:58+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - SINAR SUNDA",
-        "code": "251S / 251N",
-        "atb": "02/12/2026 20:00",
-        "etd": "05/12/2026 03:00",
-        "verified": false
-      },
       {
         "name": "I3 - EVER BLINK",
         "code": "1215-085B / 1215-085B",
@@ -156,6 +149,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SINAR SUNDA",
+        "berth": "02/12/2026 20:00",
+        "dep": "05/12/2026 06:35"
+      },
       {
         "name": "EVER BEFIT",
         "berth": "03/12/2026 10:15",
