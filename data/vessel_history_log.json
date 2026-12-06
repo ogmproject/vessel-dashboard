@@ -3545,8 +3545,8 @@
     "vessel_name": "BRIGHT COSMOS",
     "terminal": "TPS",
     "arrival": "2026-12-06T06:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-05T23:30:52.921309"
+    "departure": "2026-12-06T19:08:00",
+    "recorded_at": "2026-12-06T12:30:45.362740"
   },
   {
     "vessel_name": "COSCO HOUSTON",
