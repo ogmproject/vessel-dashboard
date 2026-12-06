@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:30:56+00:00",
+  "generated_at": "2026-12-06T02:00:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,14 +13,7 @@
         "name": "I3 - BRIGHT COSMOS",
         "code": "036S / 036N",
         "atb": "06/12/2026 06:20",
-        "etd": "05/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - ES TREASURE",
-        "code": "648S / 648S",
-        "atb": "04/12/2026 16:50",
-        "etd": "06/12/2026 07:30",
+        "etd": "06/12/2026 22:00",
         "verified": false
       }
     ],
@@ -168,6 +161,11 @@
     ],
     "movement": [
       {
+        "name": "ES TREASURE",
+        "berth": "04/12/2026 16:50",
+        "dep": "06/12/2026 08:02"
+      },
+      {
         "name": "CMA CGM INDIAN",
         "berth": "04/12/2026 01:00",
         "dep": "06/12/2026 03:15"
@@ -196,18 +194,24 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "COSCO HOUSTON",
         "code": "COHO054",
         "voyage": "145S         / 145N",
         "type": "INTERNATIONAL",
-        "etb": "06/12/2026 07:00",
-        "etd": "07/12/2026 15:00",
-        "openstack": "29/11/2026 08:00",
-        "closeC": "04/12/2026 16:00"
+        "atb": "06/12/2026 07:35",
+        "etd": "07/12/2026 15:00"
       },
+      {
+        "name": "7026",
+        "code": "7026",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "COSCO HOUSTON / COHO054",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "KABONGA BARU II",
         "code": "KARU001",

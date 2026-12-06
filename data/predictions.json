@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:30:45.192020",
+  "generated_at": "2026-12-06T02:00:53.053146",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -110,17 +110,6 @@
       "avg_dwelling_hours": 22.3,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "COSCO HOUSTON",
-      "terminal": "TL",
-      "last_arrival": "2026-10-30T20:12:00",
-      "predicted_next_arrival": "2026-12-01T11:20:00",
-      "avg_interval_days": 31.6,
-      "interval_stddev_days": 3.2,
-      "avg_dwelling_hours": 30.8,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "GSL MAMITSA",
@@ -338,7 +327,7 @@
       "predicted_next_arrival": "2026-12-11T22:02:51.428571",
       "avg_interval_days": 7.2,
       "interval_stddev_days": 3.6,
-      "avg_dwelling_hours": 27.9,
+      "avg_dwelling_hours": 28.7,
       "visits_recorded": 15,
       "confidence": "medium"
     },
@@ -1022,6 +1011,17 @@
       "interval_stddev_days": 4.5,
       "avg_dwelling_hours": 36.9,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "COSCO HOUSTON",
+      "terminal": "TL",
+      "last_arrival": "2026-12-06T07:35:00",
+      "predicted_next_arrival": "2027-01-08T13:28:00",
+      "avg_interval_days": 33.2,
+      "interval_stddev_days": 3.4,
+      "avg_dwelling_hours": 30.8,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
