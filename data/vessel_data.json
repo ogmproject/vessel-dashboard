@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:00:49+00:00",
+  "generated_at": "2026-12-06T21:30:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -304,17 +304,7 @@
         "imo": "9969948"
       }
     ],
-    "departed": [
-      {
-        "name": "SURABAYA VOYAGER",
-        "code": "SUER009",
-        "voyage": "2615S        / 2615N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "atb": "05/12/2026 11:52",
-        "atd": "06/12/2026 04:30"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
