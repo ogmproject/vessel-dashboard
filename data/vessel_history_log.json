@@ -3538,8 +3538,8 @@
     "vessel_name": "XIN YAN TAI",
     "terminal": "TPS",
     "arrival": "2026-12-06T02:40:00",
-    "departure": null,
-    "recorded_at": "2026-12-05T20:30:48.916636"
+    "departure": "2026-12-07T02:30:00",
+    "recorded_at": "2026-12-06T20:00:53.208450"
   },
   {
     "vessel_name": "BRIGHT COSMOS",

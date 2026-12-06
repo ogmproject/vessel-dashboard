@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-06T19:30:45+00:00",
+  "generated_at": "2026-12-06T20:00:53+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - XIN YAN TAI",
-        "code": "276S / 276N",
-        "atb": "06/12/2026 02:40",
-        "etd": "07/12/2026 01:00",
-        "verified": false
-      },
       {
         "name": "I2 - SINAR SULAWESI",
         "code": "105S / 105N",
@@ -168,6 +161,13 @@
     ],
     "movement": [
       {
+        "name": "XIN YAN TAI",
+        "berth": "06/12/2026 02:40",
+        "dep": "07/12/2026 02:30",
+        "mmsi": "413125000",
+        "imo": "9304801"
+      },
+      {
         "name": "BRIGHT COSMOS",
         "berth": "06/12/2026 06:20",
         "dep": "06/12/2026 19:08"
@@ -203,7 +203,7 @@
         "voyage": "145S         / 145N",
         "type": "INTERNATIONAL",
         "atb": "06/12/2026 07:35",
-        "etd": "07/12/2026 08:00"
+        "etd": "07/12/2026 06:00"
       },
       {
         "name": "7026",
