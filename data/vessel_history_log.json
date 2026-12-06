@@ -3561,5 +3561,12 @@
     "arrival": "2026-12-06T14:30:00",
     "departure": null,
     "recorded_at": "2026-12-06T08:00:57.302853"
+  },
+  {
+    "vessel_name": "AS PIA",
+    "terminal": "TPS",
+    "arrival": "2026-12-06T17:20:00",
+    "departure": null,
+    "recorded_at": "2026-12-06T11:30:45.025663"
   }
 ]
