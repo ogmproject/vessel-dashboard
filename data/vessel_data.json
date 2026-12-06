@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:00:48+00:00",
+  "generated_at": "2026-12-06T18:30:40+00:00",
   "tps": {
     "alongside": [
       {
@@ -191,16 +191,6 @@
         "name": "SINAR SUNDA",
         "berth": "02/12/2026 20:00",
         "dep": "05/12/2026 06:35"
-      },
-      {
-        "name": "EVER BEFIT",
-        "berth": "03/12/2026 10:15",
-        "dep": "04/12/2026 22:39"
-      },
-      {
-        "name": "MSC ALIZEE III",
-        "berth": "02/12/2026 17:00",
-        "dep": "04/12/2026 14:59"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
