@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:30:41.451688",
+  "generated_at": "2026-12-06T08:00:57.302853",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -143,17 +143,6 @@
       "avg_dwelling_hours": 13.7,
       "visits_recorded": 3,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "SINAR SULAWESI",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-28T07:20:00",
-      "predicted_next_arrival": "2026-12-06T19:35:25",
-      "avg_interval_days": 8.5,
-      "interval_stddev_days": 0.7,
-      "avg_dwelling_hours": 38.4,
-      "visits_recorded": 13,
-      "confidence": "high"
     },
     {
       "vessel_name": "EVER CANDID",
@@ -363,6 +352,17 @@
       "avg_dwelling_hours": 22.4,
       "visits_recorded": 3,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "SINAR SULAWESI",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-06T14:30:00",
+      "predicted_next_arrival": "2026-12-15T02:21:55.384615",
+      "avg_interval_days": 8.5,
+      "interval_stddev_days": 0.6,
+      "avg_dwelling_hours": 38.4,
+      "visits_recorded": 14,
+      "confidence": "high"
     },
     {
       "vessel_name": "MSC SPARKLE III",
