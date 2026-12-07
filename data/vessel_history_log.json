@@ -3566,8 +3566,8 @@
     "vessel_name": "AS PIA",
     "terminal": "TPS",
     "arrival": "2026-12-06T17:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-06T11:30:45.025663"
+    "departure": "2026-12-07T12:58:00",
+    "recorded_at": "2026-12-07T06:30:48.051116"
   },
   {
     "vessel_name": "KABONGA BARU II",
