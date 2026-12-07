@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:00:55+00:00",
+  "generated_at": "2026-12-07T11:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -159,6 +159,16 @@
         "openstack": "07/12/2026 02:00",
         "closeC": "11/12/2026 20:00",
         "closeD": "11/12/2026 23:00",
+        "verified": false
+      },
+      {
+        "name": "CMA CGM FORT DIAMANT",
+        "code": "KCS060S / KCS070N",
+        "eta": "12/12/2026 20:00",
+        "etd": "14/12/2026 17:30",
+        "openstack": "07/12/2026 20:00",
+        "closeC": "12/12/2026 14:00",
+        "closeD": "12/12/2026 17:00",
         "verified": false
       },
       {
