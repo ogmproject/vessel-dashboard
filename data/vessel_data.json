@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:43+00:00",
+  "generated_at": "2026-12-07T00:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -196,23 +196,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "COSCO HOUSTON",
-        "code": "COHO054",
-        "voyage": "145S         / 145N",
-        "type": "INTERNATIONAL",
-        "atb": "06/12/2026 07:35",
-        "etd": "07/12/2026 06:00"
-      },
-      {
-        "name": "7026",
-        "code": "7026",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "COSCO HOUSTON / COHO054",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "KABONGA BARU II",
@@ -304,7 +288,16 @@
         "imo": "9969948"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "COSCO HOUSTON",
+        "code": "COHO054",
+        "voyage": "145S         / 145N",
+        "type": "INTERNATIONAL",
+        "atb": "06/12/2026 07:35",
+        "atd": "07/12/2026 06:42"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
