@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:30:47+00:00",
+  "generated_at": "2026-12-07T17:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -248,16 +248,6 @@
         "name": "CMA CGM INDIAN",
         "berth": "04/12/2026 01:00",
         "dep": "06/12/2026 03:15"
-      },
-      {
-        "name": "EVER BLINK",
-        "berth": "05/12/2026 02:56",
-        "dep": "05/12/2026 21:40"
-      },
-      {
-        "name": "SINAR SUNDA",
-        "berth": "02/12/2026 20:00",
-        "dep": "05/12/2026 06:35"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
