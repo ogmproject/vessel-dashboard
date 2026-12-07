@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:30:52+00:00",
+  "generated_at": "2026-12-07T06:00:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -18,16 +18,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "KOTA MAKMUR",
-        "code": "0638S / 0638N",
-        "eta": "05/12/2026 03:00",
-        "etd": "07/12/2026 05:30",
-        "openstack": "30/11/2026 03:00",
-        "closeC": "04/12/2026 21:00",
-        "closeD": "05/12/2026 00:00",
-        "verified": false
-      },
       {
         "name": "ES TREASURE",
         "code": "649N / 649N",
@@ -76,6 +66,16 @@
         "openstack": "03/12/2026 08:00",
         "closeC": "08/12/2026 02:00",
         "closeD": "08/12/2026 05:00",
+        "verified": false
+      },
+      {
+        "name": "KOTA MAKMUR",
+        "code": "0638S / 0638N",
+        "eta": "08/12/2026 08:00",
+        "etd": "09/12/2026 02:30",
+        "openstack": "30/11/2026 03:00",
+        "closeC": "04/12/2026 21:00",
+        "closeD": "05/12/2026 00:00",
         "verified": false
       },
       {
@@ -187,6 +187,18 @@
         "closeC": "12/12/2026 20:00",
         "closeD": "12/12/2026 23:00",
         "verified": false
+      },
+      {
+        "name": "HYUNDAI UNITY",
+        "code": "0187S / 0187N",
+        "eta": "14/12/2026 12:00",
+        "etd": "16/12/2026 03:30",
+        "openstack": "03/12/2026 12:54",
+        "closeC": "08/12/2026 06:54",
+        "closeD": "08/12/2026 09:54",
+        "verified": false,
+        "mmsi": "538007483",
+        "imo": "9330719"
       }
     ],
     "movement": [
