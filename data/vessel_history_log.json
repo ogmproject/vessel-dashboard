@@ -3559,8 +3559,8 @@
     "vessel_name": "SINAR SULAWESI",
     "terminal": "TPS",
     "arrival": "2026-12-06T14:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-06T08:00:57.302853"
+    "departure": "2026-12-07T23:54:00",
+    "recorded_at": "2026-12-07T17:30:47.469646"
   },
   {
     "vessel_name": "AS PIA",
