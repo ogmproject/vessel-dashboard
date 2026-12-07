@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:30:45+00:00",
+  "generated_at": "2026-12-07T23:00:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -258,13 +258,6 @@
         "etd": "08/12/2026 11:00"
       },
       {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "etd": "08/12/2026 05:00"
-      },
-      {
         "name": "8726",
         "code": "8726",
         "carrier": "PT. TEMAS SHIPPING",
@@ -276,7 +269,9 @@
         "code": "6826",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "KABONGA BARU II / KARU001",
-        "type": "INTERNATIONAL"
+        "type": "INTERNATIONAL",
+        "atb": "07/12/2026 10:34",
+        "etd": "08/12/2026 05:00"
       }
     ],
     "schedule": [
