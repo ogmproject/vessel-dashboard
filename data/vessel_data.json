@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:30:49+00:00",
+  "generated_at": "2026-12-08T09:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -281,9 +281,9 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "8726",
-        "code": "8726",
-        "carrier": "PT. TEMAS SHIPPING",
+        "name": "2646S",
+        "code": "2646N",
+        "carrier": "PT. FORECASTLE INDONESIA",
         "voyage": "KABONGA BARU II / KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
