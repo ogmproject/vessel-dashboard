@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:30:54+00:00",
+  "generated_at": "2026-12-08T11:01:03+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,8 +276,10 @@
         "etd": "09/12/2026 00:00"
       },
       {
-        "name": "HAPPY LUCKY",
-        "code": "HAKY013",
+        "name": "261024S",
+        "code": "261024N",
+        "carrier": "PT. PULAU LAUT LINE",
+        "voyage": "HAPPY LUCKY / HAKY013",
         "type": "INTERNATIONAL"
       },
       {
@@ -310,7 +312,7 @@
         "etb": "08/12/2026 18:00",
         "etd": "09/12/2026 10:30",
         "openstack": "03/12/2026 18:00",
-        "closeC": "08/12/2026 23:30"
+        "closeC": "09/12/2026 20:00"
       },
       {
         "name": "BELAWAN",
