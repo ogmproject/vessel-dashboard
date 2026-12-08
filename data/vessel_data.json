@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:01:03+00:00",
+  "generated_at": "2026-12-08T11:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "0638S / 0638N",
         "atb": "08/12/2026 08:05",
         "etd": "08/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - GSL MAMITSA",
-        "code": "023S / 023N",
-        "atb": "07/12/2026 19:40",
-        "etd": "08/12/2026 17:15",
         "verified": false
       },
       {
@@ -226,9 +219,34 @@
         "verified": false,
         "mmsi": "538007483",
         "imo": "9330719"
+      },
+      {
+        "name": "SINAR SULAWESI",
+        "code": "106S / 106N",
+        "eta": "14/12/2026 12:00",
+        "etd": "16/12/2026 07:30",
+        "openstack": "09/12/2026 12:00",
+        "closeC": "14/12/2026 06:00",
+        "closeD": "14/12/2026 09:00",
+        "verified": false
+      },
+      {
+        "name": "KOTA JOHAN",
+        "code": "0082E / 0082W",
+        "eta": "15/12/2026 14:00",
+        "etd": "17/12/2026 18:30",
+        "openstack": "10/12/2026 14:00",
+        "closeC": "15/12/2026 08:00",
+        "closeD": "15/12/2026 11:00",
+        "verified": false
       }
     ],
     "movement": [
+      {
+        "name": "GSL MAMITSA",
+        "berth": "07/12/2026 19:40",
+        "dep": "08/12/2026 18:19"
+      },
       {
         "name": "SINAR SULAWESI",
         "berth": "06/12/2026 14:30",
