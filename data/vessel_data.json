@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:30:53+00:00",
+  "generated_at": "2026-12-08T08:00:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,13 +276,6 @@
         "etd": "09/12/2026 00:00"
       },
       {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "etd": "08/12/2026 06:00"
-      },
-      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
         "type": "INTERNATIONAL"
@@ -292,10 +285,23 @@
         "code": "6826",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "KABONGA BARU II / KARU001",
-        "type": "INTERNATIONAL"
+        "type": "INTERNATIONAL",
+        "atb": "07/12/2026 10:34",
+        "etd": "08/12/2026 06:00"
       }
     ],
     "schedule": [
+      {
+        "name": "KMTC YOKOHAMA",
+        "code": "KMHA032",
+        "voyage": "2611E        / 2612W",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "etb": "07/12/2026 20:00",
+        "etd": "08/12/2026 13:30",
+        "openstack": "02/12/2026 20:00",
+        "closeC": "08/12/2026 08:00"
+      },
       {
         "name": "MERATUS KARIMUN",
         "code": "MEIU025",
@@ -305,17 +311,6 @@
         "etd": "09/12/2026 10:30",
         "openstack": "03/12/2026 18:00",
         "closeC": "08/12/2026 17:00"
-      },
-      {
-        "name": "KMTC YOKOHAMA",
-        "code": "KMHA032",
-        "voyage": "2611E        / 2612W",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "08/12/2026 21:00",
-        "etd": "09/12/2026 20:00",
-        "openstack": "02/12/2026 20:00",
-        "closeC": "08/12/2026 13:00"
       },
       {
         "name": "BELAWAN",
