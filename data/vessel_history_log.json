@@ -3603,5 +3603,12 @@
     "arrival": "2026-12-08T05:05:00",
     "departure": null,
     "recorded_at": "2026-12-07T22:30:45.723918"
+  },
+  {
+    "vessel_name": "HAPPY LUCKY",
+    "terminal": "TL",
+    "arrival": "2026-12-08T07:48:00",
+    "departure": null,
+    "recorded_at": "2026-12-08T01:01:05.119271"
   }
 ]

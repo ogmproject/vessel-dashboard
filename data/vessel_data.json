@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:31:01+00:00",
+  "generated_at": "2026-12-08T01:01:05+00:00",
   "tps": {
     "alongside": [
       {
@@ -250,12 +250,26 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "HAPPY LUCKY",
+        "code": "HAKY013",
+        "voyage": "2646S        / 2646N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. FORECASTLE INDONESIA",
+        "atb": "08/12/2026 07:48",
+        "etd": "09/12/2026 04:00"
+      },
+      {
         "name": "MARINA AURORA",
         "code": "MAAU013",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "07/12/2026 20:12",
         "etd": "08/12/2026 10:00"
+      },
+      {
+        "name": "HAPPY LUCKY",
+        "code": "HAKY013",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "8726",
@@ -285,17 +299,6 @@
         "etd": "08/12/2026 13:30",
         "openstack": "02/12/2026 20:00",
         "closeC": "07/12/2026 23:00"
-      },
-      {
-        "name": "HAPPY LUCKY",
-        "code": "HAKY013",
-        "voyage": "2646S        / 2646N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. FORECASTLE INDONESIA",
-        "etb": "08/12/2026 08:00",
-        "etd": "09/12/2026 04:00",
-        "openstack": "03/12/2026 02:00",
-        "closeC": "07/12/2026 20:00"
       },
       {
         "name": "MERATUS KARIMUN",

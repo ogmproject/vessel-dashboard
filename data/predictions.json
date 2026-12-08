@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:31:01.986488",
+  "generated_at": "2026-12-08T01:01:05.119271",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -196,17 +196,6 @@
       "avg_interval_days": 30.6,
       "interval_stddev_days": 0.5,
       "avg_dwelling_hours": 26.2,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "HAPPY LUCKY",
-      "terminal": "TL",
-      "last_arrival": "2026-11-04T19:05:00",
-      "predicted_next_arrival": "2026-12-09T03:48:00",
-      "avg_interval_days": 34.4,
-      "interval_stddev_days": 3.9,
-      "avg_dwelling_hours": 20.7,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -1023,6 +1012,17 @@
       "avg_dwelling_hours": 15.2,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "HAPPY LUCKY",
+      "terminal": "TL",
+      "last_arrival": "2026-12-08T07:48:00",
+      "predicted_next_arrival": "2027-01-11T09:51:00",
+      "avg_interval_days": 34.1,
+      "interval_stddev_days": 3.2,
+      "avg_dwelling_hours": 20.7,
+      "visits_recorded": 4,
+      "confidence": "medium"
     },
     {
       "vessel_name": "MSC VAIGA III",
