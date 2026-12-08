@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:00:53.098376",
+  "generated_at": "2026-12-08T16:19:03.962528",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1043,6 +1043,17 @@
       "avg_interval_days": 43.2,
       "interval_stddev_days": 10.8,
       "avg_dwelling_hours": 20.4,
+      "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "KMTC YOKOHAMA",
+      "terminal": "TL",
+      "last_arrival": "2026-12-08T23:05:00",
+      "predicted_next_arrival": "2027-01-23T23:07:30",
+      "avg_interval_days": 46.0,
+      "interval_stddev_days": 12.7,
+      "avg_dwelling_hours": 23.0,
       "visits_recorded": 3,
       "confidence": "medium"
     },

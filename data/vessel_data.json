@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:00:53+00:00",
+  "generated_at": "2026-12-08T16:19:03+00:00",
   "tps": {
     "alongside": [
       {
@@ -280,6 +280,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "KMTC YOKOHAMA",
+        "code": "KMHA032",
+        "voyage": "2611E        / 2612W",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "08/12/2026 23:05",
+        "etd": "09/12/2026 22:00"
+      },
+      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
         "voyage": "2646S        / 2646N",
@@ -287,6 +296,11 @@
         "carrier": "PT. FORECASTLE INDONESIA",
         "atb": "08/12/2026 07:48",
         "etd": "08/12/2026 23:00"
+      },
+      {
+        "name": "KMTC YOKOHAMA",
+        "code": "KMHA032",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "261024S",
@@ -315,17 +329,6 @@
         "etd": "09/12/2026 10:30",
         "openstack": "03/12/2026 18:00",
         "closeC": "09/12/2026 20:00"
-      },
-      {
-        "name": "KMTC YOKOHAMA",
-        "code": "KMHA032",
-        "voyage": "2611E        / 2612W",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "08/12/2026 23:00",
-        "etd": "09/12/2026 22:00",
-        "openstack": "03/12/2026 23:00",
-        "closeC": "08/12/2026 08:00"
       },
       {
         "name": "BELAWAN",
