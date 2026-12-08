@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-08T09:30:54+00:00",
+  "generated_at": "2026-12-08T10:00:54+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA MAKMUR",
         "code": "0638S / 0638N",
         "atb": "08/12/2026 08:05",
-        "etd": "11/12/2026 02:30",
+        "etd": "08/12/2026 22:00",
         "verified": false
       },
       {
         "name": "I3 - GSL MAMITSA",
         "code": "023S / 023N",
         "atb": "07/12/2026 19:40",
-        "etd": "08/12/2026 15:00",
+        "etd": "08/12/2026 17:15",
         "verified": false
       },
       {
         "name": "I1 - EVER CANDID",
         "code": "0564-093S / 0564-093N",
         "atb": "08/12/2026 05:05",
-        "etd": "08/12/2026 20:00",
+        "etd": "08/12/2026 18:00",
         "verified": false
       }
     ],
