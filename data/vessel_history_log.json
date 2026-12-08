@@ -3598,6 +3598,13 @@
     "recorded_at": "2026-12-08T09:00:55.780055"
   },
   {
+    "vessel_name": "261024S",
+    "terminal": "TL",
+    "arrival": "2026-12-07T10:34:00",
+    "departure": null,
+    "recorded_at": "2026-12-08T18:01:01.520100"
+  },
+  {
     "vessel_name": "GSL MAMITSA",
     "terminal": "TPS",
     "arrival": "2026-12-07T19:40:00",
@@ -3622,8 +3629,8 @@
     "vessel_name": "HAPPY LUCKY",
     "terminal": "TL",
     "arrival": "2026-12-08T07:48:00",
-    "departure": null,
-    "recorded_at": "2026-12-08T01:01:05.119271"
+    "departure": "2026-12-09T00:27:00",
+    "recorded_at": "2026-12-08T18:01:01.520100"
   },
   {
     "vessel_name": "KOTA MAKMUR",

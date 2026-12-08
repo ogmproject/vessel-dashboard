@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:30:52+00:00",
+  "generated_at": "2026-12-08T18:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -274,15 +274,6 @@
         "etd": "09/12/2026 22:00"
       },
       {
-        "name": "HAPPY LUCKY",
-        "code": "HAKY013",
-        "voyage": "2646S        / 2646N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. FORECASTLE INDONESIA",
-        "atb": "08/12/2026 07:48",
-        "etd": "08/12/2026 23:00"
-      },
-      {
         "name": "0626",
         "code": "0626",
         "carrier": "PT. MENTARI MAS MULTIMODA",
@@ -293,13 +284,6 @@
         "name": "261024S",
         "code": "261024N",
         "carrier": "PT. PULAU LAUT LINE",
-        "voyage": "HAPPY LUCKY / HAKY013",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "2646S",
-        "code": "2646N",
-        "carrier": "PT. FORECASTLE INDONESIA",
         "voyage": "KABONGA BARU II / KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
@@ -415,6 +399,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "HAPPY LUCKY",
+        "code": "HAKY013",
+        "voyage": "2646S        / 2646N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. FORECASTLE INDONESIA",
+        "atb": "08/12/2026 07:48",
+        "atd": "09/12/2026 00:27"
+      },
       {
         "name": "MARINA AURORA",
         "code": "MAAU013",
