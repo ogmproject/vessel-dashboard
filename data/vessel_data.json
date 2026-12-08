@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:00:54+00:00",
+  "generated_at": "2026-12-08T02:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -264,6 +264,13 @@
         "etd": "08/12/2026 10:00"
       },
       {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "atb": "07/12/2026 10:34",
+        "etd": "08/12/2026 06:00"
+      },
+      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
         "type": "INTERNATIONAL"
@@ -280,9 +287,7 @@
         "code": "6826",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "KABONGA BARU II / KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "etd": "08/12/2026 06:00"
+        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
