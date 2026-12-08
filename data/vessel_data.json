@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:00:58+00:00",
+  "generated_at": "2026-12-08T17:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -283,8 +283,10 @@
         "etd": "08/12/2026 23:00"
       },
       {
-        "name": "KMTC YOKOHAMA",
-        "code": "KMHA032",
+        "name": "0626",
+        "code": "0626",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "KMTC YOKOHAMA / KMHA032",
         "type": "INTERNATIONAL"
       },
       {
