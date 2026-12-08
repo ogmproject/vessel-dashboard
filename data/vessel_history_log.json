@@ -3610,5 +3610,12 @@
     "arrival": "2026-12-08T07:48:00",
     "departure": null,
     "recorded_at": "2026-12-08T01:01:05.119271"
+  },
+  {
+    "vessel_name": "KOTA MAKMUR",
+    "terminal": "TPS",
+    "arrival": "2026-12-08T08:05:00",
+    "departure": null,
+    "recorded_at": "2026-12-08T01:30:47.836559"
   }
 ]
