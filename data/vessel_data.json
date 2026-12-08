@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-08T19:00:59+00:00",
+  "generated_at": "2026-12-08T19:31:00+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - KOTA MAKMUR",
-        "code": "0638S / 0638N",
-        "atb": "08/12/2026 08:05",
-        "etd": "08/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "I3 - ES TREASURE",
         "code": "649N / 649N",
@@ -232,6 +225,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "KOTA MAKMUR",
+        "berth": "08/12/2026 08:05",
+        "dep": "09/12/2026 02:11"
+      },
       {
         "name": "EVER CANDID",
         "berth": "08/12/2026 05:05",

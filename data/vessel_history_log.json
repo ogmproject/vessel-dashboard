@@ -3636,8 +3636,8 @@
     "vessel_name": "KOTA MAKMUR",
     "terminal": "TPS",
     "arrival": "2026-12-08T08:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-08T01:30:47.836559"
+    "departure": "2026-12-09T02:11:00",
+    "recorded_at": "2026-12-08T19:31:00.635372"
   },
   {
     "vessel_name": "ES TREASURE",
