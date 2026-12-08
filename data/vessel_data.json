@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:30:50+00:00",
+  "generated_at": "2026-12-08T03:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -186,6 +186,26 @@
         "verified": false
       },
       {
+        "name": "XIN YAN TIAN",
+        "code": "123S / 123N",
+        "eta": "13/12/2026 12:00",
+        "etd": "15/12/2026 05:30",
+        "openstack": "08/12/2026 12:00",
+        "closeC": "13/12/2026 06:00",
+        "closeD": "13/12/2026 09:00",
+        "verified": false
+      },
+      {
+        "name": "SITC SHEKOU",
+        "code": "2624S / 2625N",
+        "eta": "14/12/2026 05:00",
+        "etd": "15/12/2026 00:30",
+        "openstack": "09/12/2026 05:00",
+        "closeC": "13/12/2026 23:00",
+        "closeD": "14/12/2026 02:00",
+        "verified": false
+      },
+      {
         "name": "AREZOO",
         "code": "SCY1205 / SCY1205",
         "eta": "14/12/2026 10:00",
@@ -264,13 +284,6 @@
         "etd": "08/12/2026 10:00"
       },
       {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "etd": "08/12/2026 06:00"
-      },
-      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
         "type": "INTERNATIONAL"
@@ -287,7 +300,9 @@
         "code": "6826",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "KABONGA BARU II / KARU001",
-        "type": "INTERNATIONAL"
+        "type": "INTERNATIONAL",
+        "atb": "07/12/2026 10:34",
+        "etd": "08/12/2026 06:00"
       }
     ],
     "schedule": [
