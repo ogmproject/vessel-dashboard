@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:30:47+00:00",
+  "generated_at": "2026-12-08T06:00:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,23 +276,8 @@
         "etd": "09/12/2026 04:00"
       },
       {
-        "name": "MARINA AURORA",
-        "code": "MAAU013",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "07/12/2026 20:12",
-        "etd": "08/12/2026 10:00"
-      },
-      {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "8726",
-        "code": "8726",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "MARINA AURORA / MAAU013",
         "type": "INTERNATIONAL"
       },
       {
@@ -424,7 +409,16 @@
         "closeC": "13/12/2026 14:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "MARINA AURORA",
+        "code": "MAAU013",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "07/12/2026 20:12",
+        "atd": "08/12/2026 12:33"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
