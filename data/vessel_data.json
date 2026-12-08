@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:30:50+00:00",
+  "generated_at": "2026-12-08T15:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -8,19 +8,16 @@
         "atb": "08/12/2026 08:05",
         "etd": "08/12/2026 22:00",
         "verified": false
+      },
+      {
+        "name": "I3 - ES TREASURE",
+        "code": "649N / 649N",
+        "atb": "08/12/2026 21:55",
+        "etd": "10/12/2026 10:31",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "ES TREASURE",
-        "code": "649N / 649N",
-        "eta": "07/12/2026 00:01",
-        "etd": "10/12/2026 10:31",
-        "openstack": "02/12/2026 00:00",
-        "closeC": "06/12/2026 18:00",
-        "closeD": "06/12/2026 21:00",
-        "verified": false
-      },
       {
         "name": "HUA DA 618",
         "code": "CS20U0S / CS20V0N",

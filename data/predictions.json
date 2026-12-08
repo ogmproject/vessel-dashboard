@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:30:50.297003",
+  "generated_at": "2026-12-08T15:00:56.551260",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -266,17 +266,6 @@
       "confidence": "high"
     },
     {
-      "vessel_name": "ES TREASURE",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-04T16:50:00",
-      "predicted_next_arrival": "2026-12-11T22:02:51.428571",
-      "avg_interval_days": 7.2,
-      "interval_stddev_days": 3.6,
-      "avg_dwelling_hours": 28.7,
-      "visits_recorded": 15,
-      "confidence": "medium"
-    },
-    {
       "vessel_name": "SIMAG SHANGHAI",
       "terminal": "TPS",
       "last_arrival": "2026-11-22T00:05:00",
@@ -319,6 +308,17 @@
       "avg_dwelling_hours": 38.0,
       "visits_recorded": 14,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "ES TREASURE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-08T21:55:00",
+      "predicted_next_arrival": "2026-12-15T22:19:20",
+      "avg_interval_days": 7.0,
+      "interval_stddev_days": 3.6,
+      "avg_dwelling_hours": 28.7,
+      "visits_recorded": 16,
+      "confidence": "medium"
     },
     {
       "vessel_name": "MSC SPARKLE III",

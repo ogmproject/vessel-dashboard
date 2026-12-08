@@ -3631,5 +3631,12 @@
     "arrival": "2026-12-08T08:05:00",
     "departure": null,
     "recorded_at": "2026-12-08T01:30:47.836559"
+  },
+  {
+    "vessel_name": "ES TREASURE",
+    "terminal": "TPS",
+    "arrival": "2026-12-08T21:55:00",
+    "departure": null,
+    "recorded_at": "2026-12-08T15:00:56.551260"
   }
 ]
