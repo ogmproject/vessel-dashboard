@@ -3615,8 +3615,8 @@
     "vessel_name": "EVER CANDID",
     "terminal": "TPS",
     "arrival": "2026-12-08T05:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-07T22:30:45.723918"
+    "departure": "2026-12-08T18:41:00",
+    "recorded_at": "2026-12-08T12:00:53.238507"
   },
   {
     "vessel_name": "HAPPY LUCKY",
