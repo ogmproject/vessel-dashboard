@@ -3659,5 +3659,12 @@
     "arrival": "2026-12-08T23:05:00",
     "departure": null,
     "recorded_at": "2026-12-08T16:19:03.962528"
+  },
+  {
+    "vessel_name": "MSC ELBA III",
+    "terminal": "TPS",
+    "arrival": "2026-12-09T07:55:00",
+    "departure": null,
+    "recorded_at": "2026-12-09T01:00:54.442161"
   }
 ]

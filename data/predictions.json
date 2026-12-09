@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:30:49.159818",
+  "generated_at": "2026-12-09T01:00:54.442161",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -76,17 +76,6 @@
       "interval_stddev_days": 10.6,
       "avg_dwelling_hours": 24.9,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MSC ELBA III",
-      "terminal": "TPS",
-      "last_arrival": "2026-10-31T02:35:00",
-      "predicted_next_arrival": "2026-11-27T06:55:00",
-      "avg_interval_days": 27.2,
-      "interval_stddev_days": 23.7,
-      "avg_dwelling_hours": 25.0,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -999,6 +988,17 @@
       "avg_interval_days": 33.2,
       "interval_stddev_days": 3.4,
       "avg_dwelling_hours": 28.9,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MSC ELBA III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-09T07:55:00",
+      "predicted_next_arrival": "2027-01-09T12:35:00",
+      "avg_interval_days": 31.2,
+      "interval_stddev_days": 20.2,
+      "avg_dwelling_hours": 25.0,
       "visits_recorded": 4,
       "confidence": "medium"
     },
