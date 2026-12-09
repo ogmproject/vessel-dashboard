@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:00:56+00:00",
+  "generated_at": "2026-12-09T06:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -300,6 +300,18 @@
         "imo": "9412828"
       },
       {
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "voyage": "036E         / 037W",
+        "type": "INTERNATIONAL",
+        "etb": "10/12/2026 08:00",
+        "etd": "11/12/2026 02:00",
+        "openstack": "05/12/2026 08:00",
+        "closeC": "10/12/2026 02:00",
+        "mmsi": "538011074",
+        "imo": "9969948"
+      },
+      {
         "name": "YM CENTENNIAL",
         "code": "YMAL009",
         "voyage": "073S         / 073N",
@@ -311,18 +323,6 @@
         "closeC": "09/12/2026 23:00",
         "mmsi": "636019895",
         "imo": "9864538"
-      },
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
-        "voyage": "036E         / 037W",
-        "type": "INTERNATIONAL",
-        "etb": "10/12/2026 08:00",
-        "etd": "11/12/2026 02:00",
-        "openstack": "05/12/2026 08:00",
-        "closeC": "10/12/2026 02:00",
-        "mmsi": "538011074",
-        "imo": "9969948"
       },
       {
         "name": "MERATUS KARIMUN",
@@ -401,6 +401,16 @@
         "etd": "15/12/2026 10:30",
         "openstack": "09/12/2026 12:00",
         "closeC": "13/12/2026 18:00"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI031",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "15/12/2026 00:00",
+        "etd": "16/12/2026 08:30",
+        "openstack": "10/12/2026 00:00",
+        "closeC": "12/12/2026 18:00"
       }
     ],
     "departed": [
