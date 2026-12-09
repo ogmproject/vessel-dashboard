@@ -3694,5 +3694,12 @@
     "arrival": "2026-12-09T21:55:00",
     "departure": null,
     "recorded_at": "2026-12-09T15:01:01.552212"
+  },
+  {
+    "vessel_name": "SEVILLIA",
+    "terminal": "TPS",
+    "arrival": "2026-12-10T03:05:00",
+    "departure": null,
+    "recorded_at": "2026-12-09T20:30:52.425653"
   }
 ]

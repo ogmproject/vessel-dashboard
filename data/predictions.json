@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:00:56.838102",
+  "generated_at": "2026-12-09T20:30:52.425653",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1054,6 +1054,17 @@
       "avg_interval_days": 46.0,
       "interval_stddev_days": 12.7,
       "avg_dwelling_hours": 22.4,
+      "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "SEVILLIA",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-10T03:05:00",
+      "predicted_next_arrival": "2027-01-26T12:27:30",
+      "avg_interval_days": 47.4,
+      "interval_stddev_days": 1.0,
+      "avg_dwelling_hours": 7.3,
       "visits_recorded": 3,
       "confidence": "medium"
     },
