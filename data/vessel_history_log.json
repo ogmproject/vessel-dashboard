@@ -3673,5 +3673,12 @@
     "arrival": "2026-12-09T18:20:00",
     "departure": null,
     "recorded_at": "2026-12-09T11:30:54.666535"
+  },
+  {
+    "vessel_name": "HUA DA 618",
+    "terminal": "TPS",
+    "arrival": "2026-12-09T19:38:00",
+    "departure": null,
+    "recorded_at": "2026-12-09T13:00:58.258171"
   }
 ]

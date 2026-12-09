@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:30:49+00:00",
+  "generated_at": "2026-12-09T13:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -15,19 +15,16 @@
         "atb": "08/12/2026 21:55",
         "etd": "09/12/2026 23:00",
         "verified": false
+      },
+      {
+        "name": "I2 - HUA DA 618",
+        "code": "CS20U0S / CS20V0N",
+        "atb": "09/12/2026 19:38",
+        "etd": "11/12/2026 03:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "HUA DA 618",
-        "code": "CS20U0S / CS20V0N",
-        "eta": "09/12/2026 15:00",
-        "etd": "11/12/2026 03:00",
-        "openstack": "03/12/2026 01:00",
-        "closeC": "07/12/2026 19:00",
-        "closeD": "07/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "WAN HAI 313",
         "code": "S286 / N287",
