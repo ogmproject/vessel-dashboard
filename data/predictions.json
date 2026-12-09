@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:30:49.271390",
+  "generated_at": "2026-12-09T15:01:01.552212",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -86,17 +86,6 @@
       "avg_interval_days": 20.9,
       "interval_stddev_days": 1.3,
       "avg_dwelling_hours": 12.2,
-      "visits_recorded": 4,
-      "confidence": "high"
-    },
-    {
-      "vessel_name": "EVER BEAMY",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-03T04:00:00",
-      "predicted_next_arrival": "2026-11-30T16:55:00",
-      "avg_interval_days": 27.5,
-      "interval_stddev_days": 2.0,
-      "avg_dwelling_hours": 22.3,
       "visits_recorded": 4,
       "confidence": "high"
     },
@@ -978,6 +967,17 @@
       "interval_stddev_days": 3.4,
       "avg_dwelling_hours": 28.9,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "EVER BEAMY",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-09T21:55:00",
+      "predicted_next_arrival": "2027-01-08T18:05:00",
+      "avg_interval_days": 29.8,
+      "interval_stddev_days": 4.3,
+      "avg_dwelling_hours": 22.3,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {
