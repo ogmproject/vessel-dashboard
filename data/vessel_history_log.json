@@ -3666,5 +3666,12 @@
     "arrival": "2026-12-09T07:55:00",
     "departure": null,
     "recorded_at": "2026-12-09T01:00:54.442161"
+  },
+  {
+    "vessel_name": "BELAWAN",
+    "terminal": "TL",
+    "arrival": "2026-12-09T18:20:00",
+    "departure": null,
+    "recorded_at": "2026-12-09T11:30:54.666535"
   }
 ]

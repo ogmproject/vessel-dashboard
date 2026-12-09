@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:00:59+00:00",
+  "generated_at": "2026-12-09T11:30:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -260,6 +260,17 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "BELAWAN",
+        "code": "BEAN016",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "09/12/2026 18:20",
+        "etd": "10/12/2026 12:00",
+        "mmsi": "477883500",
+        "imo": "9412828"
+      },
+      {
         "name": "KMTC YOKOHAMA",
         "code": "KMHA032",
         "voyage": "2611E        / 2612W",
@@ -267,6 +278,13 @@
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "08/12/2026 23:05",
         "etd": "09/12/2026 18:00"
+      },
+      {
+        "name": "BELAWAN",
+        "code": "BEAN016",
+        "type": "INTERNATIONAL",
+        "mmsi": "477883500",
+        "imo": "9412828"
       },
       {
         "name": "0626",
@@ -287,17 +305,16 @@
     ],
     "schedule": [
       {
-        "name": "BELAWAN",
-        "code": "BEAN016",
-        "voyage": "2611S        / 2611N",
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "voyage": "036E         / 037W",
         "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "09/12/2026 16:00",
-        "etd": "10/12/2026 12:00",
-        "openstack": "04/12/2026 16:00",
-        "closeC": "09/12/2026 11:00",
-        "mmsi": "477883500",
-        "imo": "9412828"
+        "etb": "10/12/2026 08:00",
+        "etd": "11/12/2026 02:00",
+        "openstack": "05/12/2026 08:00",
+        "closeC": "10/12/2026 02:00",
+        "mmsi": "538011074",
+        "imo": "9969948"
       },
       {
         "name": "YM CENTENNIAL",
@@ -311,18 +328,6 @@
         "closeC": "09/12/2026 23:00",
         "mmsi": "636019895",
         "imo": "9864538"
-      },
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
-        "voyage": "036E         / 037W",
-        "type": "INTERNATIONAL",
-        "etb": "10/12/2026 08:00",
-        "etd": "11/12/2026 02:00",
-        "openstack": "05/12/2026 08:00",
-        "closeC": "10/12/2026 02:00",
-        "mmsi": "538011074",
-        "imo": "9969948"
       },
       {
         "name": "MERATUS KARIMUN",

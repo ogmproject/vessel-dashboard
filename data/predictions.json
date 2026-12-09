@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:00:59.481053",
+  "generated_at": "2026-12-09T11:30:54.666535",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -207,17 +207,6 @@
       "avg_interval_days": 30.8,
       "interval_stddev_days": 0.5,
       "avg_dwelling_hours": 30.5,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "BELAWAN",
-      "terminal": "TL",
-      "last_arrival": "2026-11-07T18:25:00",
-      "predicted_next_arrival": "2026-12-10T00:22:30",
-      "avg_interval_days": 32.2,
-      "interval_stddev_days": 0.9,
-      "avg_dwelling_hours": 18.5,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -1010,6 +999,17 @@
       "avg_interval_days": 35.2,
       "interval_stddev_days": 0.4,
       "avg_dwelling_hours": 15.2,
+      "visits_recorded": 4,
+      "confidence": "high"
+    },
+    {
+      "vessel_name": "BELAWAN",
+      "terminal": "TL",
+      "last_arrival": "2026-12-09T18:20:00",
+      "predicted_next_arrival": "2027-01-10T22:16:40",
+      "avg_interval_days": 32.2,
+      "interval_stddev_days": 0.7,
+      "avg_dwelling_hours": 18.5,
       "visits_recorded": 4,
       "confidence": "high"
     },
