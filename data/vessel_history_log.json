@@ -3605,6 +3605,13 @@
     "recorded_at": "2026-12-08T18:01:01.520100"
   },
   {
+    "vessel_name": "2611E",
+    "terminal": "TL",
+    "arrival": "2026-12-07T10:34:00",
+    "departure": null,
+    "recorded_at": "2026-12-09T00:30:49.159818"
+  },
+  {
     "vessel_name": "GSL MAMITSA",
     "terminal": "TPS",
     "arrival": "2026-12-07T19:40:00",
