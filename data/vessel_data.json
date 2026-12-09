@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:00:58+00:00",
+  "generated_at": "2026-12-09T13:30:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,7 +20,7 @@
         "name": "I2 - HUA DA 618",
         "code": "CS20U0S / CS20V0N",
         "atb": "09/12/2026 19:38",
-        "etd": "11/12/2026 03:00",
+        "etd": "11/12/2026 06:00",
         "verified": false
       }
     ],
@@ -208,6 +208,16 @@
         "verified": false
       },
       {
+        "name": "HE SHUN",
+        "code": "FDX0T0S / FDX0T0S",
+        "eta": "15/12/2026 01:00",
+        "etd": "16/12/2026 08:30",
+        "openstack": "07/12/2026 05:00",
+        "closeC": "09/12/2026 23:00",
+        "closeD": "10/12/2026 02:00",
+        "verified": false
+      },
+      {
         "name": "KOTA JOHAN",
         "code": "0082E / 0082W",
         "eta": "15/12/2026 14:00",
@@ -268,15 +278,6 @@
         "imo": "9412828"
       },
       {
-        "name": "KMTC YOKOHAMA",
-        "code": "KMHA032",
-        "voyage": "2611E        / 2612W",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "08/12/2026 23:05",
-        "etd": "09/12/2026 18:00"
-      },
-      {
         "name": "BELAWAN",
         "code": "BEAN016",
         "type": "INTERNATIONAL",
@@ -287,13 +288,6 @@
         "name": "0626",
         "code": "0626",
         "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "KMTC YOKOHAMA / KMHA032",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "2611E",
-        "code": "2612W",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "voyage": "KABONGA BARU II / KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
@@ -416,6 +410,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "KMTC YOKOHAMA",
+        "code": "KMHA032",
+        "voyage": "2611E        / 2612W",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "08/12/2026 23:05",
+        "atd": "09/12/2026 20:14"
+      },
       {
         "name": "HAPPY LUCKY",
         "code": "HAKY013",
