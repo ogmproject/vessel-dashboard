@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T19:30:52+00:00",
+  "generated_at": "2026-12-09T20:00:56+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - MSC ELBA III",
         "code": "XI649A / XI649A",
         "atb": "09/12/2026 07:55",
-        "etd": "10/12/2026 03:30",
+        "etd": "10/12/2026 03:00",
         "verified": false
       },
       {
         "name": "I2 - HUA DA 618",
         "code": "CS20U0S / CS20V0N",
         "atb": "09/12/2026 19:38",
-        "etd": "11/12/2026 02:30",
+        "etd": "11/12/2026 08:00",
         "verified": false
       },
       {
         "name": "I1 - EVER BEAMY",
         "code": "1220-084A / 1220-084A",
         "atb": "09/12/2026 21:55",
-        "etd": "10/12/2026 20:00",
+        "etd": "10/12/2026 17:00",
         "verified": false
       }
     ],
