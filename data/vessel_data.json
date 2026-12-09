@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:30:50+00:00",
+  "generated_at": "2026-12-09T04:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -266,7 +266,7 @@
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "08/12/2026 23:05",
-        "etd": "09/12/2026 22:00"
+        "etd": "09/12/2026 17:00"
       },
       {
         "name": "0626",
@@ -287,23 +287,13 @@
     ],
     "schedule": [
       {
-        "name": "MERATUS KARIMUN",
-        "code": "MEIU025",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "08/12/2026 18:00",
-        "etd": "09/12/2026 10:30",
-        "openstack": "03/12/2026 18:00",
-        "closeC": "09/12/2026 20:00"
-      },
-      {
         "name": "BELAWAN",
         "code": "BEAN016",
         "voyage": "2611S        / 2611N",
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "etb": "09/12/2026 16:00",
-        "etd": "10/12/2026 09:00",
+        "etd": "10/12/2026 12:00",
         "openstack": "04/12/2026 16:00",
         "closeC": "09/12/2026 11:00",
         "mmsi": "477883500",
@@ -315,8 +305,8 @@
         "voyage": "073S         / 073N",
         "type": "INTERNATIONAL",
         "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "etb": "10/12/2026 04:00",
-        "etd": "10/12/2026 22:30",
+        "etb": "10/12/2026 08:00",
+        "etd": "11/12/2026 07:00",
         "openstack": "05/12/2026 04:00",
         "closeC": "09/12/2026 23:00",
         "mmsi": "636019895",
@@ -333,6 +323,16 @@
         "closeC": "10/12/2026 02:00",
         "mmsi": "538011074",
         "imo": "9969948"
+      },
+      {
+        "name": "MERATUS KARIMUN",
+        "code": "MEIU025",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "10/12/2026 17:00",
+        "etd": "11/12/2026 07:00",
+        "openstack": "03/12/2026 18:00",
+        "closeC": "09/12/2026 20:00"
       },
       {
         "name": "HALLEY",
