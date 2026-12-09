@@ -3671,8 +3671,8 @@
     "vessel_name": "MSC ELBA III",
     "terminal": "TPS",
     "arrival": "2026-12-09T07:55:00",
-    "departure": null,
-    "recorded_at": "2026-12-09T01:00:54.442161"
+    "departure": "2026-12-10T03:25:00",
+    "recorded_at": "2026-12-09T22:00:56.162207"
   },
   {
     "vessel_name": "BELAWAN",

@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-09T21:30:49+00:00",
+  "generated_at": "2026-12-09T22:00:56+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - MSC ELBA III",
-        "code": "XI649A / XI649A",
-        "atb": "09/12/2026 07:55",
-        "etd": "10/12/2026 03:00",
-        "verified": false
-      },
       {
         "name": "I3 - SEVILLIA",
         "code": "2126S / 2126S",
@@ -216,6 +209,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC ELBA III",
+        "berth": "09/12/2026 07:55",
+        "dep": "10/12/2026 03:25"
+      },
       {
         "name": "ES TREASURE",
         "berth": "08/12/2026 21:55",
