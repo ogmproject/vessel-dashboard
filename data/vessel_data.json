@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T17:00:59+00:00",
+  "generated_at": "2026-12-09T17:30:49+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - MSC ELBA III",
         "code": "XI649A / XI649A",
         "atb": "09/12/2026 07:55",
-        "etd": "10/12/2026 08:00",
+        "etd": "10/12/2026 03:30",
         "verified": false
       },
       {
         "name": "I2 - HUA DA 618",
         "code": "CS20U0S / CS20V0N",
         "atb": "09/12/2026 19:38",
-        "etd": "11/12/2026 06:00",
+        "etd": "11/12/2026 02:30",
         "verified": false
       },
       {
@@ -394,15 +394,6 @@
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "08/12/2026 23:05",
         "atd": "09/12/2026 20:14"
-      },
-      {
-        "name": "HAPPY LUCKY",
-        "code": "HAKY013",
-        "voyage": "2646S        / 2646N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. FORECASTLE INDONESIA",
-        "atb": "08/12/2026 07:48",
-        "atd": "09/12/2026 00:27"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
