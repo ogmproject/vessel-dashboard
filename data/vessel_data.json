@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:30:49+00:00",
+  "generated_at": "2026-12-09T17:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "XI649A / XI649A",
         "atb": "09/12/2026 07:55",
         "etd": "10/12/2026 08:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - ES TREASURE",
-        "code": "649N / 649N",
-        "atb": "08/12/2026 21:55",
-        "etd": "09/12/2026 23:00",
         "verified": false
       },
       {
@@ -227,6 +220,11 @@
     ],
     "movement": [
       {
+        "name": "ES TREASURE",
+        "berth": "08/12/2026 21:55",
+        "dep": "09/12/2026 23:55"
+      },
+      {
         "name": "KOTA MAKMUR",
         "berth": "08/12/2026 08:05",
         "dep": "09/12/2026 02:11"
@@ -240,23 +238,6 @@
         "name": "GSL MAMITSA",
         "berth": "07/12/2026 19:40",
         "dep": "08/12/2026 18:19"
-      },
-      {
-        "name": "SINAR SULAWESI",
-        "berth": "06/12/2026 14:30",
-        "dep": "07/12/2026 23:54"
-      },
-      {
-        "name": "AS PIA",
-        "berth": "06/12/2026 17:20",
-        "dep": "07/12/2026 12:58"
-      },
-      {
-        "name": "XIN YAN TAI",
-        "berth": "06/12/2026 02:40",
-        "dep": "07/12/2026 02:30",
-        "mmsi": "413125000",
-        "imo": "9304801"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."

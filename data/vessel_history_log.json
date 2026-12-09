@@ -3657,8 +3657,8 @@
     "vessel_name": "ES TREASURE",
     "terminal": "TPS",
     "arrival": "2026-12-08T21:55:00",
-    "departure": null,
-    "recorded_at": "2026-12-08T15:00:56.551260"
+    "departure": "2026-12-09T23:55:00",
+    "recorded_at": "2026-12-09T17:00:59.711914"
   },
   {
     "vessel_name": "KMTC YOKOHAMA",
