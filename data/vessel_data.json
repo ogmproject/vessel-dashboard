@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:30:48+00:00",
+  "generated_at": "2026-12-09T06:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -412,14 +412,6 @@
         "carrier": "PT. FORECASTLE INDONESIA",
         "atb": "08/12/2026 07:48",
         "atd": "09/12/2026 00:27"
-      },
-      {
-        "name": "MARINA AURORA",
-        "code": "MAAU013",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "07/12/2026 20:12",
-        "atd": "08/12/2026 12:33"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
