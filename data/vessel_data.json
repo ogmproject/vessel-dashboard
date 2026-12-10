@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:30:50+00:00",
+  "generated_at": "2026-12-10T09:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "0503-113S / 0503-113N",
         "atb": "10/12/2026 09:40",
         "etd": "11/12/2026 04:30",
+        "verified": false
+      },
+      {
+        "name": "I3 - WAN HAI 313",
+        "code": "S286 / N287",
+        "atb": "10/12/2026 15:25",
+        "etd": "10/12/2026 18:30",
         "verified": false
       },
       {
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "WAN HAI 313",
-        "code": "S286 / N287",
-        "eta": "09/12/2026 18:00",
-        "etd": "10/12/2026 18:30",
-        "openstack": "04/12/2026 18:00",
-        "closeC": "09/12/2026 12:00",
-        "closeD": "09/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "SINAR SUNDA",
         "code": "252S / 252N",
@@ -263,10 +260,8 @@
         "imo": "9864538"
       },
       {
-        "name": "6626",
-        "code": "6626",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "KABONGA BARU II / KARU001",
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
         "etd": "08/12/2026 06:00"

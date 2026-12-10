@@ -3729,5 +3729,12 @@
     "arrival": "2026-12-10T09:40:00",
     "departure": null,
     "recorded_at": "2026-12-10T03:00:57.499132"
+  },
+  {
+    "vessel_name": "WAN HAI 313",
+    "terminal": "TPS",
+    "arrival": "2026-12-10T15:25:00",
+    "departure": null,
+    "recorded_at": "2026-12-10T09:00:57.659714"
   }
 ]

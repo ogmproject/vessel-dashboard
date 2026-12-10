@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:30:50.899794",
+  "generated_at": "2026-12-10T09:00:57.659714",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -901,6 +901,17 @@
       "interval_stddev_days": 5.2,
       "avg_dwelling_hours": 23.5,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "WAN HAI 313",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-10T15:25:00",
+      "predicted_next_arrival": "2027-01-06T07:32:30",
+      "avg_interval_days": 26.7,
+      "interval_stddev_days": 0.0,
+      "avg_dwelling_hours": 18.3,
+      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
