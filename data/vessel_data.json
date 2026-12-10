@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:00:55+00:00",
+  "generated_at": "2026-12-10T02:30:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,8 +276,10 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
+        "name": "2611S",
+        "code": "2611N",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "voyage": "KABONGA BARU II / KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
         "etd": "08/12/2026 06:00"
