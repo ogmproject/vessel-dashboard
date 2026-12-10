@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:30:50.395488",
+  "generated_at": "2026-12-10T02:00:55.781765",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -153,17 +153,6 @@
       "interval_stddev_days": 21.0,
       "avg_dwelling_hours": 20.4,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "YM CENTENNIAL",
-      "terminal": "TL",
-      "last_arrival": "2026-11-05T20:48:00",
-      "predicted_next_arrival": "2026-12-08T16:49:00",
-      "avg_interval_days": 32.8,
-      "interval_stddev_days": 2.3,
-      "avg_dwelling_hours": 22.6,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1021,6 +1010,17 @@
       "avg_interval_days": 34.1,
       "interval_stddev_days": 3.2,
       "avg_dwelling_hours": 19.7,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "YM CENTENNIAL",
+      "terminal": "TL",
+      "last_arrival": "2026-12-10T08:50:00",
+      "predicted_next_arrival": "2027-01-12T18:11:20",
+      "avg_interval_days": 33.4,
+      "interval_stddev_days": 2.0,
+      "avg_dwelling_hours": 22.6,
       "visits_recorded": 4,
       "confidence": "medium"
     },
