@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:01:06+00:00",
+  "generated_at": "2026-12-10T13:30:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -387,15 +387,6 @@
         "atd": "10/12/2026 14:15",
         "mmsi": "477883500",
         "imo": "9412828"
-      },
-      {
-        "name": "KMTC YOKOHAMA",
-        "code": "KMHA032",
-        "voyage": "2611E        / 2612W",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "08/12/2026 23:05",
-        "atd": "09/12/2026 20:14"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
