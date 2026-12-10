@@ -3706,8 +3706,8 @@
     "vessel_name": "SEVILLIA",
     "terminal": "TPS",
     "arrival": "2026-12-10T03:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-09T20:30:52.425653"
+    "departure": "2026-12-10T11:00:00",
+    "recorded_at": "2026-12-10T05:01:01.164682"
   },
   {
     "vessel_name": "YM CENTENNIAL",
