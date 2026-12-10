@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-10T19:00:55+00:00",
+  "generated_at": "2026-12-10T19:30:49+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER ORDER",
         "code": "0503-113S / 0503-113N",
         "atb": "10/12/2026 09:40",
-        "etd": "11/12/2026 05:30",
+        "etd": "11/12/2026 06:00",
         "verified": false
       },
       {
         "name": "I3 - WAN HAI 313",
         "code": "S286 / N287",
         "atb": "10/12/2026 15:25",
-        "etd": "12/12/2026 11:30",
+        "etd": "12/12/2026 11:00",
         "verified": false
       },
       {
         "name": "I2 - HUA DA 618",
         "code": "CS20U0S / CS20V0N",
         "atb": "09/12/2026 19:38",
-        "etd": "11/12/2026 08:00",
+        "etd": "11/12/2026 10:00",
         "verified": false
       },
       {
         "name": "I1 - SIMAG SHANGHAI",
         "code": "2637S / 2637S",
         "atb": "11/12/2026 00:15",
-        "etd": "11/12/2026 11:00",
+        "etd": "11/12/2026 09:00",
         "verified": false
       }
     ],
