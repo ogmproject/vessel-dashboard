@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:30:47+00:00",
+  "generated_at": "2026-12-10T17:00:58+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER ORDER",
         "code": "0503-113S / 0503-113N",
         "atb": "10/12/2026 09:40",
-        "etd": "11/12/2026 04:30",
+        "etd": "12/12/2026 04:30",
         "verified": false
       },
       {
@@ -243,16 +243,6 @@
         "name": "KOTA MAKMUR",
         "berth": "08/12/2026 08:05",
         "dep": "09/12/2026 02:11"
-      },
-      {
-        "name": "EVER CANDID",
-        "berth": "08/12/2026 05:05",
-        "dep": "08/12/2026 18:41"
-      },
-      {
-        "name": "GSL MAMITSA",
-        "berth": "07/12/2026 19:40",
-        "dep": "08/12/2026 18:19"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
