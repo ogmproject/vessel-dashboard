@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:00:58.132598",
+  "generated_at": "2026-12-10T17:30:50.252493",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -219,17 +219,6 @@
       "interval_stddev_days": 0.8,
       "avg_dwelling_hours": 43.5,
       "visits_recorded": 10,
-      "confidence": "high"
-    },
-    {
-      "vessel_name": "SIMAG SHANGHAI",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-22T00:05:00",
-      "predicted_next_arrival": "2026-12-12T04:23:00",
-      "avg_interval_days": 20.2,
-      "interval_stddev_days": 0.9,
-      "avg_dwelling_hours": 13.8,
-      "visits_recorded": 6,
       "confidence": "high"
     },
     {
@@ -748,6 +737,17 @@
       "avg_dwelling_hours": 21.1,
       "visits_recorded": 6,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "SIMAG SHANGHAI",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-11T00:15:00",
+      "predicted_next_arrival": "2026-12-30T23:51:40",
+      "avg_interval_days": 20.0,
+      "interval_stddev_days": 0.9,
+      "avg_dwelling_hours": 13.8,
+      "visits_recorded": 7,
+      "confidence": "high"
     },
     {
       "vessel_name": "ZHONG GU FU ZHOU",

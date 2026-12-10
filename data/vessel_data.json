@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-10T17:00:58+00:00",
+  "generated_at": "2026-12-10T17:30:50+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER ORDER",
         "code": "0503-113S / 0503-113N",
         "atb": "10/12/2026 09:40",
-        "etd": "12/12/2026 04:30",
+        "etd": "11/12/2026 05:30",
         "verified": false
       },
       {
         "name": "I3 - WAN HAI 313",
         "code": "S286 / N287",
         "atb": "10/12/2026 15:25",
-        "etd": "11/12/2026 11:30",
+        "etd": "12/12/2026 11:30",
         "verified": false
       },
       {
@@ -22,19 +22,16 @@
         "atb": "09/12/2026 19:38",
         "etd": "11/12/2026 08:00",
         "verified": false
+      },
+      {
+        "name": "I1 - SIMAG SHANGHAI",
+        "code": "2637S / 2637S",
+        "atb": "11/12/2026 00:15",
+        "etd": "11/12/2026 11:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "SIMAG SHANGHAI",
-        "code": "2637S / 2637S",
-        "eta": "10/12/2026 22:00",
-        "etd": "11/12/2026 11:00",
-        "openstack": "06/12/2026 02:00",
-        "closeC": "10/12/2026 20:00",
-        "closeD": "10/12/2026 23:00",
-        "verified": false
-      },
       {
         "name": "SINAR BANDA",
         "code": "2700S / 2700N",
