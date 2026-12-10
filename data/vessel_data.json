@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:30:51+00:00",
+  "generated_at": "2026-12-10T00:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -246,7 +246,7 @@
         "type": "INTERNATIONAL",
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "09/12/2026 18:20",
-        "etd": "10/12/2026 12:00",
+        "etd": "10/12/2026 14:00",
         "mmsi": "477883500",
         "imo": "9412828"
       },
