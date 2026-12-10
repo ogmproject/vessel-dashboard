@@ -3706,8 +3706,8 @@
     "vessel_name": "EVER BEAMY",
     "terminal": "TPS",
     "arrival": "2026-12-09T21:55:00",
-    "departure": null,
-    "recorded_at": "2026-12-09T15:01:01.552212"
+    "departure": "2026-12-10T18:36:00",
+    "recorded_at": "2026-12-10T12:30:47.257456"
   },
   {
     "vessel_name": "SEVILLIA",
