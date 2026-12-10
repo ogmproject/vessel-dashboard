@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:00:57+00:00",
+  "generated_at": "2026-12-10T11:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -182,6 +182,26 @@
         "openstack": "10/12/2026 01:00",
         "closeC": "14/12/2026 19:00",
         "closeD": "14/12/2026 22:00",
+        "verified": false
+      },
+      {
+        "name": "ZHONG GU FU ZHOU",
+        "code": "CHN0Q0S / CHN0R0N",
+        "eta": "15/12/2026 18:00",
+        "etd": "17/12/2026 11:30",
+        "openstack": "10/12/2026 18:00",
+        "closeC": "15/12/2026 12:00",
+        "closeD": "15/12/2026 15:00",
+        "verified": false
+      },
+      {
+        "name": "APL JEDDAH",
+        "code": "CS20Y0S / CS20Z0N",
+        "eta": "15/12/2026 20:00",
+        "etd": "17/12/2026 03:30",
+        "openstack": "10/12/2026 20:00",
+        "closeC": "15/12/2026 14:00",
+        "closeD": "15/12/2026 17:00",
         "verified": false
       },
       {
