@@ -3626,6 +3626,13 @@
     "recorded_at": "2026-12-10T02:30:54.871463"
   },
   {
+    "vessel_name": "6626",
+    "terminal": "TL",
+    "arrival": "2026-12-07T10:34:00",
+    "departure": null,
+    "recorded_at": "2026-12-10T07:30:52.279901"
+  },
+  {
     "vessel_name": "GSL MAMITSA",
     "terminal": "TPS",
     "arrival": "2026-12-07T19:40:00",
@@ -3685,8 +3692,8 @@
     "vessel_name": "BELAWAN",
     "terminal": "TL",
     "arrival": "2026-12-09T18:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-09T11:30:54.666535"
+    "departure": "2026-12-10T14:15:00",
+    "recorded_at": "2026-12-10T07:30:52.279901"
   },
   {
     "vessel_name": "HUA DA 618",
