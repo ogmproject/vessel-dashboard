@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:30:45.044549",
+  "generated_at": "2026-12-11T00:01:03.317690",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -65,17 +65,6 @@
       "interval_stddev_days": 2.3,
       "avg_dwelling_hours": 19.6,
       "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MERATUS KARIMUN",
-      "terminal": "TL",
-      "last_arrival": "2026-11-02T11:02:00",
-      "predicted_next_arrival": "2026-11-26T05:04:20",
-      "avg_interval_days": 23.8,
-      "interval_stddev_days": 10.6,
-      "avg_dwelling_hours": 24.9,
-      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
@@ -945,6 +934,17 @@
       "interval_stddev_days": 10.2,
       "avg_dwelling_hours": 8.2,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MERATUS KARIMUN",
+      "terminal": "TL",
+      "last_arrival": "2026-12-11T06:18:00",
+      "predicted_next_arrival": "2027-01-07T18:38:45",
+      "avg_interval_days": 27.5,
+      "interval_stddev_days": 11.2,
+      "avg_dwelling_hours": 24.9,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {

@@ -3743,5 +3743,12 @@
     "arrival": "2026-12-11T00:15:00",
     "departure": null,
     "recorded_at": "2026-12-10T17:30:50.252493"
+  },
+  {
+    "vessel_name": "MERATUS KARIMUN",
+    "terminal": "TL",
+    "arrival": "2026-12-11T06:18:00",
+    "departure": null,
+    "recorded_at": "2026-12-11T00:01:03.317690"
   }
 ]
