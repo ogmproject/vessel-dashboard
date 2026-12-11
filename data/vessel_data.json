@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:30:55+00:00",
+  "generated_at": "2026-12-11T23:01:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -172,6 +172,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MERATUS MANADO",
+        "berth": "11/12/2026 18:55",
+        "dep": "12/12/2026 05:40"
+      },
       {
         "name": "SINAR BANDA",
         "berth": "11/12/2026 20:57",

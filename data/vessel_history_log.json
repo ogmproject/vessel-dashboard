@@ -3759,6 +3759,13 @@
     "recorded_at": "2026-12-11T08:01:07.451935"
   },
   {
+    "vessel_name": "MERATUS MANADO",
+    "terminal": "TPS",
+    "arrival": "2026-12-11T18:55:00",
+    "departure": "2026-12-12T05:40:00",
+    "recorded_at": "2026-12-11T23:01:04.440337"
+  },
+  {
     "vessel_name": "SINAR BANDA",
     "terminal": "TPS",
     "arrival": "2026-12-11T20:57:00",
