@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-11T14:00:52+00:00",
+  "generated_at": "2026-12-11T14:30:52+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - SINAR BANDA",
+        "code": "2700S / 2700N",
+        "atb": "11/12/2026 20:57",
+        "etd": "12/12/2026 04:00",
+        "verified": false
+      },
       {
         "name": "I2 - STARSHIP VENUS",
         "code": "2610S / 2610N",
@@ -11,16 +18,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "SINAR BANDA",
-        "code": "2700S / 2700N",
-        "eta": "11/12/2026 19:00",
-        "etd": "12/12/2026 04:00",
-        "openstack": "06/12/2026 12:00",
-        "closeC": "11/12/2026 06:00",
-        "closeD": "11/12/2026 09:00",
-        "verified": false
-      },
       {
         "name": "SINAR SUNDA",
         "code": "252S / 252N",
@@ -236,6 +233,16 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "voyage": "036E         / 037W",
+        "type": "INTERNATIONAL",
+        "atb": "11/12/2026 21:00",
+        "etd": "12/12/2026 17:00",
+        "mmsi": "538011074",
+        "imo": "9969948"
+      },
+      {
         "name": "MERATUS KARIMUN",
         "code": "MEIU025",
         "type": "INTERNATIONAL",
@@ -244,8 +251,16 @@
         "etd": "12/12/2026 00:00"
       },
       {
-        "name": "MERATUS KARIMUN",
-        "code": "MEIU025",
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "type": "INTERNATIONAL",
+        "mmsi": "538011074",
+        "imo": "9969948"
+      },
+      {
+        "name": "036E",
+        "code": "037W",
+        "voyage": "MERATUS KARIMUN / MEIU025",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE"
       },
@@ -258,18 +273,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
-        "voyage": "036E         / 037W",
-        "type": "INTERNATIONAL",
-        "etb": "11/12/2026 19:00",
-        "etd": "12/12/2026 17:00",
-        "openstack": "05/12/2026 08:00",
-        "closeC": "11/12/2026 06:00",
-        "mmsi": "538011074",
-        "imo": "9969948"
-      },
       {
         "name": "HALLEY",
         "code": "HALY011",
