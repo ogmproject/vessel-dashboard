@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:00:56+00:00",
+  "generated_at": "2026-12-11T19:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -238,13 +238,6 @@
         "type": "INTERNATIONAL",
         "mmsi": "538011074",
         "imo": "9969948"
-      },
-      {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "etd": "12/12/2026 12:00"
       }
     ],
     "schedule": [
