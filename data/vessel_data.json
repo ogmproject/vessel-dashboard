@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:00:57+00:00",
+  "generated_at": "2026-12-11T18:30:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -233,14 +233,6 @@
         "imo": "9969948"
       },
       {
-        "name": "MERATUS KARIMUN",
-        "code": "MEIU025",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "11/12/2026 06:18",
-        "etd": "12/12/2026 00:00"
-      },
-      {
         "name": "CELSIUS EINDHOVEN",
         "code": "CEUS014",
         "type": "INTERNATIONAL",
@@ -248,18 +240,11 @@
         "imo": "9969948"
       },
       {
-        "name": "036E",
-        "code": "037W",
-        "voyage": "MERATUS KARIMUN / MEIU025",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE"
-      },
-      {
         "name": "KABONGA BARU II",
         "code": "KARU001",
         "type": "INTERNATIONAL",
         "atb": "07/12/2026 10:34",
-        "etd": "08/12/2026 06:00"
+        "etd": "12/12/2026 12:00"
       }
     ],
     "schedule": [
@@ -366,6 +351,14 @@
       }
     ],
     "departed": [
+      {
+        "name": "MERATUS KARIMUN",
+        "code": "MEIU025",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "11/12/2026 06:18",
+        "atd": "12/12/2026 01:14"
+      },
       {
         "name": "YM CENTENNIAL",
         "code": "YMAL009",

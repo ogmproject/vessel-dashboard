@@ -3748,8 +3748,8 @@
     "vessel_name": "MERATUS KARIMUN",
     "terminal": "TL",
     "arrival": "2026-12-11T06:18:00",
-    "departure": null,
-    "recorded_at": "2026-12-11T00:01:03.317690"
+    "departure": "2026-12-12T01:14:00",
+    "recorded_at": "2026-12-11T18:30:58.924140"
   },
   {
     "vessel_name": "STARSHIP VENUS",
