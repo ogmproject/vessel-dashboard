@@ -3699,8 +3699,8 @@
     "vessel_name": "HUA DA 618",
     "terminal": "TPS",
     "arrival": "2026-12-09T19:38:00",
-    "departure": null,
-    "recorded_at": "2026-12-09T13:00:58.258171"
+    "departure": "2026-12-11T10:21:00",
+    "recorded_at": "2026-12-11T06:00:52.383198"
   },
   {
     "vessel_name": "EVER BEAMY",
