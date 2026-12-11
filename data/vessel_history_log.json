@@ -3727,8 +3727,8 @@
     "vessel_name": "EVER ORDER",
     "terminal": "TPS",
     "arrival": "2026-12-10T09:40:00",
-    "departure": null,
-    "recorded_at": "2026-12-10T03:00:57.499132"
+    "departure": "2026-12-11T06:56:00",
+    "recorded_at": "2026-12-11T00:30:45.860441"
   },
   {
     "vessel_name": "WAN HAI 313",
