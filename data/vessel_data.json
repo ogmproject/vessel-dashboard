@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:00:54+00:00",
+  "generated_at": "2026-12-11T05:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -363,6 +363,18 @@
         "etd": "16/12/2026 08:30",
         "openstack": "10/12/2026 00:00",
         "closeC": "12/12/2026 18:00"
+      },
+      {
+        "name": "WAN HANG HENG YUAN",
+        "code": "WAAN008",
+        "voyage": "014S         / 014N",
+        "type": "INTERNATIONAL",
+        "etb": "16/12/2026 08:00",
+        "etd": "16/12/2026 08:30",
+        "openstack": "11/12/2026 08:00",
+        "closeC": "16/12/2026 03:00",
+        "mmsi": "352006269",
+        "imo": "1115565"
       },
       {
         "name": "XIN BEI LUN",
