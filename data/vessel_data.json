@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:30:46+00:00",
+  "generated_at": "2026-12-11T03:01:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,7 +20,7 @@
         "name": "I1 - SIMAG SHANGHAI",
         "code": "2637S / 2637S",
         "atb": "11/12/2026 00:15",
-        "etd": "11/12/2026 10:00",
+        "etd": "11/12/2026 10:30",
         "verified": false
       }
     ],
@@ -363,6 +363,17 @@
         "etd": "16/12/2026 08:30",
         "openstack": "10/12/2026 00:00",
         "closeC": "12/12/2026 18:00"
+      },
+      {
+        "name": "XIN BEI LUN",
+        "code": "XIBE042",
+        "voyage": "291S         / 291N",
+        "type": "INTERNATIONAL",
+        "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
+        "etb": "16/12/2026 08:00",
+        "etd": "17/12/2026 09:30",
+        "openstack": "11/12/2026 08:00",
+        "closeC": "16/12/2026 03:00"
       }
     ],
     "departed": [
