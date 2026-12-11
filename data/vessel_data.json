@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:01:02+00:00",
+  "generated_at": "2026-12-11T03:30:45+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,7 +20,7 @@
         "name": "I1 - SIMAG SHANGHAI",
         "code": "2637S / 2637S",
         "atb": "11/12/2026 00:15",
-        "etd": "11/12/2026 10:30",
+        "etd": "11/12/2026 13:00",
         "verified": false
       }
     ],
@@ -250,7 +250,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "11/12/2026 06:18",
-        "etd": "11/12/2026 21:00"
+        "etd": "12/12/2026 00:00"
       },
       {
         "name": "MERATUS KARIMUN",
