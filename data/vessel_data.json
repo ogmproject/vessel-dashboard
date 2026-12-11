@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-11T20:00:57+00:00",
+  "generated_at": "2026-12-11T20:30:52+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - SINAR SUNDA",
+        "code": "252S / 252N",
+        "atb": "12/12/2026 03:22",
+        "etd": "13/12/2026 15:30",
+        "verified": false
+      },
       {
         "name": "I3 - SINAR BANDA",
         "code": "2700S / 2700N",
@@ -18,16 +25,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "SINAR SUNDA",
-        "code": "252S / 252N",
-        "eta": "12/12/2026 01:00",
-        "etd": "13/12/2026 15:30",
-        "openstack": "05/12/2026 16:00",
-        "closeC": "10/12/2026 10:00",
-        "closeD": "10/12/2026 13:00",
-        "verified": false
-      },
       {
         "name": "THE WHALE SHARK",
         "code": "3226S / 3226S",
