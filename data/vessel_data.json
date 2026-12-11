@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:30:49+00:00",
+  "generated_at": "2026-12-11T11:41:39+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - WAN HAI 313",
-        "code": "S286 / N287",
-        "atb": "10/12/2026 15:25",
-        "etd": "11/12/2026 17:00",
-        "verified": false
-      },
       {
         "name": "I2 - STARSHIP VENUS",
         "code": "2610S / 2610N",
@@ -192,6 +185,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "WAN HAI 313",
+        "berth": "10/12/2026 15:25",
+        "dep": "11/12/2026 18:20"
+      },
       {
         "name": "SIMAG SHANGHAI",
         "berth": "11/12/2026 00:15",
