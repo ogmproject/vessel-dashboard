@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:30:52+00:00",
+  "generated_at": "2026-12-11T17:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -216,16 +216,6 @@
         "name": "MSC ELBA III",
         "berth": "09/12/2026 07:55",
         "dep": "10/12/2026 03:25"
-      },
-      {
-        "name": "ES TREASURE",
-        "berth": "08/12/2026 21:55",
-        "dep": "09/12/2026 23:55"
-      },
-      {
-        "name": "KOTA MAKMUR",
-        "berth": "08/12/2026 08:05",
-        "dep": "09/12/2026 02:11"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
