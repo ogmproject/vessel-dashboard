@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:00:55+00:00",
+  "generated_at": "2026-12-11T10:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -183,11 +183,11 @@
       {
         "name": "KOTA JOHAN",
         "code": "0082E / 0082W",
-        "eta": "18/12/2026 12:00",
-        "etd": "20/12/2026 16:30",
-        "openstack": "13/12/2026 12:00",
-        "closeC": "18/12/2026 06:00",
-        "closeD": "18/12/2026 09:00",
+        "eta": "17/12/2026 21:00",
+        "etd": "20/12/2026 01:30",
+        "openstack": "12/12/2026 21:00",
+        "closeC": "17/12/2026 15:00",
+        "closeD": "17/12/2026 18:00",
         "verified": false
       }
     ],
@@ -250,13 +250,6 @@
         "code": "MEIU025",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE"
-      },
-      {
-        "name": "6726",
-        "code": "6726",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "YM CENTENNIAL / YMAL009",
-        "type": "INTERNATIONAL"
       },
       {
         "name": "KABONGA BARU II",
@@ -381,7 +374,19 @@
         "imo": "1115565"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "YM CENTENNIAL",
+        "code": "YMAL009",
+        "voyage": "073S         / 073N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.YANG MING SHIPPING INDONESIA",
+        "atb": "10/12/2026 08:50",
+        "atd": "11/12/2026 16:22",
+        "mmsi": "636019895",
+        "imo": "9864538"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
