@@ -3762,8 +3762,8 @@
     "vessel_name": "SINAR BANDA",
     "terminal": "TPS",
     "arrival": "2026-12-11T20:57:00",
-    "departure": null,
-    "recorded_at": "2026-12-11T14:30:52.188175"
+    "departure": "2026-12-12T04:20:00",
+    "recorded_at": "2026-12-11T22:01:00.043401"
   },
   {
     "vessel_name": "CELSIUS EINDHOVEN",
