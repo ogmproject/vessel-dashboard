@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T06:30:48+00:00",
+  "generated_at": "2026-12-11T07:01:01+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I3 - WAN HAI 313",
         "code": "S286 / N287",
         "atb": "10/12/2026 15:25",
-        "etd": "11/12/2026 15:00",
+        "etd": "11/12/2026 17:00",
         "verified": false
       },
       {
@@ -381,7 +381,7 @@
         "etb": "17/12/2026 09:00",
         "etd": "18/12/2026 05:30",
         "openstack": "12/12/2026 09:00",
-        "closeC": "16/12/2026 03:00",
+        "closeC": "16/12/2026 01:00",
         "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik.",
         "mmsi": "352006269",
         "imo": "1115565"
