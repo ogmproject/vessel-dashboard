@@ -3750,5 +3750,12 @@
     "arrival": "2026-12-11T06:18:00",
     "departure": null,
     "recorded_at": "2026-12-11T00:01:03.317690"
+  },
+  {
+    "vessel_name": "STARSHIP VENUS",
+    "terminal": "TPS",
+    "arrival": "2026-12-11T14:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-11T08:01:07.451935"
   }
 ]
