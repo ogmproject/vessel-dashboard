@@ -3741,8 +3741,8 @@
     "vessel_name": "SIMAG SHANGHAI",
     "terminal": "TPS",
     "arrival": "2026-12-11T00:15:00",
-    "departure": null,
-    "recorded_at": "2026-12-10T17:30:50.252493"
+    "departure": "2026-12-11T15:41:00",
+    "recorded_at": "2026-12-11T09:00:55.259210"
   },
   {
     "vessel_name": "MERATUS KARIMUN",
