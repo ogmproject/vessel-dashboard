@@ -3755,8 +3755,8 @@
     "vessel_name": "STARSHIP VENUS",
     "terminal": "TPS",
     "arrival": "2026-12-11T14:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-11T08:01:07.451935"
+    "departure": "2026-12-12T08:32:00",
+    "recorded_at": "2026-12-12T02:30:50.059123"
   },
   {
     "vessel_name": "MERATUS MANADO",
