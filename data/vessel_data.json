@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:30:46+00:00",
+  "generated_at": "2026-12-12T09:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -356,10 +356,10 @@
         "voyage": "2610S        / 2610N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "18/12/2026 07:00",
-        "etd": "19/12/2026 08:00",
-        "openstack": "13/12/2026 07:00",
-        "closeC": "18/12/2026 02:00"
+        "etb": "17/12/2026 18:00",
+        "etd": "18/12/2026 16:30",
+        "openstack": "12/12/2026 18:00",
+        "closeC": "17/12/2026 12:00"
       }
     ],
     "departed": [
