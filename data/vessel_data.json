@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:30:47+00:00",
+  "generated_at": "2026-12-12T17:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -183,6 +183,11 @@
     ],
     "movement": [
       {
+        "name": "AKASHIA",
+        "berth": "12/12/2026 16:38",
+        "dep": "12/12/2026 23:28"
+      },
+      {
         "name": "STARSHIP VENUS",
         "berth": "11/12/2026 14:30",
         "dep": "12/12/2026 08:32"
@@ -216,21 +221,6 @@
         "name": "EVER ORDER",
         "berth": "10/12/2026 09:40",
         "dep": "11/12/2026 06:56"
-      },
-      {
-        "name": "EVER BEAMY",
-        "berth": "09/12/2026 21:55",
-        "dep": "10/12/2026 18:36"
-      },
-      {
-        "name": "SEVILLIA",
-        "berth": "10/12/2026 03:05",
-        "dep": "10/12/2026 11:00"
-      },
-      {
-        "name": "MSC ELBA III",
-        "berth": "09/12/2026 07:55",
-        "dep": "10/12/2026 03:25"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
@@ -249,11 +239,11 @@
         "imo": "9407134"
       },
       {
-        "name": "SEASPAN EMERALD",
-        "code": "SEEM013",
-        "type": "INTERNATIONAL",
-        "mmsi": "563279800",
-        "imo": "9407134"
+        "name": "9526",
+        "code": "9526",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "SEASPAN EMERALD / SEEM013",
+        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
