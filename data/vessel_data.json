@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:30:48+00:00",
+  "generated_at": "2026-12-12T02:01:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -373,6 +373,13 @@
         "atd": "11/12/2026 16:22",
         "mmsi": "636019895",
         "imo": "9864538"
+      },
+      {
+        "name": "KABONGA BARU II",
+        "code": "KARU001",
+        "type": "INTERNATIONAL",
+        "atb": "07/12/2026 10:34",
+        "atd": "12/12/2026 08:18"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."

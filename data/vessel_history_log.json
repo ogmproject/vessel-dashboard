@@ -3573,8 +3573,8 @@
     "vessel_name": "KABONGA BARU II",
     "terminal": "TL",
     "arrival": "2026-12-07T10:34:00",
-    "departure": null,
-    "recorded_at": "2026-12-07T04:00:55.450144"
+    "departure": "2026-12-12T08:18:00",
+    "recorded_at": "2026-12-12T02:01:04.902723"
   },
   {
     "vessel_name": "6826",
