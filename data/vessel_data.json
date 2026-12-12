@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:00:52+00:00",
+  "generated_at": "2026-12-12T21:30:42+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "252S / 252N",
         "atb": "12/12/2026 03:22",
         "etd": "13/12/2026 14:00",
+        "verified": false
+      },
+      {
+        "name": "I3 - HONG TAI 656",
+        "code": "649S / 649S",
+        "atb": "13/12/2026 04:00",
+        "etd": "13/12/2026 22:00",
         "verified": false
       },
       {
@@ -18,16 +25,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "HONG TAI 656",
-        "code": "649S / 649S",
-        "eta": "13/12/2026 00:00",
-        "etd": "13/12/2026 22:00",
-        "openstack": "08/12/2026 01:00",
-        "closeC": "12/12/2026 19:00",
-        "closeD": "12/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "THE WHALE SHARK",
         "code": "3226S / 3226S",
