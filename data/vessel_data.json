@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:30:49+00:00",
+  "generated_at": "2026-12-12T06:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -11,16 +11,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "THE WHALE SHARK",
-        "code": "3226S / 3226S",
-        "eta": "12/12/2026 02:00",
-        "etd": "12/12/2026 10:30",
-        "openstack": "07/12/2026 02:00",
-        "closeC": "11/12/2026 20:00",
-        "closeD": "11/12/2026 23:00",
-        "verified": false
-      },
       {
         "name": "CMA CGM FORT DIAMANT",
         "code": "KCS060S / KCS070N",
@@ -49,6 +39,16 @@
         "openstack": "08/12/2026 01:00",
         "closeC": "12/12/2026 19:00",
         "closeD": "12/12/2026 22:00",
+        "verified": false
+      },
+      {
+        "name": "THE WHALE SHARK",
+        "code": "3226S / 3226S",
+        "eta": "13/12/2026 02:00",
+        "etd": "13/12/2026 10:30",
+        "openstack": "07/12/2026 02:00",
+        "closeC": "11/12/2026 20:00",
+        "closeD": "11/12/2026 23:00",
         "verified": false
       },
       {
