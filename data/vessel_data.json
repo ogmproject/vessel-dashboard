@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:00:53+00:00",
+  "generated_at": "2026-12-12T07:30:44+00:00",
   "tps": {
     "alongside": [
       {
@@ -243,16 +243,6 @@
       {
         "name": "CELSIUS EINDHOVEN",
         "code": "CEUS014",
-        "voyage": "036E         / 037W",
-        "type": "INTERNATIONAL",
-        "atb": "11/12/2026 21:00",
-        "etd": "12/12/2026 18:00",
-        "mmsi": "538011074",
-        "imo": "9969948"
-      },
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
         "type": "INTERNATIONAL",
         "mmsi": "538011074",
         "imo": "9969948"
@@ -357,9 +347,19 @@
         "etd": "18/12/2026 05:30",
         "openstack": "12/12/2026 09:00",
         "closeC": "17/12/2026 03:00",
-        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik.",
         "mmsi": "352006269",
         "imo": "1115565"
+      },
+      {
+        "name": "SHANGHAI VOYAGER",
+        "code": "SHVO015",
+        "voyage": "2610S        / 2610N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "etb": "18/12/2026 07:00",
+        "etd": "19/12/2026 08:00",
+        "openstack": "13/12/2026 07:00",
+        "closeC": "18/12/2026 02:00"
       }
     ],
     "departed": [
