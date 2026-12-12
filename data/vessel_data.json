@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:00:52+00:00",
+  "generated_at": "2026-12-12T18:30:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -357,14 +357,6 @@
         "atd": "12/12/2026 19:16",
         "mmsi": "538011074",
         "imo": "9969948"
-      },
-      {
-        "name": "MERATUS KARIMUN",
-        "code": "MEIU025",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "11/12/2026 06:18",
-        "atd": "12/12/2026 01:14"
       },
       {
         "name": "KABONGA BARU II",
