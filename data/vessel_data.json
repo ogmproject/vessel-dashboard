@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:00:51+00:00",
+  "generated_at": "2026-12-12T14:30:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -8,19 +8,16 @@
         "atb": "12/12/2026 03:22",
         "etd": "13/12/2026 14:00",
         "verified": false
+      },
+      {
+        "name": "I2 - ARTOTINA",
+        "code": "648S / 650N",
+        "atb": "12/12/2026 21:15",
+        "etd": "13/12/2026 14:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "ARTOTINA",
-        "code": "648S / 650N",
-        "eta": "12/12/2026 20:00",
-        "etd": "13/12/2026 14:00",
-        "openstack": "07/12/2026 23:00",
-        "closeC": "12/12/2026 17:00",
-        "closeD": "12/12/2026 20:00",
-        "verified": false
-      },
       {
         "name": "HONG TAI 656",
         "code": "649S / 649S",

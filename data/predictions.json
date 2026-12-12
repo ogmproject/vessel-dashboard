@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:00:51.775090",
+  "generated_at": "2026-12-12T14:30:55.461688",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -218,17 +218,6 @@
       "avg_interval_days": 27.2,
       "interval_stddev_days": 3.2,
       "avg_dwelling_hours": 28.5,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "ARTOTINA",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-09T23:35:00",
-      "predicted_next_arrival": "2026-12-16T01:17:30",
-      "avg_interval_days": 36.1,
-      "interval_stddev_days": 0.9,
-      "avg_dwelling_hours": 13.3,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -1034,6 +1023,17 @@
       "avg_dwelling_hours": 33.0,
       "visits_recorded": 3,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "ARTOTINA",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-12T21:15:00",
+      "predicted_next_arrival": "2027-01-16T21:36:40",
+      "avg_interval_days": 35.0,
+      "interval_stddev_days": 1.7,
+      "avg_dwelling_hours": 13.3,
+      "visits_recorded": 4,
+      "confidence": "high"
     },
     {
       "vessel_name": "SINAR BANDA",
