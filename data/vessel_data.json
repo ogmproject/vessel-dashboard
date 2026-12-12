@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:30:43+00:00",
+  "generated_at": "2026-12-12T13:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -239,15 +239,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
-        "type": "INTERNATIONAL",
-        "mmsi": "538011074",
-        "imo": "9969948"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "HALLEY",
@@ -363,6 +355,16 @@
       }
     ],
     "departed": [
+      {
+        "name": "CELSIUS EINDHOVEN",
+        "code": "CEUS014",
+        "voyage": "036E         / 037W",
+        "type": "INTERNATIONAL",
+        "atb": "11/12/2026 21:00",
+        "atd": "12/12/2026 19:16",
+        "mmsi": "538011074",
+        "imo": "9969948"
+      },
       {
         "name": "MERATUS KARIMUN",
         "code": "MEIU025",

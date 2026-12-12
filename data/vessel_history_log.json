@@ -3776,8 +3776,8 @@
     "vessel_name": "CELSIUS EINDHOVEN",
     "terminal": "TL",
     "arrival": "2026-12-11T21:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-11T14:30:52.188175"
+    "departure": "2026-12-12T19:16:00",
+    "recorded_at": "2026-12-12T13:00:59.314260"
   },
   {
     "vessel_name": "SINAR SUNDA",
