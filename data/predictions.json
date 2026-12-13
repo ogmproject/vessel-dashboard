@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:00:53.328380",
+  "generated_at": "2026-12-13T14:30:46.042170",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -121,17 +121,6 @@
       "avg_dwelling_hours": 26.1,
       "visits_recorded": 3,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "MSC COLETTE III",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-02T04:52:00",
-      "predicted_next_arrival": "2026-12-08T05:37:45",
-      "avg_interval_days": 6.0,
-      "interval_stddev_days": 2.0,
-      "avg_dwelling_hours": 18.9,
-      "visits_recorded": 5,
-      "confidence": "high"
     },
     {
       "vessel_name": "MERATUS KUMAI",
@@ -341,6 +330,17 @@
       "avg_dwelling_hours": 42.2,
       "visits_recorded": 11,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "MSC COLETTE III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-13T21:10:00",
+      "predicted_next_arrival": "2026-12-21T01:02:12",
+      "avg_interval_days": 7.2,
+      "interval_stddev_days": 2.9,
+      "avg_dwelling_hours": 18.9,
+      "visits_recorded": 6,
+      "confidence": "medium"
     },
     {
       "vessel_name": "INFERRO",

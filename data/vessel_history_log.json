@@ -3827,5 +3827,12 @@
     "arrival": "2026-12-13T17:20:00",
     "departure": null,
     "recorded_at": "2026-12-13T10:30:42.345383"
+  },
+  {
+    "vessel_name": "MSC COLETTE III",
+    "terminal": "TPS",
+    "arrival": "2026-12-13T21:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-13T14:30:46.042170"
   }
 ]
