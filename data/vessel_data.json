@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:30:41+00:00",
+  "generated_at": "2026-12-13T17:00:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -251,26 +251,6 @@
         "name": "SINAR BANDA",
         "berth": "11/12/2026 20:57",
         "dep": "12/12/2026 04:20"
-      },
-      {
-        "name": "WAN HAI 313",
-        "berth": "10/12/2026 15:25",
-        "dep": "11/12/2026 18:20"
-      },
-      {
-        "name": "SIMAG SHANGHAI",
-        "berth": "11/12/2026 00:15",
-        "dep": "11/12/2026 15:41"
-      },
-      {
-        "name": "HUA DA 618",
-        "berth": "09/12/2026 19:38",
-        "dep": "11/12/2026 10:21"
-      },
-      {
-        "name": "EVER ORDER",
-        "berth": "10/12/2026 09:40",
-        "dep": "11/12/2026 06:56"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
