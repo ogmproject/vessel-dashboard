@@ -3797,8 +3797,8 @@
     "vessel_name": "SEASPAN EMERALD",
     "terminal": "TL",
     "arrival": "2026-12-12T20:34:00",
-    "departure": null,
-    "recorded_at": "2026-12-12T14:00:51.775090"
+    "departure": "2026-12-14T05:26:00",
+    "recorded_at": "2026-12-13T22:30:48.105383"
   },
   {
     "vessel_name": "ARTOTINA",

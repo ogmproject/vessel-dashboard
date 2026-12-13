@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:00:46+00:00",
+  "generated_at": "2026-12-13T22:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -258,26 +258,10 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "WAN HAI 376",
-        "code": "WA76012",
-        "voyage": "S037         / N038",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "13/12/2026 11:58",
-        "etd": "14/12/2026 12:00"
-      },
-      {
         "name": "7326",
         "code": "7326",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "WAN HAI 376 / WA76012",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "S037",
-        "code": "N038",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "voyage": "SEASPAN EMERALD / SEEM013",
         "type": "INTERNATIONAL"
       }
     ],
@@ -381,7 +365,19 @@
         "closeC": "16/12/2026 19:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "SEASPAN EMERALD",
+        "code": "SEEM013",
+        "voyage": "50S          / 50N",
+        "type": "INTERNATIONAL",
+        "carrier": "GOLD STAR LINE LTD",
+        "atb": "12/12/2026 20:34",
+        "atd": "14/12/2026 05:26",
+        "mmsi": "563279800",
+        "imo": "9407134"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
