@@ -3783,8 +3783,8 @@
     "vessel_name": "SINAR SUNDA",
     "terminal": "TPS",
     "arrival": "2026-12-12T03:22:00",
-    "departure": null,
-    "recorded_at": "2026-12-11T20:30:52.784893"
+    "departure": "2026-12-13T08:19:00",
+    "recorded_at": "2026-12-13T01:30:45.288120"
   },
   {
     "vessel_name": "AKASHIA",

@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-13T01:00:52+00:00",
+  "generated_at": "2026-12-13T01:30:45+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - SINAR SUNDA",
-        "code": "252S / 252N",
-        "atb": "12/12/2026 03:22",
-        "etd": "13/12/2026 14:00",
-        "verified": false
-      },
       {
         "name": "I3 - HONG TAI 656",
         "code": "649S / 649S",
@@ -20,7 +13,7 @@
         "name": "I2 - ARTOTINA",
         "code": "648S / 650N",
         "atb": "12/12/2026 21:15",
-        "etd": "13/12/2026 14:00",
+        "etd": "13/12/2026 11:00",
         "verified": false
       }
     ],
@@ -138,6 +131,16 @@
         "verified": false
       },
       {
+        "name": "MSC ZAINA III",
+        "code": "HV647A / HV647A",
+        "eta": "15/12/2026 21:00",
+        "etd": "17/12/2026 03:30",
+        "openstack": "05/02/2027 02:00",
+        "closeC": "09/02/2027 20:00",
+        "closeD": "09/02/2027 23:00",
+        "verified": false
+      },
+      {
         "name": "HONG TAI 656",
         "code": "650N / 650N",
         "eta": "16/12/2026 05:00",
@@ -179,6 +182,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SINAR SUNDA",
+        "berth": "12/12/2026 03:22",
+        "dep": "13/12/2026 08:19"
+      },
       {
         "name": "AKASHIA",
         "berth": "12/12/2026 16:38",
@@ -354,13 +362,6 @@
         "atd": "12/12/2026 19:16",
         "mmsi": "538011074",
         "imo": "9969948"
-      },
-      {
-        "name": "KABONGA BARU II",
-        "code": "KARU001",
-        "type": "INTERNATIONAL",
-        "atb": "07/12/2026 10:34",
-        "atd": "12/12/2026 08:18"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
