@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-13T13:00:46+00:00",
+  "generated_at": "2026-12-13T13:30:42+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - HONG TAI 656",
-        "code": "649S / 649S",
-        "atb": "13/12/2026 04:00",
-        "etd": "13/12/2026 20:00",
-        "verified": false
-      },
       {
         "name": "I2 - CMA CGM FORT DIAMANT",
         "code": "KCS060S / KCS070N",
@@ -202,6 +195,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "HONG TAI 656",
+        "berth": "13/12/2026 04:00",
+        "dep": "13/12/2026 20:08"
+      },
       {
         "name": "ARTOTINA",
         "berth": "12/12/2026 21:15",
