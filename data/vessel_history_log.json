@@ -3804,8 +3804,8 @@
     "vessel_name": "ARTOTINA",
     "terminal": "TPS",
     "arrival": "2026-12-12T21:15:00",
-    "departure": null,
-    "recorded_at": "2026-12-12T14:30:55.461688"
+    "departure": "2026-12-13T12:25:00",
+    "recorded_at": "2026-12-13T06:00:52.949862"
   },
   {
     "vessel_name": "HONG TAI 656",
