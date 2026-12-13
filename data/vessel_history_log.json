@@ -3829,6 +3829,13 @@
     "recorded_at": "2026-12-13T10:30:42.345383"
   },
   {
+    "vessel_name": "PEKAN SAMPIT",
+    "terminal": "TPS",
+    "arrival": "2026-12-13T18:00:00",
+    "departure": "2026-12-13T21:18:00",
+    "recorded_at": "2026-12-13T15:00:57.265458"
+  },
+  {
     "vessel_name": "MSC COLETTE III",
     "terminal": "TPS",
     "arrival": "2026-12-13T21:10:00",
