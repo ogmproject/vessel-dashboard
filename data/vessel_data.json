@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:01:00+00:00",
+  "generated_at": "2026-12-13T12:30:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -267,8 +267,10 @@
         "etd": "14/12/2026 12:00"
       },
       {
-        "name": "WAN HAI 376",
-        "code": "WA76012",
+        "name": "7326",
+        "code": "7326",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "WAN HAI 376 / WA76012",
         "type": "INTERNATIONAL"
       },
       {
@@ -379,18 +381,7 @@
         "closeC": "16/12/2026 19:00"
       }
     ],
-    "departed": [
-      {
-        "name": "CELSIUS EINDHOVEN",
-        "code": "CEUS014",
-        "voyage": "036E         / 037W",
-        "type": "INTERNATIONAL",
-        "atb": "11/12/2026 21:00",
-        "atd": "12/12/2026 19:16",
-        "mmsi": "538011074",
-        "imo": "9969948"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
