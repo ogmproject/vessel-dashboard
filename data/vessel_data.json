@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:00:47+00:00",
+  "generated_at": "2026-12-13T10:30:42+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "649S / 649S",
         "atb": "13/12/2026 04:00",
         "etd": "13/12/2026 20:00",
+        "verified": false
+      },
+      {
+        "name": "I2 - CMA CGM FORT DIAMANT",
+        "code": "KCS060S / KCS070N",
+        "atb": "13/12/2026 17:20",
+        "etd": "15/12/2026 04:00",
         "verified": false
       }
     ],
@@ -29,16 +36,6 @@
         "openstack": "08/12/2026 12:00",
         "closeC": "13/12/2026 06:00",
         "closeD": "13/12/2026 09:00",
-        "verified": false
-      },
-      {
-        "name": "CMA CGM FORT DIAMANT",
-        "code": "KCS060S / KCS070N",
-        "eta": "13/12/2026 16:00",
-        "etd": "15/12/2026 04:00",
-        "openstack": "07/12/2026 20:00",
-        "closeC": "12/12/2026 14:00",
-        "closeD": "12/12/2026 17:00",
         "verified": false
       },
       {

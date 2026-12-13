@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:00:47.884843",
+  "generated_at": "2026-12-13T10:30:42.345383",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -286,17 +286,6 @@
       "avg_dwelling_hours": 20.5,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "CMA CGM FORT DIAMANT",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-11T00:20:00",
-      "predicted_next_arrival": "2026-12-19T10:45:00",
-      "avg_interval_days": 38.4,
-      "interval_stddev_days": 5.0,
-      "avg_dwelling_hours": 33.2,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "WAN HAI 351",
@@ -1043,6 +1032,17 @@
       "avg_interval_days": 36.5,
       "interval_stddev_days": 10.7,
       "avg_dwelling_hours": 7.9,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "CMA CGM FORT DIAMANT",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-13T17:20:00",
+      "predicted_next_arrival": "2027-01-19T05:56:40",
+      "avg_interval_days": 36.5,
+      "interval_stddev_days": 4.9,
+      "avg_dwelling_hours": 33.2,
       "visits_recorded": 4,
       "confidence": "medium"
     },
