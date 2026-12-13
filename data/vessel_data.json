@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:30:42+00:00",
+  "generated_at": "2026-12-13T09:00:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -360,6 +360,16 @@
         "etd": "19/12/2026 07:00",
         "openstack": "13/12/2026 08:00",
         "closeC": "18/12/2026 03:00"
+      },
+      {
+        "name": "MERATUS KUMAI",
+        "code": "MEKM015",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "18/12/2026 16:00",
+        "etd": "19/12/2026 12:30",
+        "openstack": "13/12/2026 16:00",
+        "closeC": "16/12/2026 19:00"
       }
     ],
     "departed": [
