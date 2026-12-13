@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:30:48.105383",
+  "generated_at": "2026-12-13T23:00:55.827643",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -207,17 +207,6 @@
       "avg_interval_days": 31.4,
       "interval_stddev_days": 0.2,
       "avg_dwelling_hours": 18.9,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "SITC SHEKOU",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-15T23:40:00",
-      "predicted_next_arrival": "2026-12-16T07:07:30",
-      "avg_interval_days": 30.3,
-      "interval_stddev_days": 2.6,
-      "avg_dwelling_hours": 20.6,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -977,6 +966,17 @@
       "avg_interval_days": 33.4,
       "interval_stddev_days": 2.0,
       "avg_dwelling_hours": 24.8,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "SITC SHEKOU",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-14T05:39:00",
+      "predicted_next_arrival": "2027-01-12T20:37:00",
+      "avg_interval_days": 29.6,
+      "interval_stddev_days": 2.4,
+      "avg_dwelling_hours": 20.6,
       "visits_recorded": 4,
       "confidence": "medium"
     },

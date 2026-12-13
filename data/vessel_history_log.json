@@ -3841,5 +3841,12 @@
     "arrival": "2026-12-13T21:10:00",
     "departure": null,
     "recorded_at": "2026-12-13T14:30:46.042170"
+  },
+  {
+    "vessel_name": "SITC SHEKOU",
+    "terminal": "TPS",
+    "arrival": "2026-12-14T05:39:00",
+    "departure": null,
+    "recorded_at": "2026-12-13T23:00:55.827643"
   }
 ]
