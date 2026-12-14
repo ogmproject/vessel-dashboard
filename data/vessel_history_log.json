@@ -3839,8 +3839,8 @@
     "vessel_name": "MSC COLETTE III",
     "terminal": "TPS",
     "arrival": "2026-12-13T21:10:00",
-    "departure": null,
-    "recorded_at": "2026-12-13T14:30:46.042170"
+    "departure": "2026-12-14T21:53:00",
+    "recorded_at": "2026-12-14T15:00:57.891825"
   },
   {
     "vessel_name": "SITC SHEKOU",
