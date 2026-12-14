@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:30:46+00:00",
+  "generated_at": "2026-12-14T13:00:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -329,7 +329,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "14/12/2026 07:33",
-        "etd": "14/12/2026 23:00"
+        "etd": "14/12/2026 22:00"
       },
       {
         "name": "SEABREEZE",
