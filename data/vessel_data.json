@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:00:52+00:00",
+  "generated_at": "2026-12-14T14:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -337,7 +337,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "14/12/2026 07:33",
-        "etd": "14/12/2026 22:00"
+        "etd": "14/12/2026 23:00"
       },
       {
         "name": "MERATUS KAIMANA",
