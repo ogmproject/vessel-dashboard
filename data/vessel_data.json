@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:00:59+00:00",
+  "generated_at": "2026-12-14T17:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -39,7 +39,7 @@
         "name": "THE WHALE SHARK",
         "code": "3226S / 3226S",
         "eta": "14/12/2026 20:00",
-        "etd": "15/12/2026 08:00",
+        "etd": "15/12/2026 15:00",
         "openstack": "07/12/2026 02:00",
         "closeC": "11/12/2026 20:00",
         "closeD": "11/12/2026 23:00",
@@ -309,15 +309,6 @@
         "imo": "9472579"
       },
       {
-        "name": "BANGKOK RIVER",
-        "code": "BARV002",
-        "voyage": "2647S        / 2647N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "atb": "14/12/2026 07:33",
-        "etd": "14/12/2026 23:00"
-      },
-      {
         "name": "MERATUS KAIMANA",
         "code": "MEAI031",
         "type": "INTERNATIONAL",
@@ -329,11 +320,6 @@
         "type": "INTERNATIONAL",
         "mmsi": "636021108",
         "imo": "9472579"
-      },
-      {
-        "name": "BANGKOK RIVER",
-        "code": "BARV002",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -425,6 +411,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "BANGKOK RIVER",
+        "code": "BARV002",
+        "voyage": "2647S        / 2647N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "atb": "14/12/2026 07:33",
+        "atd": "14/12/2026 23:58"
+      },
       {
         "name": "WAN HAI 376",
         "code": "WA76012",

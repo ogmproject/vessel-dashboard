@@ -3853,8 +3853,8 @@
     "vessel_name": "BANGKOK RIVER",
     "terminal": "TL",
     "arrival": "2026-12-14T07:33:00",
-    "departure": null,
-    "recorded_at": "2026-12-14T01:00:49.996181"
+    "departure": "2026-12-14T23:58:00",
+    "recorded_at": "2026-12-14T17:30:52.195208"
   },
   {
     "vessel_name": "AREZOO",
