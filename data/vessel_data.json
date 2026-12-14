@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:30:43+00:00",
+  "generated_at": "2026-12-14T05:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -175,6 +175,16 @@
         "verified": false
       },
       {
+        "name": "HUA YUAN FU JIAN",
+        "code": "CS2100S / CS2110N",
+        "eta": "19/12/2026 01:00",
+        "etd": "20/12/2026 04:30",
+        "openstack": "14/12/2026 01:00",
+        "closeC": "18/12/2026 19:00",
+        "closeD": "18/12/2026 22:00",
+        "verified": false
+      },
+      {
         "name": "CHANTISA BHUM",
         "code": "001S / 001N",
         "eta": "19/12/2026 01:00",
@@ -336,7 +346,7 @@
         "etb": "16/12/2026 18:00",
         "etd": "17/12/2026 13:00",
         "openstack": "09/12/2026 12:00",
-        "closeC": "13/12/2026 18:00"
+        "closeC": "14/12/2026 18:00"
       },
       {
         "name": "WAN HANG HENG YUAN",
@@ -370,6 +380,17 @@
         "etd": "19/12/2026 12:30",
         "openstack": "13/12/2026 16:00",
         "closeC": "16/12/2026 19:00"
+      },
+      {
+        "name": "WAN HAI 351",
+        "code": "WA51021",
+        "voyage": "E050         / W051",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "etb": "19/12/2026 06:00",
+        "etd": "20/12/2026 06:30",
+        "openstack": "14/12/2026 06:00",
+        "closeC": "17/12/2026 19:00"
       }
     ],
     "departed": [
