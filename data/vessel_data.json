@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:00:59+00:00",
+  "generated_at": "2026-12-14T05:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -223,6 +223,26 @@
         "closeC": "19/12/2026 07:30",
         "closeD": "19/12/2026 10:30",
         "verified": false
+      },
+      {
+        "name": "ZHONG GU JI NAN",
+        "code": "CHN0U0S / CHN0V0N",
+        "eta": "19/12/2026 16:00",
+        "etd": "21/12/2026 03:30",
+        "openstack": "14/12/2026 16:00",
+        "closeC": "19/12/2026 10:00",
+        "closeD": "19/12/2026 13:00",
+        "verified": false
+      },
+      {
+        "name": "MARSA PRIDE",
+        "code": "649S / 651N",
+        "eta": "19/12/2026 23:00",
+        "etd": "21/12/2026 07:30",
+        "openstack": "14/12/2026 23:00",
+        "closeC": "19/12/2026 17:00",
+        "closeD": "19/12/2026 20:00",
+        "verified": false
       }
     ],
     "movement": [
@@ -286,10 +306,8 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "7326",
-        "code": "7326",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "WAN HAI 376 / WA76012",
+        "name": "WAN HAI 376",
+        "code": "WA76012",
         "type": "INTERNATIONAL"
       }
     ],
