@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:30:48+00:00",
+  "generated_at": "2026-12-14T17:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -283,26 +283,6 @@
         "name": "SINAR SUNDA",
         "berth": "12/12/2026 03:22",
         "dep": "13/12/2026 08:19"
-      },
-      {
-        "name": "AKASHIA",
-        "berth": "12/12/2026 16:38",
-        "dep": "12/12/2026 23:28"
-      },
-      {
-        "name": "STARSHIP VENUS",
-        "berth": "11/12/2026 14:30",
-        "dep": "12/12/2026 08:32"
-      },
-      {
-        "name": "MERATUS MANADO",
-        "berth": "11/12/2026 18:55",
-        "dep": "12/12/2026 05:40"
-      },
-      {
-        "name": "SINAR BANDA",
-        "berth": "11/12/2026 20:57",
-        "dep": "12/12/2026 04:20"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
