@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-14T13:30:48+00:00",
+  "generated_at": "2026-12-14T14:00:52+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - MSC COLETTE III",
         "code": "XF650R / XF650R",
         "atb": "13/12/2026 21:10",
-        "etd": "14/12/2026 20:00",
+        "etd": "14/12/2026 21:00",
         "verified": false
       },
       {
         "name": "I3 - SITC SHEKOU",
         "code": "2624S / 2625N",
         "atb": "14/12/2026 05:39",
-        "etd": "15/12/2026 03:00",
+        "etd": "15/12/2026 06:00",
         "verified": false
       },
       {
         "name": "I2 - CMA CGM FORT DIAMANT",
         "code": "KCS060S / KCS070N",
         "atb": "13/12/2026 17:20",
-        "etd": "15/12/2026 07:00",
+        "etd": "15/12/2026 09:00",
         "verified": false
       },
       {
         "name": "I1 - AREZOO",
         "code": "SCY1205 / SCY1205",
         "atb": "14/12/2026 08:50",
-        "etd": "15/12/2026 06:00",
+        "etd": "15/12/2026 08:00",
         "verified": false
       }
     ],
@@ -312,6 +312,14 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI031",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "14/12/2026 20:34",
+        "etd": "16/12/2026 07:00"
+      },
+      {
         "name": "SEABREEZE",
         "code": "SEZE005",
         "voyage": "0005S        / 0005N",
@@ -332,6 +340,12 @@
         "etd": "14/12/2026 22:00"
       },
       {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI031",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE"
+      },
+      {
         "name": "SEABREEZE",
         "code": "SEZE005",
         "type": "INTERNATIONAL",
@@ -345,16 +359,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI031",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "14/12/2026 20:00",
-        "etd": "16/12/2026 07:00",
-        "openstack": "10/12/2026 00:00",
-        "closeC": "15/12/2026 01:00"
-      },
       {
         "name": "HALLEY",
         "code": "HALY011",
