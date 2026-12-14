@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:30:47+00:00",
+  "generated_at": "2026-12-14T01:00:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -255,6 +255,20 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "BANGKOK RIVER",
+        "code": "BARV002",
+        "voyage": "2647S        / 2647N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "atb": "14/12/2026 07:33",
+        "etd": "15/12/2026 01:00"
+      },
+      {
+        "name": "BANGKOK RIVER",
+        "code": "BARV002",
+        "type": "INTERNATIONAL"
+      },
+      {
         "name": "7326",
         "code": "7326",
         "carrier": "PT. MENTARI MAS MULTIMODA",
@@ -263,17 +277,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "BANGKOK RIVER",
-        "code": "BARV002",
-        "voyage": "2647S        / 2647N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "14/12/2026 08:00",
-        "etd": "15/12/2026 01:00",
-        "openstack": "09/12/2026 08:00",
-        "closeC": "12/12/2026 21:00"
-      },
       {
         "name": "SEABREEZE",
         "code": "SEZE005",

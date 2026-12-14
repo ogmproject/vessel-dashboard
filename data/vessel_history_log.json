@@ -3848,5 +3848,12 @@
     "arrival": "2026-12-14T05:39:00",
     "departure": null,
     "recorded_at": "2026-12-13T23:00:55.827643"
+  },
+  {
+    "vessel_name": "BANGKOK RIVER",
+    "terminal": "TL",
+    "arrival": "2026-12-14T07:33:00",
+    "departure": null,
+    "recorded_at": "2026-12-14T01:00:49.996181"
   }
 ]
