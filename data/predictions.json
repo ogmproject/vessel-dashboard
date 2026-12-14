@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:01:02.555364",
+  "generated_at": "2026-12-14T02:30:50.770385",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -728,17 +728,6 @@
       "confidence": "medium"
     },
     {
-      "vessel_name": "AREZOO",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-19T21:50:00",
-      "predicted_next_arrival": "2027-01-02T10:50:00",
-      "avg_interval_days": 43.5,
-      "interval_stddev_days": 26.0,
-      "avg_dwelling_hours": 11.6,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
       "vessel_name": "EVER BLINK",
       "terminal": "TPS",
       "last_arrival": "2026-12-05T02:56:00",
@@ -1055,6 +1044,17 @@
       "interval_stddev_days": 10.8,
       "avg_dwelling_hours": 20.4,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "AREZOO",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-14T08:50:00",
+      "predicted_next_arrival": "2027-01-20T13:10:00",
+      "avg_interval_days": 37.2,
+      "interval_stddev_days": 23.0,
+      "avg_dwelling_hours": 11.6,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {

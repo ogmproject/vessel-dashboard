@@ -3855,5 +3855,12 @@
     "arrival": "2026-12-14T07:33:00",
     "departure": null,
     "recorded_at": "2026-12-14T01:00:49.996181"
+  },
+  {
+    "vessel_name": "AREZOO",
+    "terminal": "TPS",
+    "arrival": "2026-12-14T08:50:00",
+    "departure": null,
+    "recorded_at": "2026-12-14T02:30:50.770385"
   }
 ]
