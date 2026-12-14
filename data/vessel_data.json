@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:00:50+00:00",
+  "generated_at": "2026-12-14T10:30:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -292,6 +292,17 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "SEABREEZE",
+        "code": "SEZE005",
+        "voyage": "0005S        / 0005N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "atb": "14/12/2026 17:13",
+        "etd": "15/12/2026 13:00",
+        "mmsi": "636021108",
+        "imo": "9472579"
+      },
+      {
         "name": "BANGKOK RIVER",
         "code": "BARV002",
         "voyage": "2647S        / 2647N",
@@ -301,25 +312,19 @@
         "etd": "14/12/2026 23:00"
       },
       {
+        "name": "SEABREEZE",
+        "code": "SEZE005",
+        "type": "INTERNATIONAL",
+        "mmsi": "636021108",
+        "imo": "9472579"
+      },
+      {
         "name": "BANGKOK RIVER",
         "code": "BARV002",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "SEABREEZE",
-        "code": "SEZE005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "14/12/2026 17:00",
-        "etd": "15/12/2026 13:00",
-        "openstack": "08/12/2026 17:00",
-        "closeC": "13/12/2026 12:00",
-        "mmsi": "636021108",
-        "imo": "9472579"
-      },
       {
         "name": "MERATUS KAIMANA",
         "code": "MEAI031",
@@ -338,7 +343,7 @@
         "etb": "15/12/2026 15:00",
         "etd": "16/12/2026 21:00",
         "openstack": "07/12/2026 08:00",
-        "closeC": "14/12/2026 16:00"
+        "closeC": "15/12/2026 05:00"
       },
       {
         "name": "XIN BEI LUN",

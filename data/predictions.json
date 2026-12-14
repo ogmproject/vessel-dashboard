@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:00:50.486669",
+  "generated_at": "2026-12-14T10:30:47.371930",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -77,17 +77,6 @@
       "avg_dwelling_hours": 12.2,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "SEABREEZE",
-      "terminal": "TL",
-      "last_arrival": "2026-11-16T07:59:00",
-      "predicted_next_arrival": "2026-12-06T02:13:40",
-      "avg_interval_days": 19.8,
-      "interval_stddev_days": 14.0,
-      "avg_dwelling_hours": 17.1,
-      "visits_recorded": 4,
-      "confidence": "medium"
     },
     {
       "vessel_name": "CONTSHIP YEN",
@@ -792,6 +781,17 @@
       "avg_dwelling_hours": 19.1,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "SEABREEZE",
+      "terminal": "TL",
+      "last_arrival": "2026-12-14T17:13:00",
+      "predicted_next_arrival": "2027-01-05T15:12:30",
+      "avg_interval_days": 21.9,
+      "interval_stddev_days": 12.7,
+      "avg_dwelling_hours": 17.1,
+      "visits_recorded": 5,
+      "confidence": "medium"
     },
     {
       "vessel_name": "WAN HAI 373",
