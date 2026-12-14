@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:00:50+00:00",
+  "generated_at": "2026-12-14T08:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -304,11 +304,6 @@
         "name": "BANGKOK RIVER",
         "code": "BARV002",
         "type": "INTERNATIONAL"
-      },
-      {
-        "name": "WAN HAI 376",
-        "code": "WA76012",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -343,7 +338,7 @@
         "etb": "15/12/2026 15:00",
         "etd": "16/12/2026 21:00",
         "openstack": "07/12/2026 08:00",
-        "closeC": "14/12/2026 15:00"
+        "closeC": "14/12/2026 16:00"
       },
       {
         "name": "XIN BEI LUN",
@@ -423,6 +418,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "WAN HAI 376",
+        "code": "WA76012",
+        "voyage": "S037         / N038",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "13/12/2026 11:58",
+        "atd": "14/12/2026 14:57"
+      },
       {
         "name": "SEASPAN EMERALD",
         "code": "SEEM013",
