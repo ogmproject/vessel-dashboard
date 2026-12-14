@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:30:48+00:00",
+  "generated_at": "2026-12-14T08:00:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -43,16 +43,6 @@
         "verified": false
       },
       {
-        "name": "SINAR SULAWESI",
-        "code": "106S / 106N",
-        "eta": "14/12/2026 12:00",
-        "etd": "16/12/2026 07:30",
-        "openstack": "09/12/2026 12:00",
-        "closeC": "14/12/2026 06:00",
-        "closeD": "14/12/2026 09:00",
-        "verified": false
-      },
-      {
         "name": "THE WHALE SHARK",
         "code": "3226S / 3226S",
         "eta": "14/12/2026 20:00",
@@ -75,14 +65,24 @@
       {
         "name": "HYUNDAI UNITY",
         "code": "0187S / 0187N",
-        "eta": "15/12/2026 08:00",
-        "etd": "16/12/2026 08:30",
+        "eta": "15/12/2026 06:00",
+        "etd": "16/12/2026 06:00",
         "openstack": "09/12/2026 12:00",
         "closeC": "14/12/2026 06:00",
         "closeD": "14/12/2026 09:00",
         "verified": false,
         "mmsi": "538007483",
         "imo": "9330719"
+      },
+      {
+        "name": "SINAR SULAWESI",
+        "code": "106S / 106N",
+        "eta": "15/12/2026 11:00",
+        "etd": "16/12/2026 06:00",
+        "openstack": "09/12/2026 12:00",
+        "closeC": "14/12/2026 06:00",
+        "closeD": "14/12/2026 09:00",
+        "verified": false
       },
       {
         "name": "ZHONG GU FU ZHOU",
@@ -318,8 +318,8 @@
         "voyage": "0005S        / 0005N",
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
-        "etb": "14/12/2026 14:00",
-        "etd": "15/12/2026 10:00",
+        "etb": "14/12/2026 17:00",
+        "etd": "15/12/2026 13:00",
         "openstack": "08/12/2026 17:00",
         "closeC": "13/12/2026 12:00",
         "mmsi": "636021108",
@@ -330,8 +330,8 @@
         "code": "MEAI031",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "15/12/2026 00:00",
-        "etd": "16/12/2026 08:30",
+        "etb": "14/12/2026 20:00",
+        "etd": "16/12/2026 07:00",
         "openstack": "10/12/2026 00:00",
         "closeC": "15/12/2026 01:00"
       },
@@ -340,8 +340,8 @@
         "code": "HALY011",
         "voyage": "018E         / 018S",
         "type": "INTERNATIONAL",
-        "etb": "15/12/2026 10:00",
-        "etd": "16/12/2026 06:00",
+        "etb": "15/12/2026 15:00",
+        "etd": "16/12/2026 21:00",
         "openstack": "07/12/2026 08:00",
         "closeC": "14/12/2026 15:00"
       },
@@ -409,6 +409,17 @@
         "etd": "20/12/2026 06:30",
         "openstack": "14/12/2026 06:00",
         "closeC": "17/12/2026 19:00"
+      },
+      {
+        "name": "AS CAROLINA",
+        "code": "ASRO011",
+        "voyage": "352S         / 352N",
+        "type": "INTERNATIONAL",
+        "carrier": "GOLD STAR LINE LTD",
+        "etb": "19/12/2026 16:00",
+        "etd": "20/12/2026 12:30",
+        "openstack": "14/12/2026 16:00",
+        "closeC": "19/12/2026 11:00"
       }
     ],
     "departed": [
