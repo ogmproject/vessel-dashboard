@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:30:47+00:00",
+  "generated_at": "2026-12-14T20:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -306,10 +306,11 @@
         "imo": "9472579"
       },
       {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI031",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE"
+        "name": "9626",
+        "code": "9626",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "MERATUS KAIMANA / MEAI031",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "SEABREEZE",
