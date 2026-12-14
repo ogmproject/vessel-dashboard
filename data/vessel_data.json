@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:00:53+00:00",
+  "generated_at": "2026-12-14T07:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -33,16 +33,6 @@
     ],
     "schedule": [
       {
-        "name": "THE WHALE SHARK",
-        "code": "3226S / 3226S",
-        "eta": "13/12/2026 02:00",
-        "etd": "13/12/2026 10:30",
-        "openstack": "07/12/2026 02:00",
-        "closeC": "11/12/2026 20:00",
-        "closeD": "11/12/2026 23:00",
-        "verified": false
-      },
-      {
         "name": "XIN YAN TIAN",
         "code": "123S / 123N",
         "eta": "13/12/2026 12:00",
@@ -60,6 +50,16 @@
         "openstack": "09/12/2026 12:00",
         "closeC": "14/12/2026 06:00",
         "closeD": "14/12/2026 09:00",
+        "verified": false
+      },
+      {
+        "name": "THE WHALE SHARK",
+        "code": "3226S / 3226S",
+        "eta": "14/12/2026 20:00",
+        "etd": "15/12/2026 08:00",
+        "openstack": "07/12/2026 02:00",
+        "closeC": "11/12/2026 20:00",
+        "closeD": "11/12/2026 23:00",
         "verified": false
       },
       {
