@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-14T18:30:57+00:00",
+  "generated_at": "2026-12-14T19:00:53+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - THE WHALE SHARK",
+        "code": "3226S / 3226S",
+        "atb": "15/12/2026 01:45",
+        "etd": "15/12/2026 15:00",
+        "verified": false
+      },
       {
         "name": "I3 - SITC SHEKOU",
         "code": "2624S / 2625N",
@@ -33,16 +40,6 @@
         "openstack": "08/12/2026 12:00",
         "closeC": "13/12/2026 06:00",
         "closeD": "13/12/2026 09:00",
-        "verified": false
-      },
-      {
-        "name": "THE WHALE SHARK",
-        "code": "3226S / 3226S",
-        "eta": "14/12/2026 20:00",
-        "etd": "15/12/2026 15:00",
-        "openstack": "07/12/2026 02:00",
-        "closeC": "11/12/2026 20:00",
-        "closeD": "11/12/2026 23:00",
         "verified": false
       },
       {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:30:58.069716",
+  "generated_at": "2026-12-14T19:00:53.194389",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -362,17 +362,6 @@
       "interval_stddev_days": 2.5,
       "avg_dwelling_hours": 13.9,
       "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "THE WHALE SHARK",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-25T04:45:00",
-      "predicted_next_arrival": "2026-12-21T03:50:00",
-      "avg_interval_days": 26.0,
-      "interval_stddev_days": 8.7,
-      "avg_dwelling_hours": 15.6,
-      "visits_recorded": 5,
       "confidence": "medium"
     },
     {
@@ -890,6 +879,17 @@
       "interval_stddev_days": 4.3,
       "avg_dwelling_hours": 21.9,
       "visits_recorded": 5,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "THE WHALE SHARK",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-15T01:45:00",
+      "predicted_next_arrival": "2027-01-08T19:37:00",
+      "avg_interval_days": 24.7,
+      "interval_stddev_days": 8.2,
+      "avg_dwelling_hours": 15.6,
+      "visits_recorded": 6,
       "confidence": "medium"
     },
     {

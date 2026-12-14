@@ -3876,5 +3876,12 @@
     "arrival": "2026-12-14T20:34:00",
     "departure": null,
     "recorded_at": "2026-12-14T14:00:52.976683"
+  },
+  {
+    "vessel_name": "THE WHALE SHARK",
+    "terminal": "TPS",
+    "arrival": "2026-12-15T01:45:00",
+    "departure": null,
+    "recorded_at": "2026-12-14T19:00:53.194389"
   }
 ]
