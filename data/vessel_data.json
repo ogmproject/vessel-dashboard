@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:00:53+00:00",
+  "generated_at": "2026-12-14T22:30:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -426,17 +426,6 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "13/12/2026 11:58",
         "atd": "14/12/2026 14:57"
-      },
-      {
-        "name": "SEASPAN EMERALD",
-        "code": "SEEM013",
-        "voyage": "50S          / 50N",
-        "type": "INTERNATIONAL",
-        "carrier": "GOLD STAR LINE LTD",
-        "atb": "12/12/2026 20:34",
-        "atd": "14/12/2026 05:26",
-        "mmsi": "563279800",
-        "imo": "9407134"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
