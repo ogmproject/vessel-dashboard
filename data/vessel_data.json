@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:30:47+00:00",
+  "generated_at": "2026-12-15T20:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,23 +276,8 @@
         "etd": "17/12/2026 00:00"
       },
       {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI031",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "14/12/2026 20:34",
-        "etd": "16/12/2026 12:00"
-      },
-      {
         "name": "HALLEY",
         "code": "HALY011",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "9626",
-        "code": "9626",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "MERATUS KAIMANA / MEAI031",
         "type": "INTERNATIONAL"
       }
     ],
