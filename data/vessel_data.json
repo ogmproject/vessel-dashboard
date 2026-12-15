@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:30:47+00:00",
+  "generated_at": "2026-12-15T00:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,13 +14,6 @@
         "code": "2624S / 2625N",
         "atb": "14/12/2026 05:39",
         "etd": "15/12/2026 06:30",
-        "verified": false
-      },
-      {
-        "name": "I2 - CMA CGM FORT DIAMANT",
-        "code": "KCS060S / KCS070N",
-        "atb": "13/12/2026 17:20",
-        "etd": "15/12/2026 05:15",
         "verified": false
       },
       {
@@ -256,6 +249,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "CMA CGM FORT DIAMANT",
+        "berth": "13/12/2026 17:20",
+        "dep": "15/12/2026 06:50"
+      },
       {
         "name": "MSC COLETTE III",
         "berth": "13/12/2026 21:10",
