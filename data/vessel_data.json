@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:30:42+00:00",
+  "generated_at": "2026-12-15T08:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "0187S / 0187N",
         "atb": "15/12/2026 10:44",
         "etd": "16/12/2026 06:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - AREZOO",
-        "code": "SCY1205 / SCY1205",
-        "atb": "14/12/2026 08:50",
-        "etd": "15/12/2026 10:00",
         "verified": false
       }
     ],
@@ -29,16 +22,6 @@
         "verified": false
       },
       {
-        "name": "SINAR SULAWESI",
-        "code": "106S / 106N",
-        "eta": "15/12/2026 11:00",
-        "etd": "16/12/2026 06:00",
-        "openstack": "09/12/2026 12:00",
-        "closeC": "14/12/2026 06:00",
-        "closeD": "14/12/2026 09:00",
-        "verified": false
-      },
-      {
         "name": "ZHONG GU FU ZHOU",
         "code": "CHN0Q0S / CHN0R0N",
         "eta": "15/12/2026 16:00",
@@ -46,6 +29,16 @@
         "openstack": "10/12/2026 18:00",
         "closeC": "15/12/2026 12:00",
         "closeD": "15/12/2026 15:00",
+        "verified": false
+      },
+      {
+        "name": "SINAR SULAWESI",
+        "code": "106S / 106N",
+        "eta": "15/12/2026 16:00",
+        "etd": "17/12/2026 11:00",
+        "openstack": "09/12/2026 12:00",
+        "closeC": "14/12/2026 06:00",
+        "closeD": "14/12/2026 09:00",
         "verified": false
       },
       {
@@ -231,6 +224,11 @@
     ],
     "movement": [
       {
+        "name": "AREZOO",
+        "berth": "14/12/2026 08:50",
+        "dep": "15/12/2026 14:10"
+      },
+      {
         "name": "THE WHALE SHARK",
         "berth": "15/12/2026 01:45",
         "dep": "15/12/2026 13:48"
@@ -290,7 +288,7 @@
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
         "atb": "14/12/2026 17:13",
-        "etd": "15/12/2026 16:00",
+        "etd": "15/12/2026 17:00",
         "mmsi": "636021108",
         "imo": "9472579"
       },
@@ -395,6 +393,26 @@
         "etd": "20/12/2026 12:30",
         "openstack": "14/12/2026 16:00",
         "closeC": "19/12/2026 11:00"
+      },
+      {
+        "name": "ITAL BONNY",
+        "code": "ITNY012",
+        "voyage": "S107         / N107",
+        "type": "INTERNATIONAL",
+        "etb": "20/12/2026 15:00",
+        "etd": "21/12/2026 15:30",
+        "openstack": "15/12/2026 15:00",
+        "closeC": "19/12/2026 11:00"
+      },
+      {
+        "name": "MERATUS KUTAI",
+        "code": "MEKI007",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "21/12/2026 08:00",
+        "etd": "21/12/2026 21:30",
+        "openstack": "16/12/2026 08:00",
+        "closeC": "17/12/2026 20:00"
       }
     ],
     "departed": [
@@ -406,15 +424,6 @@
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "14/12/2026 07:33",
         "atd": "14/12/2026 23:58"
-      },
-      {
-        "name": "WAN HAI 376",
-        "code": "WA76012",
-        "voyage": "S037         / N038",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "13/12/2026 11:58",
-        "atd": "14/12/2026 14:57"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."

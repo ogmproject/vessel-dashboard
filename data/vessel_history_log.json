@@ -3860,8 +3860,8 @@
     "vessel_name": "AREZOO",
     "terminal": "TPS",
     "arrival": "2026-12-14T08:50:00",
-    "departure": null,
-    "recorded_at": "2026-12-14T02:30:50.770385"
+    "departure": "2026-12-15T14:10:00",
+    "recorded_at": "2026-12-15T08:00:51.323757"
   },
   {
     "vessel_name": "SEABREEZE",
