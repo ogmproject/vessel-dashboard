@@ -3867,8 +3867,8 @@
     "vessel_name": "SEABREEZE",
     "terminal": "TL",
     "arrival": "2026-12-14T17:13:00",
-    "departure": null,
-    "recorded_at": "2026-12-14T10:30:47.371930"
+    "departure": "2026-12-15T16:50:00",
+    "recorded_at": "2026-12-15T10:00:57.985900"
   },
   {
     "vessel_name": "MERATUS KAIMANA",
