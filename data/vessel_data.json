@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-15T08:30:39+00:00",
+  "generated_at": "2026-12-15T09:01:03+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - ZHONG GU FU ZHOU",
+        "code": "CHN0Q0S / CHN0R0N",
+        "atb": "15/12/2026 15:55",
+        "etd": "16/12/2026 12:00",
+        "verified": false
+      },
       {
         "name": "I2 - HYUNDAI UNITY",
         "code": "0187S / 0187N",
         "atb": "15/12/2026 10:44",
         "etd": "16/12/2026 06:00",
+        "verified": false
+      },
+      {
+        "name": "I1 - SINAR SULAWESI",
+        "code": "106S / 106N",
+        "atb": "15/12/2026 15:20",
+        "etd": "17/12/2026 11:00",
         "verified": false
       }
     ],
@@ -19,26 +33,6 @@
         "openstack": "10/12/2026 01:00",
         "closeC": "14/12/2026 19:00",
         "closeD": "14/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "ZHONG GU FU ZHOU",
-        "code": "CHN0Q0S / CHN0R0N",
-        "eta": "15/12/2026 16:00",
-        "etd": "16/12/2026 12:00",
-        "openstack": "10/12/2026 18:00",
-        "closeC": "15/12/2026 12:00",
-        "closeD": "15/12/2026 15:00",
-        "verified": false
-      },
-      {
-        "name": "SINAR SULAWESI",
-        "code": "106S / 106N",
-        "eta": "15/12/2026 16:00",
-        "etd": "17/12/2026 11:00",
-        "openstack": "09/12/2026 12:00",
-        "closeC": "14/12/2026 06:00",
-        "closeD": "14/12/2026 09:00",
         "verified": false
       },
       {
