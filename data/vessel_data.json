@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-15T06:30:42+00:00",
+  "generated_at": "2026-12-15T07:00:51+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - THE WHALE SHARK",
-        "code": "3226S / 3226S",
-        "atb": "15/12/2026 01:45",
-        "etd": "15/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "I2 - HYUNDAI UNITY",
         "code": "0187S / 0187N",
@@ -237,6 +230,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "THE WHALE SHARK",
+        "berth": "15/12/2026 01:45",
+        "dep": "15/12/2026 13:48"
+      },
       {
         "name": "SITC SHEKOU",
         "berth": "14/12/2026 05:39",

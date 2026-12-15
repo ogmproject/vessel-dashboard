@@ -3881,8 +3881,8 @@
     "vessel_name": "THE WHALE SHARK",
     "terminal": "TPS",
     "arrival": "2026-12-15T01:45:00",
-    "departure": null,
-    "recorded_at": "2026-12-14T19:00:53.194389"
+    "departure": "2026-12-15T13:48:00",
+    "recorded_at": "2026-12-15T07:00:51.427747"
   },
   {
     "vessel_name": "HYUNDAI UNITY",
