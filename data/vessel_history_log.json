@@ -3904,5 +3904,12 @@
     "arrival": "2026-12-15T15:55:00",
     "departure": null,
     "recorded_at": "2026-12-15T09:01:03.255740"
+  },
+  {
+    "vessel_name": "HALLEY",
+    "terminal": "TL",
+    "arrival": "2026-12-15T19:20:00",
+    "departure": null,
+    "recorded_at": "2026-12-15T12:30:40.844491"
   }
 ]

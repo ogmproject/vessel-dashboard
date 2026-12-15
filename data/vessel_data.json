@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:00:49+00:00",
+  "generated_at": "2026-12-15T12:30:40+00:00",
   "tps": {
     "alongside": [
       {
@@ -288,12 +288,25 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "HALLEY",
+        "code": "HALY011",
+        "voyage": "018E         / 018S",
+        "type": "INTERNATIONAL",
+        "atb": "15/12/2026 19:20",
+        "etd": "17/12/2026 00:00"
+      },
+      {
         "name": "MERATUS KAIMANA",
         "code": "MEAI031",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "14/12/2026 20:34",
-        "etd": "16/12/2026 16:00"
+        "etd": "16/12/2026 12:00"
+      },
+      {
+        "name": "HALLEY",
+        "code": "HALY011",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "9626",
@@ -304,16 +317,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "HALLEY",
-        "code": "HALY011",
-        "voyage": "018E         / 018S",
-        "type": "INTERNATIONAL",
-        "etb": "15/12/2026 19:00",
-        "etd": "17/12/2026 00:00",
-        "openstack": "07/12/2026 08:00",
-        "closeC": "15/12/2026 10:00"
-      },
       {
         "name": "XIN BEI LUN",
         "code": "XIBE042",

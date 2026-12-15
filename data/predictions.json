@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:00:49.552135",
+  "generated_at": "2026-12-15T12:30:40.844491",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -131,17 +131,6 @@
       "interval_stddev_days": 3.5,
       "avg_dwelling_hours": 20.9,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "HALLEY",
-      "terminal": "TL",
-      "last_arrival": "2026-11-09T13:42:00",
-      "predicted_next_arrival": "2026-12-13T02:40:30",
-      "avg_interval_days": 33.5,
-      "interval_stddev_days": 0.8,
-      "avg_dwelling_hours": 22.4,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1012,6 +1001,17 @@
       "avg_dwelling_hours": 7.9,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "HALLEY",
+      "terminal": "TL",
+      "last_arrival": "2026-12-15T19:20:00",
+      "predicted_next_arrival": "2027-01-19T05:51:40",
+      "avg_interval_days": 34.4,
+      "interval_stddev_days": 1.4,
+      "avg_dwelling_hours": 22.4,
+      "visits_recorded": 4,
+      "confidence": "high"
     },
     {
       "vessel_name": "CMA CGM FORT DIAMANT",
