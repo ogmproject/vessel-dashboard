@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:30:44+00:00",
+  "generated_at": "2026-12-16T06:00:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "CHN0Q0S / CHN0R0N",
         "atb": "15/12/2026 15:55",
         "etd": "16/12/2026 15:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - HYUNDAI UNITY",
-        "code": "0187S / 0187N",
-        "atb": "15/12/2026 10:44",
-        "etd": "16/12/2026 10:00",
         "verified": false
       },
       {
@@ -259,6 +252,13 @@
       }
     ],
     "movement": [
+      {
+        "name": "HYUNDAI UNITY",
+        "berth": "15/12/2026 10:44",
+        "dep": "16/12/2026 12:38",
+        "mmsi": "538007483",
+        "imo": "9330719"
+      },
       {
         "name": "AREZOO",
         "berth": "14/12/2026 08:50",
