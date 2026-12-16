@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:30:42+00:00",
+  "generated_at": "2026-12-16T19:01:18+00:00",
   "tps": {
     "alongside": [
       {
@@ -272,15 +272,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "8126",
-        "code": "8126",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "HALLEY / HALY011",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "XIN BEI LUN",
@@ -391,6 +383,14 @@
       }
     ],
     "departed": [
+      {
+        "name": "HALLEY",
+        "code": "HALY011",
+        "voyage": "018E         / 018S",
+        "type": "INTERNATIONAL",
+        "atb": "15/12/2026 19:20",
+        "atd": "17/12/2026 01:41"
+      },
       {
         "name": "MERATUS KAIMANA",
         "code": "MEAI031",

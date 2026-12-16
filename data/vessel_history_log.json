@@ -3909,8 +3909,8 @@
     "vessel_name": "HALLEY",
     "terminal": "TL",
     "arrival": "2026-12-15T19:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-15T12:30:40.844491"
+    "departure": "2026-12-17T01:41:00",
+    "recorded_at": "2026-12-16T19:01:18.749804"
   },
   {
     "vessel_name": "XIN YAN TIAN",
