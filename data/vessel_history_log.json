@@ -3918,5 +3918,12 @@
     "arrival": "2026-12-16T13:46:00",
     "departure": null,
     "recorded_at": "2026-12-16T07:00:52.465992"
+  },
+  {
+    "vessel_name": "MSC ZAINA III",
+    "terminal": "TPS",
+    "arrival": "2026-12-16T19:02:00",
+    "departure": null,
+    "recorded_at": "2026-12-16T12:30:53.481835"
   }
 ]

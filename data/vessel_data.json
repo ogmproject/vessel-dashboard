@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-16T12:00:47+00:00",
+  "generated_at": "2026-12-16T12:30:53+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - MSC ZAINA III",
+        "code": "HV647A / HV647A",
+        "atb": "16/12/2026 19:02",
+        "etd": "17/12/2026 08:00",
+        "verified": false
+      },
       {
         "name": "I2 - XIN YAN TIAN",
         "code": "123S / 123N",
@@ -19,20 +26,10 @@
     ],
     "schedule": [
       {
-        "name": "MSC ZAINA III",
-        "code": "HV647A / HV647A",
-        "eta": "16/12/2026 18:00",
-        "etd": "17/12/2026 08:00",
-        "openstack": "10/12/2026 21:00",
-        "closeC": "15/12/2026 15:00",
-        "closeD": "15/12/2026 18:00",
-        "verified": false
-      },
-      {
         "name": "HONG TAI 656",
         "code": "650N / 650N",
         "eta": "16/12/2026 19:00",
-        "etd": "18/12/2026 00:01",
+        "etd": "20/12/2026 00:01",
         "openstack": "11/12/2026 05:00",
         "closeC": "15/12/2026 23:00",
         "closeD": "16/12/2026 02:00",
