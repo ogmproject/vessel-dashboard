@@ -3874,8 +3874,8 @@
     "vessel_name": "MERATUS KAIMANA",
     "terminal": "TL",
     "arrival": "2026-12-14T20:34:00",
-    "departure": null,
-    "recorded_at": "2026-12-14T14:00:52.976683"
+    "departure": "2026-12-17T01:15:00",
+    "recorded_at": "2026-12-16T18:30:42.926689"
   },
   {
     "vessel_name": "THE WHALE SHARK",
