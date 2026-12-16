@@ -3911,5 +3911,12 @@
     "arrival": "2026-12-15T19:20:00",
     "departure": null,
     "recorded_at": "2026-12-15T12:30:40.844491"
+  },
+  {
+    "vessel_name": "XIN YAN TIAN",
+    "terminal": "TPS",
+    "arrival": "2026-12-16T13:46:00",
+    "departure": null,
+    "recorded_at": "2026-12-16T07:00:52.465992"
   }
 ]
