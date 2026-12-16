@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:00:53.173298",
+  "generated_at": "2026-12-16T21:30:43.345568",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -152,17 +152,6 @@
       "avg_interval_days": 27.5,
       "interval_stddev_days": 23.9,
       "avg_dwelling_hours": 18.4,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "XIN BEI LUN",
-      "terminal": "TL",
-      "last_arrival": "2026-11-18T19:00:00",
-      "predicted_next_arrival": "2026-12-15T23:37:30",
-      "avg_interval_days": 27.2,
-      "interval_stddev_days": 3.2,
-      "avg_dwelling_hours": 28.5,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -968,6 +957,17 @@
       "avg_dwelling_hours": 31.1,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "XIN BEI LUN",
+      "terminal": "TL",
+      "last_arrival": "2026-12-17T04:05:00",
+      "predicted_next_arrival": "2027-01-13T18:11:40",
+      "avg_interval_days": 27.6,
+      "interval_stddev_days": 2.7,
+      "avg_dwelling_hours": 28.5,
+      "visits_recorded": 4,
+      "confidence": "medium"
     },
     {
       "vessel_name": "MSC VAIGA III",

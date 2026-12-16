@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:00:53+00:00",
+  "generated_at": "2026-12-16T21:30:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -272,19 +272,23 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "XIN BEI LUN",
         "code": "XIBE042",
         "voyage": "291S         / 291N",
         "type": "INTERNATIONAL",
         "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
-        "etb": "17/12/2026 02:00",
-        "etd": "18/12/2026 06:00",
-        "openstack": "11/12/2026 08:00",
-        "closeC": "16/12/2026 08:00"
+        "atb": "17/12/2026 04:05",
+        "etd": "18/12/2026 06:00"
       },
+      {
+        "name": "XIN BEI LUN",
+        "code": "XIBE042",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "WAN HANG HENG YUAN",
         "code": "WAAN008",

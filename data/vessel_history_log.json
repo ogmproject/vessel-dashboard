@@ -3932,5 +3932,12 @@
     "arrival": "2026-12-16T20:00:00",
     "departure": null,
     "recorded_at": "2026-12-16T13:31:06.372485"
+  },
+  {
+    "vessel_name": "XIN BEI LUN",
+    "terminal": "TL",
+    "arrival": "2026-12-17T04:05:00",
+    "departure": null,
+    "recorded_at": "2026-12-16T21:30:43.345568"
   }
 ]
