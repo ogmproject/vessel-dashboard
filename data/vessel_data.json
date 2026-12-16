@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:00:49+00:00",
+  "generated_at": "2026-12-16T00:30:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,8 +276,10 @@
         "etd": "17/12/2026 00:00"
       },
       {
-        "name": "HALLEY",
-        "code": "HALY011",
+        "name": "8126",
+        "code": "8126",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "HALLEY / HALY011",
         "type": "INTERNATIONAL"
       }
     ],
