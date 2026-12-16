@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:30:43+00:00",
+  "generated_at": "2026-12-16T17:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -267,11 +267,6 @@
         "name": "CMA CGM FORT DIAMANT",
         "berth": "13/12/2026 17:20",
         "dep": "15/12/2026 06:50"
-      },
-      {
-        "name": "MSC COLETTE III",
-        "berth": "13/12/2026 21:10",
-        "dep": "14/12/2026 21:53"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
@@ -284,7 +279,7 @@
         "voyage": "018E         / 018S",
         "type": "INTERNATIONAL",
         "atb": "15/12/2026 19:20",
-        "etd": "17/12/2026 00:00"
+        "etd": "17/12/2026 01:00"
       },
       {
         "name": "8126",
