@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-16T09:30:46+00:00",
+  "generated_at": "2026-12-16T10:01:01+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - ZHONG GU FU ZHOU",
-        "code": "CHN0Q0S / CHN0R0N",
-        "atb": "15/12/2026 15:55",
-        "etd": "16/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "I2 - XIN YAN TIAN",
         "code": "123S / 123N",
@@ -250,6 +243,11 @@
     ],
     "movement": [
       {
+        "name": "ZHONG GU FU ZHOU",
+        "berth": "15/12/2026 15:55",
+        "dep": "16/12/2026 16:40"
+      },
+      {
         "name": "HYUNDAI UNITY",
         "berth": "15/12/2026 10:44",
         "dep": "16/12/2026 12:38",
@@ -411,19 +409,7 @@
         "closeC": "21/12/2026 08:00"
       }
     ],
-    "departed": [
-      {
-        "name": "SEABREEZE",
-        "code": "SEZE005",
-        "voyage": "0005S        / 0005N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "atb": "14/12/2026 17:13",
-        "atd": "15/12/2026 16:50",
-        "mmsi": "636021108",
-        "imo": "9472579"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }

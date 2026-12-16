@@ -3902,8 +3902,8 @@
     "vessel_name": "ZHONG GU FU ZHOU",
     "terminal": "TPS",
     "arrival": "2026-12-15T15:55:00",
-    "departure": null,
-    "recorded_at": "2026-12-15T09:01:03.255740"
+    "departure": "2026-12-16T16:40:00",
+    "recorded_at": "2026-12-16T10:01:01.316859"
   },
   {
     "vessel_name": "HALLEY",
