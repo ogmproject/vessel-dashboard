@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:00:49+00:00",
+  "generated_at": "2026-12-16T06:22:42+00:00",
   "tps": {
     "alongside": [
       {
@@ -391,6 +391,17 @@
         "etd": "21/12/2026 15:30",
         "openstack": "15/12/2026 15:00",
         "closeC": "19/12/2026 11:00"
+      },
+      {
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "etb": "21/12/2026 04:00",
+        "etd": "22/12/2026 03:30",
+        "openstack": "16/12/2026 04:00",
+        "closeC": "20/12/2026 17:00"
       },
       {
         "name": "MERATUS KUTAI",
