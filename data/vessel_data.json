@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:30:48+00:00",
+  "generated_at": "2026-12-16T12:00:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -79,16 +79,6 @@
         "verified": false
       },
       {
-        "name": "KOTA JOHAN",
-        "code": "0082E / 0082W",
-        "eta": "17/12/2026 21:00",
-        "etd": "18/12/2026 01:30",
-        "openstack": "12/12/2026 21:00",
-        "closeC": "17/12/2026 15:00",
-        "closeD": "17/12/2026 18:00",
-        "verified": false
-      },
-      {
         "name": "MSC AMEERA III",
         "code": "HF648A / HF650R",
         "eta": "18/12/2026 00:00",
@@ -106,6 +96,16 @@
         "openstack": "13/12/2026 18:00",
         "closeC": "18/12/2026 12:00",
         "closeD": "18/12/2026 15:00",
+        "verified": false
+      },
+      {
+        "name": "KOTA JOHAN",
+        "code": "0082E / 0082W",
+        "eta": "18/12/2026 21:00",
+        "etd": "21/12/2026 01:30",
+        "openstack": "12/12/2026 21:00",
+        "closeC": "17/12/2026 15:00",
+        "closeD": "17/12/2026 18:00",
         "verified": false
       },
       {
