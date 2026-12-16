@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:00:48+00:00",
+  "generated_at": "2026-12-16T09:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -310,7 +310,7 @@
         "type": "INTERNATIONAL",
         "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
         "etb": "17/12/2026 02:00",
-        "etd": "18/12/2026 07:00",
+        "etd": "18/12/2026 06:00",
         "openstack": "11/12/2026 08:00",
         "closeC": "16/12/2026 08:00"
       },
@@ -332,7 +332,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "etb": "17/12/2026 12:00",
-        "etd": "18/12/2026 07:00",
+        "etd": "18/12/2026 10:00",
         "openstack": "09/12/2026 12:00",
         "closeC": "15/12/2026 15:00"
       },
