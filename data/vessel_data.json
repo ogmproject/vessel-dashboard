@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-16T17:30:45+00:00",
+  "generated_at": "2026-12-16T18:00:57+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - MSC ZAINA III",
         "code": "HV647A / HV647A",
         "atb": "16/12/2026 19:02",
-        "etd": "17/12/2026 08:00",
+        "etd": "17/12/2026 09:00",
         "verified": false
       },
       {
         "name": "I3 - HONG TAI 656",
         "code": "650N / 650N",
         "atb": "16/12/2026 20:00",
-        "etd": "20/12/2026 00:01",
+        "etd": "17/12/2026 22:00",
         "verified": false
       },
       {
         "name": "I2 - XIN YAN TIAN",
         "code": "123S / 123N",
         "atb": "16/12/2026 13:46",
-        "etd": "17/12/2026 14:00",
+        "etd": "17/12/2026 11:00",
         "verified": false
       },
       {
