@@ -3923,8 +3923,8 @@
     "vessel_name": "MSC ZAINA III",
     "terminal": "TPS",
     "arrival": "2026-12-16T19:02:00",
-    "departure": null,
-    "recorded_at": "2026-12-16T12:30:53.481835"
+    "departure": "2026-12-17T07:34:00",
+    "recorded_at": "2026-12-17T01:00:50.650943"
   },
   {
     "vessel_name": "HONG TAI 656",

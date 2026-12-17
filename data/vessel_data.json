@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:30:45+00:00",
+  "generated_at": "2026-12-17T01:00:50+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - MSC ZAINA III",
-        "code": "HV647A / HV647A",
-        "atb": "16/12/2026 19:02",
-        "etd": "17/12/2026 07:00",
-        "verified": false
-      },
       {
         "name": "I3 - HONG TAI 656",
         "code": "650N / 650N",
@@ -27,7 +20,7 @@
         "name": "I1 - SINAR SULAWESI",
         "code": "106S / 106N",
         "atb": "15/12/2026 15:20",
-        "etd": "18/12/2026 12:00",
+        "etd": "17/12/2026 12:00",
         "verified": false
       }
     ],
@@ -236,6 +229,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC ZAINA III",
+        "berth": "16/12/2026 19:02",
+        "dep": "17/12/2026 07:34"
+      },
       {
         "name": "ZHONG GU FU ZHOU",
         "berth": "15/12/2026 15:55",
