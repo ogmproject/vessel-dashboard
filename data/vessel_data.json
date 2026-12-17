@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:30:56+00:00",
+  "generated_at": "2026-12-17T17:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -294,26 +294,6 @@
         "dep": "16/12/2026 12:38",
         "mmsi": "538007483",
         "imo": "9330719"
-      },
-      {
-        "name": "AREZOO",
-        "berth": "14/12/2026 08:50",
-        "dep": "15/12/2026 14:10"
-      },
-      {
-        "name": "THE WHALE SHARK",
-        "berth": "15/12/2026 01:45",
-        "dep": "15/12/2026 13:48"
-      },
-      {
-        "name": "SITC SHEKOU",
-        "berth": "14/12/2026 05:39",
-        "dep": "15/12/2026 08:08"
-      },
-      {
-        "name": "CMA CGM FORT DIAMANT",
-        "berth": "13/12/2026 17:20",
-        "dep": "15/12/2026 06:50"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
