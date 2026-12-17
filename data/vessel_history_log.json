@@ -3895,8 +3895,8 @@
     "vessel_name": "SINAR SULAWESI",
     "terminal": "TPS",
     "arrival": "2026-12-15T15:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-15T09:01:03.255740"
+    "departure": "2026-12-17T12:30:00",
+    "recorded_at": "2026-12-17T06:30:52.895320"
   },
   {
     "vessel_name": "ZHONG GU FU ZHOU",

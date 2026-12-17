@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:01:01+00:00",
+  "generated_at": "2026-12-17T06:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -21,13 +21,6 @@
         "code": "123S / 123N",
         "atb": "16/12/2026 13:46",
         "etd": "17/12/2026 13:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - SINAR SULAWESI",
-        "code": "106S / 106N",
-        "atb": "15/12/2026 15:20",
-        "etd": "17/12/2026 12:00",
         "verified": false
       }
     ],
@@ -246,6 +239,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SINAR SULAWESI",
+        "berth": "15/12/2026 15:20",
+        "dep": "17/12/2026 12:30"
+      },
       {
         "name": "MSC ZAINA III",
         "berth": "16/12/2026 19:02",
