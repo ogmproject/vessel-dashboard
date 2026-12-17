@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:00:52+00:00",
+  "generated_at": "2026-12-17T07:30:45+00:00",
   "tps": {
     "alongside": [
       {
@@ -304,10 +304,10 @@
         "etd": "18/12/2026 08:00"
       },
       {
-        "name": "012B",
-        "code": "26",
+        "name": "PEKAN BERAU",
+        "code": "PEAN174",
         "type": "INTERNATIONAL",
-        "carrier": "PERUSAHAAN PELAYARAN NUSANTARA PANURJWAN, PT",
+        "carrier": "PT SALAM PACIFIC INDONESIA LINES",
         "atb": "ETD :",
         "etd": "18/12/2026 16:00"
       },
@@ -337,7 +337,7 @@
         "voyage": "014S         / 014N",
         "type": "INTERNATIONAL",
         "etb": "18/12/2026 10:00",
-        "etd": "19/12/2026 01:00",
+        "etd": "18/12/2026 23:00",
         "openstack": "12/12/2026 09:00",
         "closeC": "17/12/2026 09:00",
         "mmsi": "352006269",
@@ -359,8 +359,8 @@
         "voyage": "E050         / W051",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "19/12/2026 06:00",
-        "etd": "20/12/2026 06:30",
+        "etb": "18/12/2026 17:00",
+        "etd": "19/12/2026 18:00",
         "openstack": "14/12/2026 06:00",
         "closeC": "17/12/2026 19:00"
       },
