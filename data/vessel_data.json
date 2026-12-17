@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:30:42+00:00",
+  "generated_at": "2026-12-17T06:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -293,7 +293,7 @@
         "code": "2648N",
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
-        "atb": "17/12/2026 11:52",
+        "atb": "17/12/2026 12:15",
         "etd": "18/12/2026 10:00"
       },
       {
@@ -306,10 +306,12 @@
         "etd": "18/12/2026 08:00"
       },
       {
-        "name": "7326",
-        "code": "7326",
-        "carrier": "PT. TEMAS SHIPPING",
-        "type": "INTERNATIONAL"
+        "name": "012B",
+        "code": "26",
+        "type": "INTERNATIONAL",
+        "carrier": "PERUSAHAAN PELAYARAN NUSANTARA PANURJWAN, PT",
+        "atb": "ETD :",
+        "etd": "18/12/2026 16:00"
       },
       {
         "name": "0826",
