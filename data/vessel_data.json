@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-17T03:30:43+00:00",
+  "generated_at": "2026-12-17T04:00:53+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - HE SHUN",
+        "code": "FDX0T0S / FDX0T0S",
+        "atb": "17/12/2026 10:34",
+        "etd": "18/12/2026 08:30",
+        "verified": false
+      },
       {
         "name": "I3 - HONG TAI 656",
         "code": "650N / 650N",
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "HE SHUN",
-        "code": "FDX0T0S / FDX0T0S",
-        "eta": "17/12/2026 10:00",
-        "etd": "18/12/2026 08:30",
-        "openstack": "10/12/2026 01:00",
-        "closeC": "14/12/2026 19:00",
-        "closeD": "14/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "EVER BIRTH",
         "code": "1221-112A / 1221-112A",
