@@ -3960,5 +3960,12 @@
     "arrival": "2026-12-17T12:15:00",
     "departure": null,
     "recorded_at": "2026-12-17T06:01:01.376827"
+  },
+  {
+    "vessel_name": "APL JEDDAH",
+    "terminal": "TPS",
+    "arrival": "2026-12-17T17:00:00",
+    "departure": null,
+    "recorded_at": "2026-12-17T10:30:46.402559"
   }
 ]

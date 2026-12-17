@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:00:52+00:00",
+  "generated_at": "2026-12-17T10:30:46+00:00",
   "tps": {
     "alongside": [
       {
@@ -15,19 +15,16 @@
         "atb": "16/12/2026 20:00",
         "etd": "18/12/2026 01:00",
         "verified": false
+      },
+      {
+        "name": "I2 - APL JEDDAH",
+        "code": "CS20Y0S / CS20Z0N",
+        "atb": "17/12/2026 17:00",
+        "etd": "18/12/2026 12:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "APL JEDDAH",
-        "code": "CS20Y0S / CS20Z0N",
-        "eta": "17/12/2026 17:00",
-        "etd": "18/12/2026 12:00",
-        "openstack": "10/12/2026 20:00",
-        "closeC": "15/12/2026 14:00",
-        "closeD": "15/12/2026 17:00",
-        "verified": false
-      },
       {
         "name": "EVER BIRTH",
         "code": "1221-112A / 1221-112A",
