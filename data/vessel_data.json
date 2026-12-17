@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:00:51+00:00",
+  "generated_at": "2026-12-17T18:30:46+00:00",
   "tps": {
     "alongside": [
       {
@@ -428,14 +428,6 @@
         "type": "INTERNATIONAL",
         "atb": "15/12/2026 19:20",
         "atd": "17/12/2026 01:41"
-      },
-      {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI031",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "14/12/2026 20:34",
-        "atd": "17/12/2026 01:15"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
