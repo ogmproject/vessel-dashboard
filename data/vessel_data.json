@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:00:51+00:00",
+  "generated_at": "2026-12-17T09:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -267,9 +267,9 @@
         "code": "107S / 107N",
         "eta": "23/12/2026 10:00",
         "etd": "25/12/2026 05:30",
-        "openstack": "14/12/2026 00:00",
-        "closeC": "18/12/2026 18:00",
-        "closeD": "18/12/2026 21:00",
+        "openstack": "18/12/2026 10:00",
+        "closeC": "23/12/2026 04:00",
+        "closeD": "23/12/2026 07:00",
         "verified": false
       }
     ],
@@ -335,19 +335,10 @@
         "etd": "18/12/2026 10:00"
       },
       {
-        "name": "XIN BEI LUN",
-        "code": "XIBE042",
-        "voyage": "291S         / 291N",
+        "name": "218B",
+        "code": "26",
         "type": "INTERNATIONAL",
-        "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
-        "atb": "17/12/2026 04:05",
-        "etd": "18/12/2026 08:00"
-      },
-      {
-        "name": "PEKAN BERAU",
-        "code": "PEAN174",
-        "type": "INTERNATIONAL",
-        "carrier": "PT SALAM PACIFIC INDONESIA LINES",
+        "carrier": "PERUSAHAAN PELAYARAN NUSANTARA PANURJWAN, PT",
         "atb": "ETD :",
         "etd": "18/12/2026 16:00"
       },
