@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T19:00:57+00:00",
+  "generated_at": "2026-12-17T19:30:44+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - HE SHUN",
         "code": "FDX0T0S / FDX0T0S",
         "atb": "17/12/2026 10:34",
-        "etd": "18/12/2026 02:30",
+        "etd": "18/12/2026 03:15",
         "verified": false
       },
       {
         "name": "I3 - HONG TAI 656",
         "code": "650N / 650N",
         "atb": "16/12/2026 20:00",
-        "etd": "18/12/2026 02:30",
+        "etd": "18/12/2026 05:30",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - EVER BIRTH",
         "code": "1221-112A / 1221-112A",
         "atb": "17/12/2026 17:53",
-        "etd": "18/12/2026 15:30",
+        "etd": "20/12/2026 15:30",
         "verified": false
       }
     ],
@@ -306,7 +306,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
-        "etd": "18/12/2026 11:00"
+        "etd": "18/12/2026 12:00"
       },
       {
         "name": "245",
