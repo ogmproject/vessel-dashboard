@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:30:43+00:00",
+  "generated_at": "2026-12-17T18:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -309,12 +309,10 @@
         "etd": "18/12/2026 11:00"
       },
       {
-        "name": "218B",
-        "code": "26",
-        "type": "INTERNATIONAL",
-        "carrier": "PERUSAHAAN PELAYARAN NUSANTARA PANURJWAN, PT",
-        "atb": "ETD : 16/12/2026 23:00",
-        "etd": "18/12/2026 16:00"
+        "name": "245",
+        "code": "246",
+        "carrier": "PT PBM TANTOKARYA UTAMA",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "0826",
