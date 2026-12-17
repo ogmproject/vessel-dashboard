@@ -3967,5 +3967,12 @@
     "arrival": "2026-12-17T17:00:00",
     "departure": null,
     "recorded_at": "2026-12-17T10:30:46.402559"
+  },
+  {
+    "vessel_name": "EVER BIRTH",
+    "terminal": "TPS",
+    "arrival": "2026-12-17T17:53:00",
+    "departure": null,
+    "recorded_at": "2026-12-17T11:00:51.175781"
   }
 ]

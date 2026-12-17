@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:30:46+00:00",
+  "generated_at": "2026-12-17T11:00:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,19 +22,16 @@
         "atb": "17/12/2026 17:00",
         "etd": "18/12/2026 12:00",
         "verified": false
+      },
+      {
+        "name": "I1 - EVER BIRTH",
+        "code": "1221-112A / 1221-112A",
+        "atb": "17/12/2026 17:53",
+        "etd": "19/12/2026 08:30",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "EVER BIRTH",
-        "code": "1221-112A / 1221-112A",
-        "eta": "17/12/2026 17:00",
-        "etd": "19/12/2026 08:30",
-        "openstack": "12/12/2026 12:00",
-        "closeC": "17/12/2026 06:00",
-        "closeD": "17/12/2026 09:00",
-        "verified": false
-      },
       {
         "name": "ES TREASURE",
         "code": "650S / 650S",
