@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:00:48+00:00",
+  "generated_at": "2026-12-17T05:30:42+00:00",
   "tps": {
     "alongside": [
       {
@@ -289,6 +289,14 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "2648S",
+        "code": "2648N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "atb": "17/12/2026 11:52",
+        "etd": "18/12/2026 10:00"
+      },
+      {
         "name": "XIN BEI LUN",
         "code": "XIBE042",
         "voyage": "291S         / 291N",
@@ -296,6 +304,12 @@
         "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
         "atb": "17/12/2026 04:05",
         "etd": "18/12/2026 08:00"
+      },
+      {
+        "name": "7326",
+        "code": "7326",
+        "carrier": "PT. TEMAS SHIPPING",
+        "type": "INTERNATIONAL"
       },
       {
         "name": "0826",
@@ -306,16 +320,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "2648S",
-        "code": "2648N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "17/12/2026 12:00",
-        "etd": "18/12/2026 10:00",
-        "openstack": "12/12/2026 12:00",
-        "closeC": "15/12/2026 15:00"
-      },
       {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",
