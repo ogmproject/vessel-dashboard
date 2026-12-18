@@ -1,26 +1,19 @@
 {
-  "generated_at": "2026-12-18T16:30:47+00:00",
+  "generated_at": "2026-12-18T17:01:17+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA JOHAN",
         "code": "0082E / 0082W",
         "atb": "18/12/2026 08:10",
-        "etd": "19/12/2026 02:00",
+        "etd": "20/12/2026 02:00",
         "verified": false
       },
       {
         "name": "I3 - ES TREASURE",
         "code": "650S / 650S",
         "atb": "18/12/2026 09:00",
-        "etd": "19/12/2026 06:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - APL JEDDAH",
-        "code": "CS20Y0S / CS20Z0N",
-        "atb": "17/12/2026 17:00",
-        "etd": "18/12/2026 20:00",
+        "etd": "20/12/2026 06:00",
         "verified": false
       },
       {
@@ -279,6 +272,11 @@
     ],
     "movement": [
       {
+        "name": "APL JEDDAH",
+        "berth": "17/12/2026 17:00",
+        "dep": "18/12/2026 23:54"
+      },
+      {
         "name": "HONG TAI 656",
         "berth": "16/12/2026 20:00",
         "dep": "18/12/2026 06:40"
@@ -302,18 +300,6 @@
         "name": "MSC ZAINA III",
         "berth": "16/12/2026 19:02",
         "dep": "17/12/2026 07:34"
-      },
-      {
-        "name": "ZHONG GU FU ZHOU",
-        "berth": "15/12/2026 15:55",
-        "dep": "16/12/2026 16:40"
-      },
-      {
-        "name": "HYUNDAI UNITY",
-        "berth": "15/12/2026 10:44",
-        "dep": "16/12/2026 12:38",
-        "mmsi": "538007483",
-        "imo": "9330719"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
@@ -321,25 +307,30 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "245",
-        "code": "246",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "type": "INTERNATIONAL"
-      }
-    ],
-    "schedule": [
-      {
         "name": "WAN HANG HENG YUAN",
         "code": "WAAN008",
         "voyage": "014S         / 014N",
         "type": "INTERNATIONAL",
-        "etb": "18/12/2026 23:00",
+        "atb": "18/12/2026 23:32",
         "etd": "19/12/2026 11:00",
-        "openstack": "12/12/2026 09:00",
-        "closeC": "17/12/2026 09:00",
         "mmsi": "352006269",
         "imo": "1115565"
       },
+      {
+        "name": "WAN HANG HENG YUAN",
+        "code": "WAAN008",
+        "type": "INTERNATIONAL",
+        "mmsi": "352006269",
+        "imo": "1115565"
+      },
+      {
+        "name": "7026",
+        "code": "7026",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "WAN HAI 351",
         "code": "WA51021",

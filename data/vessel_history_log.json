@@ -3965,8 +3965,8 @@
     "vessel_name": "APL JEDDAH",
     "terminal": "TPS",
     "arrival": "2026-12-17T17:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-17T10:30:46.402559"
+    "departure": "2026-12-18T23:54:00",
+    "recorded_at": "2026-12-18T17:01:17.409139"
   },
   {
     "vessel_name": "EVER BIRTH",
@@ -3988,5 +3988,12 @@
     "arrival": "2026-12-18T09:00:00",
     "departure": null,
     "recorded_at": "2026-12-18T02:31:00.585130"
+  },
+  {
+    "vessel_name": "WAN HANG HENG YUAN",
+    "terminal": "TL",
+    "arrival": "2026-12-18T23:32:00",
+    "departure": null,
+    "recorded_at": "2026-12-18T17:01:17.409139"
   }
 ]
