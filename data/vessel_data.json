@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:01:01+00:00",
+  "generated_at": "2026-12-18T10:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -33,16 +33,6 @@
     ],
     "schedule": [
       {
-        "name": "MSC AMEERA III",
-        "code": "HF648A / HF650R",
-        "eta": "18/12/2026 14:00",
-        "etd": "19/12/2026 16:00",
-        "openstack": "13/12/2026 00:00",
-        "closeC": "17/12/2026 18:00",
-        "closeD": "17/12/2026 21:00",
-        "verified": false
-      },
-      {
         "name": "SINAR SUNDA",
         "code": "253S / 253N",
         "eta": "18/12/2026 18:00",
@@ -50,6 +40,16 @@
         "openstack": "13/12/2026 18:00",
         "closeC": "18/12/2026 12:00",
         "closeD": "18/12/2026 15:00",
+        "verified": false
+      },
+      {
+        "name": "MSC AMEERA III",
+        "code": "HF648A / HF650R",
+        "eta": "18/12/2026 19:00",
+        "etd": "19/12/2026 18:30",
+        "openstack": "13/12/2026 00:00",
+        "closeC": "17/12/2026 18:00",
+        "closeD": "17/12/2026 21:00",
         "verified": false
       },
       {
@@ -205,6 +205,16 @@
         "verified": false
       },
       {
+        "name": "EVER CHASTE",
+        "code": "0566-099S / 0566-099N",
+        "eta": "21/12/2026 23:00",
+        "etd": "22/12/2026 13:30",
+        "openstack": "16/12/2026 23:00",
+        "closeC": "21/12/2026 17:00",
+        "closeD": "21/12/2026 20:00",
+        "verified": false
+      },
+      {
         "name": "KOTA HIDAYAH",
         "code": "2701S / 2701S",
         "eta": "22/12/2026 05:00",
@@ -244,6 +254,16 @@
         "openstack": "18/12/2026 10:00",
         "closeC": "23/12/2026 04:00",
         "closeD": "23/12/2026 07:00",
+        "verified": false
+      },
+      {
+        "name": "KMTC INCHEON",
+        "code": "2611S / 2611N",
+        "eta": "26/12/2026 12:00",
+        "etd": "27/12/2026 00:30",
+        "openstack": "21/12/2026 16:00",
+        "closeC": "26/12/2026 06:00",
+        "closeD": "26/12/2026 09:00",
         "verified": false
       }
     ],
