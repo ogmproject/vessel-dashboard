@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:30:43+00:00",
+  "generated_at": "2026-12-18T00:00:53+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - HONG TAI 656",
-        "code": "650N / 650N",
-        "atb": "16/12/2026 20:00",
-        "etd": "18/12/2026 05:30",
-        "verified": false
-      },
       {
         "name": "I2 - APL JEDDAH",
         "code": "CS20Y0S / CS20Z0N",
@@ -261,6 +254,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "HONG TAI 656",
+        "berth": "16/12/2026 20:00",
+        "dep": "18/12/2026 06:40"
+      },
       {
         "name": "HE SHUN",
         "berth": "17/12/2026 10:34",

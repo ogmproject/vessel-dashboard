@@ -3930,8 +3930,8 @@
     "vessel_name": "HONG TAI 656",
     "terminal": "TPS",
     "arrival": "2026-12-16T20:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-16T13:31:06.372485"
+    "departure": "2026-12-18T06:40:00",
+    "recorded_at": "2026-12-18T00:00:53.606835"
   },
   {
     "vessel_name": "XIN BEI LUN",
