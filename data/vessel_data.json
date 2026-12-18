@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:31:09+00:00",
+  "generated_at": "2026-12-18T09:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -305,9 +305,9 @@
         "type": "INTERNATIONAL"
       },
       {
-        "name": "0826",
-        "code": "0826",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "name": "7326",
+        "code": "7326",
+        "carrier": "PT. TEMAS SHIPPING",
         "voyage": "XIN BEI LUN / XIBE042",
         "type": "INTERNATIONAL"
       }
