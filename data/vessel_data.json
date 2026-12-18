@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-18T07:01:00+00:00",
+  "generated_at": "2026-12-18T07:30:50+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA JOHAN",
         "code": "0082E / 0082W",
         "atb": "18/12/2026 08:10",
-        "etd": "20/12/2026 01:30",
+        "etd": "20/12/2026 02:00",
         "verified": false
       },
       {
         "name": "I3 - ES TREASURE",
         "code": "650S / 650S",
         "atb": "18/12/2026 09:00",
-        "etd": "19/12/2026 03:30",
+        "etd": "19/12/2026 06:00",
         "verified": false
       },
       {
         "name": "I2 - APL JEDDAH",
         "code": "CS20Y0S / CS20Z0N",
         "atb": "17/12/2026 17:00",
-        "etd": "18/12/2026 15:00",
+        "etd": "18/12/2026 20:00",
         "verified": false
       },
       {
         "name": "I1 - EVER BIRTH",
         "code": "1221-112A / 1221-112A",
         "atb": "17/12/2026 17:53",
-        "etd": "18/12/2026 19:30",
+        "etd": "18/12/2026 22:00",
         "verified": false
       }
     ],
@@ -296,7 +296,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
-        "etd": "18/12/2026 18:00"
+        "etd": "18/12/2026 20:00"
       },
       {
         "name": "245",
@@ -318,22 +318,12 @@
         "code": "WAAN008",
         "voyage": "014S         / 014N",
         "type": "INTERNATIONAL",
-        "etb": "18/12/2026 13:00",
-        "etd": "19/12/2026 02:00",
+        "etb": "18/12/2026 19:00",
+        "etd": "19/12/2026 07:00",
         "openstack": "12/12/2026 09:00",
         "closeC": "17/12/2026 09:00",
         "mmsi": "352006269",
         "imo": "1115565"
-      },
-      {
-        "name": "MERATUS KUMAI",
-        "code": "MEKM015",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "18/12/2026 16:00",
-        "etd": "19/12/2026 12:30",
-        "openstack": "13/12/2026 16:00",
-        "closeC": "18/12/2026 23:00"
       },
       {
         "name": "WAN HAI 351",
@@ -341,10 +331,20 @@
         "voyage": "E050         / W051",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "18/12/2026 17:00",
-        "etd": "19/12/2026 18:00",
+        "etb": "18/12/2026 22:00",
+        "etd": "19/12/2026 23:00",
         "openstack": "14/12/2026 06:00",
-        "closeC": "18/12/2026 09:00"
+        "closeC": "18/12/2026 14:40"
+      },
+      {
+        "name": "MERATUS KUMAI",
+        "code": "MEKM015",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "19/12/2026 09:00",
+        "etd": "19/12/2026 22:00",
+        "openstack": "13/12/2026 16:00",
+        "closeC": "18/12/2026 23:00"
       },
       {
         "name": "SHANGHAI VOYAGER",
@@ -352,8 +352,8 @@
         "voyage": "2610S        / 2610N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "19/12/2026 10:00",
-        "etd": "20/12/2026 13:30",
+        "etb": "20/12/2026 00:00",
+        "etd": "20/12/2026 19:00",
         "openstack": "14/12/2026 10:00",
         "closeC": "19/12/2026 06:00"
       },
@@ -363,8 +363,8 @@
         "voyage": "352S         / 352N",
         "type": "INTERNATIONAL",
         "carrier": "GOLD STAR LINE LTD",
-        "etb": "19/12/2026 16:00",
-        "etd": "20/12/2026 12:30",
+        "etb": "20/12/2026 01:00",
+        "etd": "20/12/2026 22:00",
         "openstack": "14/12/2026 16:00",
         "closeC": "19/12/2026 11:00"
       },
