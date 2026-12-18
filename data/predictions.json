@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:12.567930",
+  "generated_at": "2026-12-18T18:30:52.102175",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -97,17 +97,6 @@
       "avg_interval_days": 35.8,
       "interval_stddev_days": 13.5,
       "avg_dwelling_hours": 24.5,
-      "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MSC AMEERA III",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-11T14:20:00",
-      "predicted_next_arrival": "2026-12-07T09:56:00",
-      "avg_interval_days": 25.8,
-      "interval_stddev_days": 22.1,
-      "avg_dwelling_hours": 26.1,
       "visits_recorded": 3,
       "confidence": "medium"
     },
@@ -988,6 +977,17 @@
       "avg_interval_days": 36.5,
       "interval_stddev_days": 10.7,
       "avg_dwelling_hours": 7.9,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MSC AMEERA III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-19T01:15:00",
+      "predicted_next_arrival": "2027-01-17T17:57:20",
+      "avg_interval_days": 29.7,
+      "interval_stddev_days": 18.9,
+      "avg_dwelling_hours": 26.1,
       "visits_recorded": 4,
       "confidence": "medium"
     },

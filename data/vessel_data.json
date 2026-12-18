@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:12+00:00",
+  "generated_at": "2026-12-18T18:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -17,6 +17,13 @@
         "verified": false
       },
       {
+        "name": "I2 - MSC AMEERA III",
+        "code": "HF648A / HF650R",
+        "atb": "19/12/2026 01:15",
+        "etd": "19/12/2026 18:30",
+        "verified": false
+      },
+      {
         "name": "I1 - EVER BIRTH",
         "code": "1221-112A / 1221-112A",
         "atb": "17/12/2026 17:53",
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MSC AMEERA III",
-        "code": "HF648A / HF650R",
-        "eta": "18/12/2026 19:00",
-        "etd": "19/12/2026 18:30",
-        "openstack": "13/12/2026 00:00",
-        "closeC": "17/12/2026 18:00",
-        "closeD": "17/12/2026 21:00",
-        "verified": false
-      },
       {
         "name": "CHANTISA BHUM",
         "code": "001S / 001N",
