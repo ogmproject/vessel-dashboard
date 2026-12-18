@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:01:10+00:00",
+  "generated_at": "2026-12-18T13:11:37+00:00",
   "tps": {
     "alongside": [
       {
@@ -326,7 +326,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
-        "etd": "18/12/2026 23:00"
+        "etd": "19/12/2026 00:00"
       },
       {
         "name": "245",
@@ -348,8 +348,8 @@
         "code": "WAAN008",
         "voyage": "014S         / 014N",
         "type": "INTERNATIONAL",
-        "etb": "18/12/2026 21:00",
-        "etd": "19/12/2026 09:00",
+        "etb": "18/12/2026 22:00",
+        "etd": "19/12/2026 10:00",
         "openstack": "12/12/2026 09:00",
         "closeC": "17/12/2026 09:00",
         "mmsi": "352006269",
@@ -361,8 +361,8 @@
         "voyage": "E050         / W051",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "19/12/2026 00:00",
-        "etd": "20/12/2026 01:00",
+        "etb": "19/12/2026 02:00",
+        "etd": "20/12/2026 03:00",
         "openstack": "14/12/2026 06:00",
         "closeC": "18/12/2026 15:25"
       },
@@ -371,8 +371,8 @@
         "code": "MEKM015",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "19/12/2026 09:00",
-        "etd": "19/12/2026 22:00",
+        "etb": "19/12/2026 12:00",
+        "etd": "20/12/2026 01:00",
         "openstack": "13/12/2026 16:00",
         "closeC": "18/12/2026 23:00"
       },
