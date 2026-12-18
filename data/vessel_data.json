@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:00:58+00:00",
+  "generated_at": "2026-12-18T16:30:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -320,14 +320,6 @@
   },
   "teluk_lamong": {
     "alongside": [
-      {
-        "name": "2648S",
-        "code": "2648N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "atb": "17/12/2026 12:15",
-        "etd": "19/12/2026 01:00"
-      },
       {
         "name": "245",
         "code": "246",
