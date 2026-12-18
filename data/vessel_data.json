@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:30:51+00:00",
+  "generated_at": "2026-12-18T04:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -344,7 +344,7 @@
         "etb": "18/12/2026 17:00",
         "etd": "19/12/2026 18:00",
         "openstack": "14/12/2026 06:00",
-        "closeC": "17/12/2026 23:00"
+        "closeC": "18/12/2026 09:00"
       },
       {
         "name": "SHANGHAI VOYAGER",
@@ -408,6 +408,17 @@
         "etd": "23/12/2026 16:30",
         "openstack": "17/12/2026 16:00",
         "closeC": "22/12/2026 11:00"
+      },
+      {
+        "name": "WAN HAI 352",
+        "code": "WA52009",
+        "voyage": "S049        / N050",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "etb": "23/12/2026 14:00",
+        "etd": "24/12/2026 17:30",
+        "openstack": "18/12/2026 14:00",
+        "closeC": "23/12/2026 03:00"
       }
     ],
     "departed": [],
