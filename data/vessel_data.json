@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:30:47+00:00",
+  "generated_at": "2026-12-18T20:01:18+00:00",
   "tps": {
     "alongside": [
       {
@@ -21,13 +21,6 @@
         "code": "HF648A / HF650R",
         "atb": "19/12/2026 01:15",
         "etd": "19/12/2026 18:30",
-        "verified": false
-      },
-      {
-        "name": "I1 - EVER BIRTH",
-        "code": "1221-112A / 1221-112A",
-        "atb": "17/12/2026 17:53",
-        "etd": "18/12/2026 22:00",
         "verified": false
       }
     ],
@@ -269,6 +262,11 @@
     ],
     "movement": [
       {
+        "name": "EVER BIRTH",
+        "berth": "17/12/2026 17:53",
+        "dep": "19/12/2026 02:33"
+      },
+      {
         "name": "APL JEDDAH",
         "berth": "17/12/2026 17:00",
         "dep": "18/12/2026 23:54"
@@ -314,11 +312,11 @@
         "imo": "1115565"
       },
       {
-        "name": "WAN HANG HENG YUAN",
-        "code": "WAAN008",
-        "type": "INTERNATIONAL",
-        "mmsi": "352006269",
-        "imo": "1115565"
+        "name": "264",
+        "code": "265",
+        "carrier": "PT PBM TANTOKARYA UTAMA",
+        "voyage": "WAN HANG HENG YUAN / WAAN008",
+        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
