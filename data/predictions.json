@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:01:04.835825",
+  "generated_at": "2026-12-18T01:30:53.551706",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -186,17 +186,6 @@
       "interval_stddev_days": 3.2,
       "avg_dwelling_hours": 20.4,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "KOTA JOHAN",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-20T16:50:00",
-      "predicted_next_arrival": "2026-12-19T02:57:30",
-      "avg_interval_days": 28.4,
-      "interval_stddev_days": 1.7,
-      "avg_dwelling_hours": 27.4,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -968,6 +957,17 @@
       "avg_dwelling_hours": 33.0,
       "visits_recorded": 3,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "KOTA JOHAN",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-18T08:10:00",
+      "predicted_next_arrival": "2027-01-15T12:01:40",
+      "avg_interval_days": 28.2,
+      "interval_stddev_days": 1.4,
+      "avg_dwelling_hours": 27.4,
+      "visits_recorded": 4,
+      "confidence": "high"
     },
     {
       "vessel_name": "EVER BIRTH",

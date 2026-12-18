@@ -3974,5 +3974,12 @@
     "arrival": "2026-12-17T17:53:00",
     "departure": null,
     "recorded_at": "2026-12-17T11:00:51.175781"
+  },
+  {
+    "vessel_name": "KOTA JOHAN",
+    "terminal": "TPS",
+    "arrival": "2026-12-18T08:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-18T01:30:53.551706"
   }
 ]
