@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T11:30:49+00:00",
+  "generated_at": "2026-12-18T12:00:57+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA JOHAN",
         "code": "0082E / 0082W",
         "atb": "18/12/2026 08:10",
-        "etd": "20/12/2026 02:00",
+        "etd": "19/12/2026 02:00",
         "verified": false
       },
       {
@@ -32,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "SINAR SUNDA",
-        "code": "253S / 253N",
-        "eta": "18/12/2026 18:00",
-        "etd": "20/12/2026 12:30",
-        "openstack": "13/12/2026 18:00",
-        "closeC": "18/12/2026 12:00",
-        "closeD": "18/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "MSC AMEERA III",
         "code": "HF648A / HF650R",
@@ -80,6 +70,16 @@
         "openstack": "14/12/2026 07:00",
         "closeC": "19/12/2026 01:00",
         "closeD": "19/12/2026 04:00",
+        "verified": false
+      },
+      {
+        "name": "SINAR SUNDA",
+        "code": "253S / 253N",
+        "eta": "19/12/2026 11:00",
+        "etd": "21/12/2026 00:30",
+        "openstack": "13/12/2026 18:00",
+        "closeC": "18/12/2026 12:00",
+        "closeD": "18/12/2026 15:00",
         "verified": false
       },
       {
@@ -235,6 +235,16 @@
         "verified": false,
         "mmsi": "370616000",
         "imo": "9790062"
+      },
+      {
+        "name": "EVER ORIENT",
+        "code": "0506-115S / 0506-115N",
+        "eta": "22/12/2026 16:00",
+        "etd": "23/12/2026 06:30",
+        "openstack": "17/12/2026 16:00",
+        "closeC": "22/12/2026 10:00",
+        "closeD": "22/12/2026 13:00",
+        "verified": false
       },
       {
         "name": "CAPTAIN THANASIS I",
