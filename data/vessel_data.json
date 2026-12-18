@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T17:01:17+00:00",
+  "generated_at": "2026-12-18T17:30:54+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA JOHAN",
         "code": "0082E / 0082W",
         "atb": "18/12/2026 08:10",
-        "etd": "20/12/2026 02:00",
+        "etd": "19/12/2026 08:00",
         "verified": false
       },
       {
         "name": "I3 - ES TREASURE",
         "code": "650S / 650S",
         "atb": "18/12/2026 09:00",
-        "etd": "20/12/2026 06:00",
+        "etd": "19/12/2026 08:00",
         "verified": false
       },
       {
