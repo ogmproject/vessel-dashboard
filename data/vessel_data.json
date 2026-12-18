@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:00:57+00:00",
+  "generated_at": "2026-12-18T12:30:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -326,7 +326,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
-        "etd": "18/12/2026 22:00"
+        "etd": "18/12/2026 23:00"
       },
       {
         "name": "245",
