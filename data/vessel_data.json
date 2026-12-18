@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:30:51+00:00",
+  "generated_at": "2026-12-18T15:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -326,7 +326,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
-        "etd": "19/12/2026 00:00"
+        "etd": "19/12/2026 01:00"
       },
       {
         "name": "245",
@@ -354,7 +354,7 @@
         "voyage": "E050         / W051",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "19/12/2026 02:00",
+        "etb": "19/12/2026 03:00",
         "etd": "20/12/2026 03:00",
         "openstack": "14/12/2026 06:00",
         "closeC": "18/12/2026 15:25"
