@@ -3958,8 +3958,8 @@
     "vessel_name": "2648S",
     "terminal": "TL",
     "arrival": "2026-12-17T12:15:00",
-    "departure": null,
-    "recorded_at": "2026-12-17T06:01:01.376827"
+    "departure": "2026-12-19T02:12:00",
+    "recorded_at": "2026-12-18T19:30:47.446662"
   },
   {
     "vessel_name": "APL JEDDAH",
