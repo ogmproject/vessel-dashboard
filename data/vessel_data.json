@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:00:53+00:00",
+  "generated_at": "2026-12-18T14:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -333,13 +333,6 @@
         "code": "246",
         "carrier": "PT PBM TANTOKARYA UTAMA",
         "type": "INTERNATIONAL"
-      },
-      {
-        "name": "7326",
-        "code": "7326",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "XIN BEI LUN / XIBE042",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -451,7 +444,17 @@
         "closeC": "23/12/2026 03:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "XIN BEI LUN",
+        "code": "XIBE042",
+        "voyage": "291S         / 291N",
+        "type": "INTERNATIONAL",
+        "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
+        "atb": "17/12/2026 04:05",
+        "atd": "18/12/2026 21:03"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
