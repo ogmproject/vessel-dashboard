@@ -4044,5 +4044,12 @@
     "arrival": "2026-12-19T21:10:00",
     "departure": null,
     "recorded_at": "2026-12-19T14:30:48.103730"
+  },
+  {
+    "vessel_name": "SMOOTH SAILING",
+    "terminal": "TPS",
+    "arrival": "2026-12-20T00:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-19T17:30:47.770889"
   }
 ]

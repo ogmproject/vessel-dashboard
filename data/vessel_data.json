@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:01:00+00:00",
+  "generated_at": "2026-12-19T17:30:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,6 +14,13 @@
         "code": "649S / 651N",
         "atb": "19/12/2026 21:00",
         "etd": "20/12/2026 10:00",
+        "verified": false
+      },
+      {
+        "name": "I2 - SMOOTH SAILING",
+        "code": "093S / 093N",
+        "atb": "20/12/2026 00:10",
+        "etd": "20/12/2026 12:00",
         "verified": false
       },
       {
@@ -43,16 +50,6 @@
         "openstack": "14/12/2026 01:00",
         "closeC": "18/12/2026 19:00",
         "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "SMOOTH SAILING",
-        "code": "093S / 093N",
-        "eta": "19/12/2026 23:00",
-        "etd": "20/12/2026 12:00",
-        "openstack": "14/12/2026 07:00",
-        "closeC": "19/12/2026 01:00",
-        "closeD": "19/12/2026 04:00",
         "verified": false
       },
       {
