@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:30:47+00:00",
+  "generated_at": "2026-12-19T17:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -285,21 +285,6 @@
         "name": "HE SHUN",
         "berth": "17/12/2026 10:34",
         "dep": "18/12/2026 04:19"
-      },
-      {
-        "name": "XIN YAN TIAN",
-        "berth": "16/12/2026 13:46",
-        "dep": "17/12/2026 15:02"
-      },
-      {
-        "name": "SINAR SULAWESI",
-        "berth": "15/12/2026 15:20",
-        "dep": "17/12/2026 12:30"
-      },
-      {
-        "name": "MSC ZAINA III",
-        "berth": "16/12/2026 19:02",
-        "dep": "17/12/2026 07:34"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
