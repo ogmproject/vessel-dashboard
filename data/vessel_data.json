@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:30:47+00:00",
+  "generated_at": "2026-12-19T04:01:12+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "0082E / 0082W",
         "atb": "18/12/2026 08:10",
         "etd": "19/12/2026 10:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - ES TREASURE",
-        "code": "650S / 650S",
-        "atb": "18/12/2026 09:00",
-        "etd": "19/12/2026 09:30",
         "verified": false
       },
       {
@@ -271,6 +264,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "ES TREASURE",
+        "berth": "18/12/2026 09:00",
+        "dep": "19/12/2026 10:41"
+      },
       {
         "name": "EVER BIRTH",
         "berth": "17/12/2026 17:53",
