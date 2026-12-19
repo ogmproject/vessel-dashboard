@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T06:53:29+00:00",
+  "generated_at": "2026-12-19T07:01:09+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I2 - MSC AMEERA III",
         "code": "HF648A / HF650R",
         "atb": "19/12/2026 01:15",
-        "etd": "19/12/2026 18:00",
+        "etd": "19/12/2026 20:00",
         "verified": false
       }
     ],
@@ -322,13 +322,6 @@
         "carrier": "PT. TEMAS SHIPPING",
         "voyage": "WAN HAI 351 / WA51021",
         "type": "INTERNATIONAL"
-      },
-      {
-        "name": "264",
-        "code": "265",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "voyage": "WAN HANG HENG YUAN / WAAN008",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -418,6 +411,16 @@
       }
     ],
     "departed": [
+      {
+        "name": "WAN HANG HENG YUAN",
+        "code": "WAAN008",
+        "voyage": "014S         / 014N",
+        "type": "INTERNATIONAL",
+        "atb": "18/12/2026 23:32",
+        "atd": "19/12/2026 13:46",
+        "mmsi": "352006269",
+        "imo": "1115565"
+      },
       {
         "name": "2648S",
         "code": "2648N",
