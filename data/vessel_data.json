@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:30:48+00:00",
+  "generated_at": "2026-12-19T22:00:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -294,7 +294,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "19/12/2026 15:56",
-        "etd": "20/12/2026 06:00"
+        "etd": "20/12/2026 08:00"
       },
       {
         "name": "WAN HAI 351",
@@ -303,7 +303,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "19/12/2026 04:06",
-        "etd": "20/12/2026 08:00"
+        "etd": "20/12/2026 10:00"
       },
       {
         "name": "MERATUS KUMAI",
@@ -321,36 +321,26 @@
     ],
     "schedule": [
       {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
-        "voyage": "352S         / 352N",
-        "type": "INTERNATIONAL",
-        "carrier": "GOLD STAR LINE LTD",
-        "etb": "20/12/2026 07:00",
-        "etd": "21/12/2026 00:00",
-        "openstack": "14/12/2026 16:00",
-        "closeC": "19/12/2026 10:00"
-      },
-      {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",
         "voyage": "2610S        / 2610N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "20/12/2026 07:00",
-        "etd": "21/12/2026 04:00",
+        "etb": "20/12/2026 10:00",
+        "etd": "21/12/2026 07:00",
         "openstack": "14/12/2026 10:00",
         "closeC": "19/12/2026 06:00"
       },
       {
-        "name": "ITAL BONNY",
-        "code": "ITNY012",
-        "voyage": "S107         / N107",
+        "name": "AS CAROLINA",
+        "code": "ASRO011",
+        "voyage": "352S         / 352N",
         "type": "INTERNATIONAL",
-        "etb": "20/12/2026 15:00",
-        "etd": "21/12/2026 15:30",
-        "openstack": "15/12/2026 15:00",
-        "closeC": "19/12/2026 18:00"
+        "carrier": "GOLD STAR LINE LTD",
+        "etb": "20/12/2026 12:00",
+        "etd": "21/12/2026 05:00",
+        "openstack": "14/12/2026 16:00",
+        "closeC": "19/12/2026 10:00"
       },
       {
         "name": "KMTC SHIMIZU",
@@ -362,6 +352,16 @@
         "etd": "22/12/2026 03:30",
         "openstack": "16/12/2026 04:00",
         "closeC": "20/12/2026 23:00"
+      },
+      {
+        "name": "ITAL BONNY",
+        "code": "ITNY012",
+        "voyage": "S107         / N107",
+        "type": "INTERNATIONAL",
+        "etb": "21/12/2026 07:00",
+        "etd": "22/12/2026 10:00",
+        "openstack": "15/12/2026 15:00",
+        "closeC": "19/12/2026 18:00"
       },
       {
         "name": "MERATUS KUTAI",
