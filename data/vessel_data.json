@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:31:02+00:00",
+  "generated_at": "2026-12-19T10:00:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -406,6 +406,28 @@
         "etd": "24/12/2026 17:30",
         "openstack": "18/12/2026 14:00",
         "closeC": "23/12/2026 03:00"
+      },
+      {
+        "name": "YM EFFICIENCY",
+        "code": "YMYM073",
+        "voyage": "210S         / 210N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.YANG MING SHIPPING INDONESIA",
+        "etb": "24/12/2026 08:00",
+        "etd": "25/12/2026 10:00",
+        "openstack": "19/12/2026 08:00",
+        "closeC": "24/12/2026 03:00"
+      },
+      {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "etb": "24/12/2026 10:00",
+        "etd": "25/12/2026 08:00",
+        "openstack": "19/12/2026 10:00",
+        "closeC": "24/12/2026 05:00"
       }
     ],
     "departed": [
