@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:00:54+00:00",
+  "generated_at": "2026-12-19T09:31:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -15,6 +15,13 @@
         "atb": "19/12/2026 01:15",
         "etd": "19/12/2026 20:00",
         "verified": false
+      },
+      {
+        "name": "I1 - KMTC SHANGHAI",
+        "code": "2610S / 2610N",
+        "atb": "19/12/2026 16:20",
+        "etd": "20/12/2026 06:00",
+        "verified": false
       }
     ],
     "schedule": [
@@ -26,16 +33,6 @@
         "openstack": "14/12/2026 01:00",
         "closeC": "18/12/2026 19:00",
         "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "KMTC SHANGHAI",
-        "code": "2610S / 2610N",
-        "eta": "19/12/2026 15:30",
-        "etd": "20/12/2026 06:00",
-        "openstack": "14/12/2026 13:30",
-        "closeC": "19/12/2026 07:30",
-        "closeD": "19/12/2026 10:30",
         "verified": false
       },
       {
@@ -305,6 +302,14 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "MERATUS KUMAI",
+        "code": "MEKM015",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "19/12/2026 15:56",
+        "etd": "20/12/2026 04:00"
+      },
+      {
         "name": "WAN HAI 351",
         "code": "WA51021",
         "voyage": "E050         / W051",
@@ -312,6 +317,12 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "19/12/2026 04:06",
         "etd": "20/12/2026 05:00"
+      },
+      {
+        "name": "MERATUS KUMAI",
+        "code": "MEKM015",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE"
       },
       {
         "name": "8526",
@@ -322,16 +333,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MERATUS KUMAI",
-        "code": "MEKM015",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "19/12/2026 15:00",
-        "etd": "20/12/2026 04:00",
-        "openstack": "13/12/2026 16:00",
-        "closeC": "19/12/2026 01:00"
-      },
       {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",

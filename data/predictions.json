@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:00:54.246520",
+  "generated_at": "2026-12-19T09:31:02.335648",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -98,17 +98,6 @@
       "interval_stddev_days": 13.5,
       "avg_dwelling_hours": 24.5,
       "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MERATUS KUMAI",
-      "terminal": "TL",
-      "last_arrival": "2026-11-10T03:50:00",
-      "predicted_next_arrival": "2026-12-08T11:16:40",
-      "avg_interval_days": 28.3,
-      "interval_stddev_days": 21.0,
-      "avg_dwelling_hours": 20.4,
-      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
@@ -319,17 +308,6 @@
       "avg_dwelling_hours": 21.7,
       "visits_recorded": 5,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "KMTC SHANGHAI",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-15T06:30:00",
-      "predicted_next_arrival": "2026-12-22T18:12:00",
-      "avg_interval_days": 37.5,
-      "interval_stddev_days": 2.7,
-      "avg_dwelling_hours": 17.4,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "ITAL BONNY",
@@ -1025,6 +1003,17 @@
       "confidence": "medium"
     },
     {
+      "vessel_name": "MERATUS KUMAI",
+      "terminal": "TL",
+      "last_arrival": "2026-12-19T15:56:00",
+      "predicted_next_arrival": "2027-01-19T18:32:30",
+      "avg_interval_days": 31.1,
+      "interval_stddev_days": 18.8,
+      "avg_dwelling_hours": 20.4,
+      "visits_recorded": 5,
+      "confidence": "medium"
+    },
+    {
       "vessel_name": "MARINA AURORA",
       "terminal": "TL",
       "last_arrival": "2026-12-07T20:12:00",
@@ -1076,6 +1065,17 @@
       "avg_interval_days": 39.5,
       "interval_stddev_days": 8.6,
       "avg_dwelling_hours": 29.2,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "KMTC SHANGHAI",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-19T16:20:00",
+      "predicted_next_arrival": "2027-01-25T03:24:40",
+      "avg_interval_days": 36.5,
+      "interval_stddev_days": 2.6,
+      "avg_dwelling_hours": 17.4,
       "visits_recorded": 4,
       "confidence": "medium"
     },
