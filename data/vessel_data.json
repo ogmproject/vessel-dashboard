@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:30:47+00:00",
+  "generated_at": "2026-12-19T03:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -331,8 +331,10 @@
         "imo": "1115565"
       },
       {
-        "name": "WAN HAI 351",
-        "code": "WA51021",
+        "name": "8526",
+        "code": "8526",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "WAN HAI 351 / WA51021",
         "type": "INTERNATIONAL"
       },
       {
