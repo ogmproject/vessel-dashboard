@@ -4034,6 +4034,13 @@
   {
     "vessel_name": "MARSA PRIDE",
     "terminal": "TPS",
+    "arrival": "2026-12-19T21:00:00",
+    "departure": null,
+    "recorded_at": "2026-12-19T15:01:06.287541"
+  },
+  {
+    "vessel_name": "MARSA PRIDE",
+    "terminal": "TPS",
     "arrival": "2026-12-19T21:10:00",
     "departure": null,
     "recorded_at": "2026-12-19T14:30:48.103730"
