@@ -4009,5 +4009,12 @@
     "arrival": "2026-12-19T04:06:00",
     "departure": null,
     "recorded_at": "2026-12-18T21:30:48.425970"
+  },
+  {
+    "vessel_name": "SINAR SUNDA",
+    "terminal": "TPS",
+    "arrival": "2026-12-19T14:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-19T07:30:49.043550"
   }
 ]

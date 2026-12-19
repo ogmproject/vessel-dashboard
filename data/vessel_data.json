@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-19T07:01:09+00:00",
+  "generated_at": "2026-12-19T07:30:48+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - SINAR SUNDA",
+        "code": "253S / 253N",
+        "atb": "19/12/2026 14:10",
+        "etd": "21/12/2026 02:00",
+        "verified": false
+      },
       {
         "name": "I2 - MSC AMEERA III",
         "code": "HF648A / HF650R",
@@ -39,16 +46,6 @@
         "openstack": "14/12/2026 07:00",
         "closeC": "19/12/2026 01:00",
         "closeD": "19/12/2026 04:00",
-        "verified": false
-      },
-      {
-        "name": "SINAR SUNDA",
-        "code": "253S / 253N",
-        "eta": "19/12/2026 11:00",
-        "etd": "21/12/2026 08:30",
-        "openstack": "13/12/2026 18:00",
-        "closeC": "18/12/2026 12:00",
-        "closeD": "18/12/2026 15:00",
         "verified": false
       },
       {
@@ -355,7 +352,7 @@
         "etb": "20/12/2026 01:00",
         "etd": "20/12/2026 22:00",
         "openstack": "14/12/2026 16:00",
-        "closeC": "19/12/2026 20:00"
+        "closeC": "19/12/2026 10:00"
       },
       {
         "name": "ITAL BONNY",
