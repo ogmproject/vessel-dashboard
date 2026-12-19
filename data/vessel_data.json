@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:00:51+00:00",
+  "generated_at": "2026-12-19T19:30:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -427,14 +427,6 @@
         "atd": "19/12/2026 13:46",
         "mmsi": "352006269",
         "imo": "1115565"
-      },
-      {
-        "name": "2648S",
-        "code": "2648N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "atb": "17/12/2026 12:15",
-        "atd": "19/12/2026 02:12"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
