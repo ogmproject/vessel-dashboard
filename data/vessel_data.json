@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:00:50+00:00",
+  "generated_at": "2026-12-19T14:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -10,10 +10,10 @@
         "verified": false
       },
       {
-        "name": "I2 - MSC AMEERA III",
-        "code": "HF648A / HF650R",
-        "atb": "19/12/2026 01:15",
-        "etd": "19/12/2026 20:00",
+        "name": "I3 - MARSA PRIDE",
+        "code": "649S / 651N",
+        "atb": "19/12/2026 21:10",
+        "etd": "20/12/2026 10:00",
         "verified": false
       },
       {
@@ -43,16 +43,6 @@
         "openstack": "14/12/2026 01:00",
         "closeC": "18/12/2026 19:00",
         "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "MARSA PRIDE",
-        "code": "649S / 651N",
-        "eta": "19/12/2026 20:00",
-        "etd": "20/12/2026 10:00",
-        "openstack": "14/12/2026 23:00",
-        "closeC": "19/12/2026 17:00",
-        "closeD": "19/12/2026 20:00",
         "verified": false
       },
       {
@@ -240,6 +230,16 @@
         "verified": false
       },
       {
+        "name": "HONG TAI 656",
+        "code": "651S / 651S",
+        "eta": "26/12/2026 06:30",
+        "etd": "27/12/2026 18:00",
+        "openstack": "21/12/2026 06:30",
+        "closeC": "26/12/2026 00:00",
+        "closeD": "26/12/2026 03:00",
+        "verified": false
+      },
+      {
         "name": "KMTC INCHEON",
         "code": "2611S / 2611N",
         "eta": "26/12/2026 12:00",
@@ -251,6 +251,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC AMEERA III",
+        "berth": "19/12/2026 01:15",
+        "dep": "19/12/2026 21:21"
+      },
       {
         "name": "KOTA JOHAN",
         "berth": "18/12/2026 08:10",
@@ -307,7 +312,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "19/12/2026 15:56",
-        "etd": "20/12/2026 04:00"
+        "etd": "20/12/2026 05:00"
       },
       {
         "name": "WAN HAI 351",
@@ -334,26 +339,26 @@
     ],
     "schedule": [
       {
-        "name": "SHANGHAI VOYAGER",
-        "code": "SHVO015",
-        "voyage": "2610S        / 2610N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "20/12/2026 06:00",
-        "etd": "21/12/2026 04:00",
-        "openstack": "14/12/2026 10:00",
-        "closeC": "19/12/2026 06:00"
-      },
-      {
         "name": "AS CAROLINA",
         "code": "ASRO011",
         "voyage": "352S         / 352N",
         "type": "INTERNATIONAL",
         "carrier": "GOLD STAR LINE LTD",
         "etb": "20/12/2026 07:00",
-        "etd": "21/12/2026 04:00",
+        "etd": "21/12/2026 00:00",
         "openstack": "14/12/2026 16:00",
         "closeC": "19/12/2026 10:00"
+      },
+      {
+        "name": "SHANGHAI VOYAGER",
+        "code": "SHVO015",
+        "voyage": "2610S        / 2610N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "etb": "20/12/2026 07:00",
+        "etd": "21/12/2026 04:00",
+        "openstack": "14/12/2026 10:00",
+        "closeC": "19/12/2026 06:00"
       },
       {
         "name": "ITAL BONNY",
@@ -448,15 +453,6 @@
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "17/12/2026 12:15",
         "atd": "19/12/2026 02:12"
-      },
-      {
-        "name": "XIN BEI LUN",
-        "code": "XIBE042",
-        "voyage": "291S         / 291N",
-        "type": "INTERNATIONAL",
-        "carrier": "ORIENT OVERSEAS CONTAINER LINE CO.,LTD",
-        "atb": "17/12/2026 04:05",
-        "atd": "18/12/2026 21:03"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."

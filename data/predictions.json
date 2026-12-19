@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:00:50.262118",
+  "generated_at": "2026-12-19T14:30:48.103730",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -175,17 +175,6 @@
       "interval_stddev_days": 17.0,
       "avg_dwelling_hours": 25.5,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MARSA PRIDE",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-15T17:22:00",
-      "predicted_next_arrival": "2026-12-20T14:08:00",
-      "avg_interval_days": 34.9,
-      "interval_stddev_days": 1.0,
-      "avg_dwelling_hours": 16.8,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -954,7 +943,7 @@
       "predicted_next_arrival": "2027-01-17T17:57:20",
       "avg_interval_days": 29.7,
       "interval_stddev_days": 18.9,
-      "avg_dwelling_hours": 26.1,
+      "avg_dwelling_hours": 24.6,
       "visits_recorded": 4,
       "confidence": "medium"
     },
@@ -1043,6 +1032,17 @@
       "avg_interval_days": 35.2,
       "interval_stddev_days": 1.8,
       "avg_dwelling_hours": 15.9,
+      "visits_recorded": 4,
+      "confidence": "high"
+    },
+    {
+      "vessel_name": "MARSA PRIDE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-19T21:10:00",
+      "predicted_next_arrival": "2027-01-23T12:16:40",
+      "avg_interval_days": 34.6,
+      "interval_stddev_days": 0.9,
+      "avg_dwelling_hours": 16.8,
       "visits_recorded": 4,
       "confidence": "high"
     },

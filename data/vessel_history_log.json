@@ -4000,8 +4000,8 @@
     "vessel_name": "MSC AMEERA III",
     "terminal": "TPS",
     "arrival": "2026-12-19T01:15:00",
-    "departure": null,
-    "recorded_at": "2026-12-18T18:30:52.102175"
+    "departure": "2026-12-19T21:21:00",
+    "recorded_at": "2026-12-19T14:30:48.103730"
   },
   {
     "vessel_name": "WAN HAI 351",
@@ -4030,5 +4030,12 @@
     "arrival": "2026-12-19T16:20:00",
     "departure": null,
     "recorded_at": "2026-12-19T09:31:02.335648"
+  },
+  {
+    "vessel_name": "MARSA PRIDE",
+    "terminal": "TPS",
+    "arrival": "2026-12-19T21:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-19T14:30:48.103730"
   }
 ]
