@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:00:52+00:00",
+  "generated_at": "2026-12-19T05:31:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -315,16 +315,6 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "19/12/2026 04:06",
         "etd": "20/12/2026 03:00"
-      },
-      {
-        "name": "WAN HANG HENG YUAN",
-        "code": "WAAN008",
-        "voyage": "014S         / 014N",
-        "type": "INTERNATIONAL",
-        "atb": "18/12/2026 23:32",
-        "etd": "19/12/2026 12:00",
-        "mmsi": "352006269",
-        "imo": "1115565"
       },
       {
         "name": "8526",
