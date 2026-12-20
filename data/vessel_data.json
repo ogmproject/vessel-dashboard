@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:30:46+00:00",
+  "generated_at": "2026-12-20T12:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,6 +14,13 @@
         "code": "0504-060S / 0504-060N",
         "atb": "20/12/2026 17:50",
         "etd": "21/12/2026 16:00",
+        "verified": false
+      },
+      {
+        "name": "I2 - MSC ZAINA III",
+        "code": "HV651R / HV651R",
+        "atb": "20/12/2026 18:50",
+        "etd": "21/12/2026 12:00",
         "verified": false
       },
       {
@@ -43,16 +50,6 @@
         "openstack": "15/12/2026 02:00",
         "closeC": "19/12/2026 20:00",
         "closeD": "19/12/2026 23:00",
-        "verified": false
-      },
-      {
-        "name": "MSC ZAINA III",
-        "code": "HV651R / HV651R",
-        "eta": "20/12/2026 16:00",
-        "etd": "21/12/2026 12:00",
-        "openstack": "14/12/2026 02:00",
-        "closeC": "18/12/2026 20:00",
-        "closeD": "18/12/2026 23:00",
         "verified": false
       },
       {

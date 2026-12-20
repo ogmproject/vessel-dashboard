@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:30:46.801662",
+  "generated_at": "2026-12-20T12:00:57.642148",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1109,6 +1109,17 @@
       "avg_interval_days": 52.8,
       "interval_stddev_days": 16.5,
       "avg_dwelling_hours": 27.4,
+      "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MSC ZAINA III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-20T18:50:00",
+      "predicted_next_arrival": "2027-02-10T03:20:00",
+      "avg_interval_days": 51.4,
+      "interval_stddev_days": 47.4,
+      "avg_dwelling_hours": 19.1,
       "visits_recorded": 3,
       "confidence": "medium"
     }
