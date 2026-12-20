@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-20T19:00:49+00:00",
+  "generated_at": "2026-12-20T19:30:51+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - ZHONG GU JI NAN",
+        "code": "CHN0U0S / CHN0V0N",
+        "atb": "21/12/2026 02:18",
+        "etd": "22/12/2026 00:00",
+        "verified": false
+      },
       {
         "name": "I3 - EVER OBEY",
         "code": "0504-060S / 0504-060N",
@@ -73,16 +80,6 @@
         "openstack": "16/12/2026 00:00",
         "closeC": "20/12/2026 18:00",
         "closeD": "20/12/2026 21:00",
-        "verified": false
-      },
-      {
-        "name": "ZHONG GU JI NAN",
-        "code": "CHN0U0S / CHN0V0N",
-        "eta": "21/12/2026 04:00",
-        "etd": "22/12/2026 00:00",
-        "openstack": "14/12/2026 16:00",
-        "closeC": "19/12/2026 10:00",
-        "closeD": "19/12/2026 13:00",
         "verified": false
       },
       {
