@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:00:57+00:00",
+  "generated_at": "2026-12-20T06:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "253S / 253N",
         "atb": "19/12/2026 14:10",
         "etd": "20/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - MARSA PRIDE",
-        "code": "649S / 651N",
-        "atb": "19/12/2026 21:00",
-        "etd": "20/12/2026 11:00",
         "verified": false
       },
       {
@@ -254,6 +247,11 @@
     ],
     "movement": [
       {
+        "name": "MARSA PRIDE",
+        "berth": "19/12/2026 21:00",
+        "dep": "20/12/2026 12:54"
+      },
+      {
         "name": "KMTC SHANGHAI",
         "berth": "19/12/2026 16:20",
         "dep": "20/12/2026 11:35"
@@ -299,6 +297,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "AS CAROLINA",
+        "code": "ASRO011",
+        "voyage": "352S         / 352N",
+        "type": "INTERNATIONAL",
+        "carrier": "GOLD STAR LINE LTD",
+        "atb": "20/12/2026 13:02",
+        "etd": "21/12/2026 05:00"
+      },
+      {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",
         "voyage": "2610S        / 2610N",
@@ -308,23 +315,19 @@
         "etd": "21/12/2026 07:00"
       },
       {
-        "name": "SHANGHAI VOYAGER",
-        "code": "SHVO015",
+        "name": "AS CAROLINA",
+        "code": "ASRO011",
+        "type": "INTERNATIONAL"
+      },
+      {
+        "name": "352S",
+        "code": "352N",
+        "carrier": "GOLD STAR LINE LTD",
+        "voyage": "SHANGHAI VOYAGER / SHVO015",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
-        "voyage": "352S         / 352N",
-        "type": "INTERNATIONAL",
-        "carrier": "GOLD STAR LINE LTD",
-        "etb": "20/12/2026 12:00",
-        "etd": "21/12/2026 05:00",
-        "openstack": "14/12/2026 16:00",
-        "closeC": "19/12/2026 10:00"
-      },
       {
         "name": "KMTC SHIMIZU",
         "code": "KMZU031",

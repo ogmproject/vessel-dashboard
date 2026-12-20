@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:00:57.120122",
+  "generated_at": "2026-12-20T06:30:50.224272",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -121,17 +121,6 @@
       "avg_dwelling_hours": 19.4,
       "visits_recorded": 4,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "AS CAROLINA",
-      "terminal": "TL",
-      "last_arrival": "2026-11-27T06:10:00",
-      "predicted_next_arrival": "2026-12-17T00:39:36",
-      "avg_interval_days": 19.8,
-      "interval_stddev_days": 2.0,
-      "avg_dwelling_hours": 19.9,
-      "visits_recorded": 6,
-      "confidence": "high"
     },
     {
       "vessel_name": "SONGA SUCCESS",
@@ -761,6 +750,17 @@
       "confidence": "medium"
     },
     {
+      "vessel_name": "AS CAROLINA",
+      "terminal": "TL",
+      "last_arrival": "2026-12-20T13:02:00",
+      "predicted_next_arrival": "2027-01-09T21:35:20",
+      "avg_interval_days": 20.4,
+      "interval_stddev_days": 2.2,
+      "avg_dwelling_hours": 19.9,
+      "visits_recorded": 7,
+      "confidence": "medium"
+    },
+    {
       "vessel_name": "AS PIA",
       "terminal": "TPS",
       "last_arrival": "2026-12-06T17:20:00",
@@ -877,7 +877,7 @@
       "predicted_next_arrival": "2027-01-14T20:30:00",
       "avg_interval_days": 26.0,
       "interval_stddev_days": 15.0,
-      "avg_dwelling_hours": 16.8,
+      "avg_dwelling_hours": 16.6,
       "visits_recorded": 5,
       "confidence": "medium"
     },
