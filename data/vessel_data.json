@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:30:47+00:00",
+  "generated_at": "2026-12-20T09:57:47+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "253S / 253N",
         "atb": "19/12/2026 14:10",
         "etd": "20/12/2026 22:00",
+        "verified": false
+      },
+      {
+        "name": "I1 - CAPTAIN THANASIS I",
+        "code": "HV648A / HV648A",
+        "atb": "20/12/2026 16:33",
+        "etd": "21/12/2026 08:00",
         "verified": false
       }
     ],
@@ -29,16 +36,6 @@
         "openstack": "15/12/2026 02:00",
         "closeC": "19/12/2026 20:00",
         "closeD": "19/12/2026 23:00",
-        "verified": false
-      },
-      {
-        "name": "CAPTAIN THANASIS I",
-        "code": "HV648A / HV648A",
-        "eta": "20/12/2026 15:30",
-        "etd": "21/12/2026 08:00",
-        "openstack": "16/12/2026 16:00",
-        "closeC": "19/12/2026 10:00",
-        "closeD": "19/12/2026 13:00",
         "verified": false
       },
       {
