@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:00:52+00:00",
+  "generated_at": "2026-12-20T08:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -406,9 +406,9 @@
         "voyage": "2650S        / 2650N",
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "25/12/2026 00:00",
-        "etd": "25/12/2026 00:30",
-        "openstack": "20/12/2026 00:00",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 09:30",
+        "openstack": "20/12/2026 14:00",
         "closeC": "24/12/2026 19:00",
         "mmsi": "636024258",
         "imo": "9168207"
@@ -419,9 +419,9 @@
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 05:00",
-        "etd": "25/12/2026 05:30",
-        "openstack": "20/12/2026 05:00",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 00:00"
       }
     ],
