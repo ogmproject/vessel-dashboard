@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:00:52.015928",
+  "generated_at": "2026-12-20T05:30:48.811084",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -340,17 +340,6 @@
       "interval_stddev_days": 3.7,
       "avg_dwelling_hours": 11.3,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "SHANGHAI VOYAGER",
-      "terminal": "TL",
-      "last_arrival": "2026-11-17T07:30:00",
-      "predicted_next_arrival": "2026-12-25T04:08:30",
-      "avg_interval_days": 37.9,
-      "interval_stddev_days": 0.2,
-      "avg_dwelling_hours": 22.5,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1076,6 +1065,17 @@
       "avg_interval_days": 36.5,
       "interval_stddev_days": 2.6,
       "avg_dwelling_hours": 17.8,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "SHANGHAI VOYAGER",
+      "terminal": "TL",
+      "last_arrival": "2026-12-20T12:00:00",
+      "predicted_next_arrival": "2027-01-25T19:15:40",
+      "avg_interval_days": 36.3,
+      "interval_stddev_days": 2.2,
+      "avg_dwelling_hours": 22.5,
       "visits_recorded": 4,
       "confidence": "medium"
     },

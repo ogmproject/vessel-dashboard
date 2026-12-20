@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:00:51+00:00",
+  "generated_at": "2026-12-20T05:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -200,6 +200,18 @@
         "verified": false
       },
       {
+        "name": "EVER BOOMY",
+        "code": "1222-095A / 1222-095A",
+        "eta": "23/12/2026 08:00",
+        "etd": "24/12/2026 13:30",
+        "openstack": "18/12/2026 08:00",
+        "closeC": "23/12/2026 02:00",
+        "closeD": "23/12/2026 05:00",
+        "verified": false,
+        "mmsi": "370700000",
+        "imo": "9787015"
+      },
+      {
         "name": "SINAR SULAWESI",
         "code": "107S / 107N",
         "eta": "23/12/2026 10:00",
@@ -285,19 +297,23 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",
         "voyage": "2610S        / 2610N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "20/12/2026 10:00",
-        "etd": "21/12/2026 07:00",
-        "openstack": "14/12/2026 10:00",
-        "closeC": "19/12/2026 06:00"
+        "atb": "20/12/2026 12:00",
+        "etd": "21/12/2026 07:00"
       },
+      {
+        "name": "SHANGHAI VOYAGER",
+        "code": "SHVO015",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "AS CAROLINA",
         "code": "ASRO011",

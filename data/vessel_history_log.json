@@ -4051,5 +4051,12 @@
     "arrival": "2026-12-20T00:10:00",
     "departure": null,
     "recorded_at": "2026-12-19T17:30:47.770889"
+  },
+  {
+    "vessel_name": "SHANGHAI VOYAGER",
+    "terminal": "TL",
+    "arrival": "2026-12-20T12:00:00",
+    "departure": null,
+    "recorded_at": "2026-12-20T05:30:48.811084"
   }
 ]
