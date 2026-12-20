@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:30:48+00:00",
+  "generated_at": "2026-12-20T17:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -262,21 +262,6 @@
         "name": "EVER BIRTH",
         "berth": "17/12/2026 17:53",
         "dep": "19/12/2026 02:33"
-      },
-      {
-        "name": "APL JEDDAH",
-        "berth": "17/12/2026 17:00",
-        "dep": "18/12/2026 23:54"
-      },
-      {
-        "name": "HONG TAI 656",
-        "berth": "16/12/2026 20:00",
-        "dep": "18/12/2026 06:40"
-      },
-      {
-        "name": "HE SHUN",
-        "berth": "17/12/2026 10:34",
-        "dep": "18/12/2026 04:19"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
