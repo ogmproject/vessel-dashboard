@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:30:50+00:00",
+  "generated_at": "2026-12-20T03:55:39+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,7 +13,7 @@
         "name": "I3 - MARSA PRIDE",
         "code": "649S / 651N",
         "atb": "19/12/2026 21:00",
-        "etd": "20/12/2026 12:00",
+        "etd": "20/12/2026 11:00",
         "verified": false
       },
       {
@@ -27,7 +27,7 @@
         "name": "I1 - KMTC SHANGHAI",
         "code": "2610S / 2610N",
         "atb": "19/12/2026 16:20",
-        "etd": "20/12/2026 10:30",
+        "etd": "20/12/2026 11:15",
         "verified": false
       }
     ],
@@ -287,24 +287,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "WAN HAI 351",
-        "code": "WA51021",
-        "voyage": "E050         / W051",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "19/12/2026 04:06",
-        "etd": "20/12/2026 10:00"
-      },
-      {
-        "name": "8526",
-        "code": "8526",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "WAN HAI 351 / WA51021",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "SHANGHAI VOYAGER",
@@ -411,6 +394,15 @@
         "carrier": "PT. MERATUS LINE",
         "atb": "19/12/2026 15:56",
         "atd": "20/12/2026 08:14"
+      },
+      {
+        "name": "WAN HAI 351",
+        "code": "WA51021",
+        "voyage": "E050         / W051",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "19/12/2026 04:06",
+        "atd": "20/12/2026 10:30"
       },
       {
         "name": "WAN HANG HENG YUAN",
