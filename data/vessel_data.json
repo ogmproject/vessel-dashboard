@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:30:51+00:00",
+  "generated_at": "2026-12-20T11:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -310,8 +310,10 @@
         "etd": "21/12/2026 09:00"
       },
       {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
+        "name": "10426",
+        "code": "10426",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "AS CAROLINA / ASRO011",
         "type": "INTERNATIONAL"
       },
       {
