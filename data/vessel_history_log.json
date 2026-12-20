@@ -4028,8 +4028,8 @@
     "vessel_name": "KMTC SHANGHAI",
     "terminal": "TPS",
     "arrival": "2026-12-19T16:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-19T09:31:02.335648"
+    "departure": "2026-12-20T11:35:00",
+    "recorded_at": "2026-12-20T05:00:52.015928"
   },
   {
     "vessel_name": "MARSA PRIDE",
