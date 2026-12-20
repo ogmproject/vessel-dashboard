@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-20T01:01:04+00:00",
+  "generated_at": "2026-12-20T01:30:49+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - SINAR SUNDA",
         "code": "253S / 253N",
         "atb": "19/12/2026 14:10",
-        "etd": "21/12/2026 02:00",
+        "etd": "20/12/2026 22:00",
         "verified": false
       },
       {
         "name": "I3 - MARSA PRIDE",
         "code": "649S / 651N",
         "atb": "19/12/2026 21:00",
-        "etd": "20/12/2026 10:00",
+        "etd": "20/12/2026 12:00",
         "verified": false
       },
       {
         "name": "I2 - SMOOTH SAILING",
         "code": "093S / 093N",
         "atb": "20/12/2026 00:10",
-        "etd": "20/12/2026 12:00",
+        "etd": "20/12/2026 11:00",
         "verified": false
       },
       {
         "name": "I1 - KMTC SHANGHAI",
         "code": "2610S / 2610N",
         "atb": "19/12/2026 16:20",
-        "etd": "20/12/2026 06:00",
+        "etd": "20/12/2026 11:00",
         "verified": false
       }
     ],
@@ -94,7 +94,7 @@
       },
       {
         "name": "MSC COLETTE III",
-        "code": "XF651R / XF651R",
+        "code": "XF651A / XF651R",
         "eta": "20/12/2026 16:00",
         "etd": "21/12/2026 22:30",
         "openstack": "15/12/2026 16:00",
@@ -289,14 +289,6 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "MERATUS KUMAI",
-        "code": "MEKM015",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "19/12/2026 15:56",
-        "etd": "20/12/2026 08:00"
-      },
-      {
         "name": "WAN HAI 351",
         "code": "WA51021",
         "voyage": "E050         / W051",
@@ -304,12 +296,6 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "19/12/2026 04:06",
         "etd": "20/12/2026 10:00"
-      },
-      {
-        "name": "MERATUS KUMAI",
-        "code": "MEKM015",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE"
       },
       {
         "name": "8526",
@@ -418,6 +404,14 @@
       }
     ],
     "departed": [
+      {
+        "name": "MERATUS KUMAI",
+        "code": "MEKM015",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "19/12/2026 15:56",
+        "atd": "20/12/2026 08:14"
+      },
       {
         "name": "WAN HANG HENG YUAN",
         "code": "WAAN008",

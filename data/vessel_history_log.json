@@ -4021,8 +4021,8 @@
     "vessel_name": "MERATUS KUMAI",
     "terminal": "TL",
     "arrival": "2026-12-19T15:56:00",
-    "departure": null,
-    "recorded_at": "2026-12-19T09:31:02.335648"
+    "departure": "2026-12-20T08:14:00",
+    "recorded_at": "2026-12-20T01:30:49.689067"
   },
   {
     "vessel_name": "KMTC SHANGHAI",
