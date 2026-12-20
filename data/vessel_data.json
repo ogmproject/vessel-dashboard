@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:30:53+00:00",
+  "generated_at": "2026-12-20T08:00:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -310,7 +310,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
         "atb": "20/12/2026 12:00",
-        "etd": "21/12/2026 07:00"
+        "etd": "21/12/2026 09:00"
       },
       {
         "name": "AS CAROLINA",
@@ -327,17 +327,6 @@
     ],
     "schedule": [
       {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "21/12/2026 04:00",
-        "etd": "22/12/2026 03:30",
-        "openstack": "16/12/2026 04:00",
-        "closeC": "20/12/2026 23:00"
-      },
-      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "voyage": "S107         / N107",
@@ -352,10 +341,21 @@
         "code": "MEKI007",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "21/12/2026 08:00",
-        "etd": "21/12/2026 21:30",
+        "etb": "21/12/2026 11:00",
+        "etd": "22/12/2026 04:00",
         "openstack": "16/12/2026 08:00",
         "closeC": "21/12/2026 08:00"
+      },
+      {
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "etb": "22/12/2026 06:00",
+        "etd": "23/12/2026 09:00",
+        "openstack": "16/12/2026 04:00",
+        "closeC": "20/12/2026 23:00"
       },
       {
         "name": "HALLEY",
@@ -399,6 +399,30 @@
         "etd": "25/12/2026 08:00",
         "openstack": "19/12/2026 10:00",
         "closeC": "24/12/2026 05:00"
+      },
+      {
+        "name": "WANTAI",
+        "code": "WANT008",
+        "voyage": "2650S        / 2650N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "etb": "25/12/2026 00:00",
+        "etd": "25/12/2026 00:30",
+        "openstack": "20/12/2026 00:00",
+        "closeC": "24/12/2026 19:00",
+        "mmsi": "636024258",
+        "imo": "9168207"
+      },
+      {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 05:00",
+        "etd": "25/12/2026 05:30",
+        "openstack": "20/12/2026 05:00",
+        "closeC": "25/12/2026 00:00"
       }
     ],
     "departed": [
