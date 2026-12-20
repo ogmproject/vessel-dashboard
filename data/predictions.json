@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:30:50.224272",
+  "generated_at": "2026-12-20T07:00:51.021713",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -899,7 +899,7 @@
       "predicted_next_arrival": "2027-01-15T13:26:30",
       "avg_interval_days": 26.6,
       "interval_stddev_days": 9.9,
-      "avg_dwelling_hours": 12.2,
+      "avg_dwelling_hours": 12.4,
       "visits_recorded": 5,
       "confidence": "medium"
     },

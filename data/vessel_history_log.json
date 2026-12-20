@@ -4049,8 +4049,8 @@
     "vessel_name": "SMOOTH SAILING",
     "terminal": "TPS",
     "arrival": "2026-12-20T00:10:00",
-    "departure": null,
-    "recorded_at": "2026-12-19T17:30:47.770889"
+    "departure": "2026-12-20T13:23:00",
+    "recorded_at": "2026-12-20T07:00:51.021713"
   },
   {
     "vessel_name": "SHANGHAI VOYAGER",

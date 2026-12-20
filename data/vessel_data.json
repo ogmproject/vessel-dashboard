@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:30:50+00:00",
+  "generated_at": "2026-12-20T07:00:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -8,26 +8,9 @@
         "atb": "19/12/2026 14:10",
         "etd": "20/12/2026 22:00",
         "verified": false
-      },
-      {
-        "name": "I2 - SMOOTH SAILING",
-        "code": "093S / 093N",
-        "atb": "20/12/2026 00:10",
-        "etd": "20/12/2026 12:00",
-        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "CHANTISA BHUM",
-        "code": "001S / 001N",
-        "eta": "19/12/2026 01:00",
-        "etd": "20/12/2026 17:30",
-        "openstack": "14/12/2026 01:00",
-        "closeC": "18/12/2026 19:00",
-        "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "HUA YUAN FU JIAN",
         "code": "CS2100S / CS2110N",
@@ -51,8 +34,8 @@
       {
         "name": "CAPTAIN THANASIS I",
         "code": "HV648A / HV648A",
-        "eta": "20/12/2026 08:00",
-        "etd": "20/12/2026 22:00",
+        "eta": "20/12/2026 15:30",
+        "etd": "21/12/2026 08:00",
         "openstack": "16/12/2026 16:00",
         "closeC": "19/12/2026 10:00",
         "closeD": "19/12/2026 13:00",
@@ -62,7 +45,7 @@
         "name": "EVER OBEY",
         "code": "0504-060S / 0504-060N",
         "eta": "20/12/2026 16:00",
-        "etd": "21/12/2026 10:00",
+        "etd": "21/12/2026 16:00",
         "openstack": "16/12/2026 08:00",
         "closeC": "21/12/2026 02:00",
         "closeD": "21/12/2026 05:00",
@@ -129,10 +112,20 @@
         "verified": false
       },
       {
+        "name": "CHANTISA BHUM",
+        "code": "001S / 001N",
+        "eta": "21/12/2026 10:00",
+        "etd": "22/12/2026 14:00",
+        "openstack": "14/12/2026 01:00",
+        "closeC": "18/12/2026 19:00",
+        "closeD": "18/12/2026 22:00",
+        "verified": false
+      },
+      {
         "name": "WAN HAI 327",
         "code": "S072 / N072",
         "eta": "21/12/2026 11:00",
-        "etd": "22/12/2026 10:00",
+        "etd": "22/12/2026 08:00",
         "openstack": "16/12/2026 10:00",
         "closeC": "21/12/2026 04:00",
         "closeD": "21/12/2026 07:00",
@@ -153,8 +146,8 @@
       {
         "name": "EVER CHASTE",
         "code": "0566-099S / 0566-099N",
-        "eta": "21/12/2026 23:00",
-        "etd": "22/12/2026 13:30",
+        "eta": "21/12/2026 18:00",
+        "etd": "22/12/2026 08:00",
         "openstack": "16/12/2026 23:00",
         "closeC": "21/12/2026 17:00",
         "closeD": "21/12/2026 20:00",
@@ -246,6 +239,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SMOOTH SAILING",
+        "berth": "20/12/2026 00:10",
+        "dep": "20/12/2026 13:23"
+      },
       {
         "name": "MARSA PRIDE",
         "berth": "19/12/2026 21:00",
@@ -420,16 +418,6 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "19/12/2026 04:06",
         "atd": "20/12/2026 10:30"
-      },
-      {
-        "name": "WAN HANG HENG YUAN",
-        "code": "WAAN008",
-        "voyage": "014S         / 014N",
-        "type": "INTERNATIONAL",
-        "atb": "18/12/2026 23:32",
-        "atd": "19/12/2026 13:46",
-        "mmsi": "352006269",
-        "imo": "1115565"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
