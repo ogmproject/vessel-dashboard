@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:30:48+00:00",
+  "generated_at": "2026-12-20T09:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -423,6 +423,16 @@
         "etd": "26/12/2026 22:30",
         "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 00:00"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI032",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "26/12/2026 04:00",
+        "etd": "27/12/2026 15:30",
+        "openstack": "21/12/2026 04:00",
+        "closeC": "24/12/2026 17:00"
       }
     ],
     "departed": [
