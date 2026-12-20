@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-20T13:00:52+00:00",
+  "generated_at": "2026-12-20T13:34:15+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - SINAR SUNDA",
-        "code": "253S / 253N",
-        "atb": "19/12/2026 14:10",
-        "etd": "20/12/2026 19:30",
-        "verified": false
-      },
       {
         "name": "I3 - EVER OBEY",
         "code": "0504-060S / 0504-060N",
@@ -27,7 +20,7 @@
         "name": "I1 - CAPTAIN THANASIS I",
         "code": "HV648A / HV648A",
         "atb": "20/12/2026 16:33",
-        "etd": "21/12/2026 08:00",
+        "etd": "21/12/2026 09:00",
         "verified": false
       }
     ],
@@ -230,6 +223,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SINAR SUNDA",
+        "berth": "19/12/2026 14:10",
+        "dep": "20/12/2026 20:17"
+      },
       {
         "name": "SMOOTH SAILING",
         "berth": "20/12/2026 00:10",

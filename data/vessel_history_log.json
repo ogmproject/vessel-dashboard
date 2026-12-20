@@ -4014,8 +4014,8 @@
     "vessel_name": "SINAR SUNDA",
     "terminal": "TPS",
     "arrival": "2026-12-19T14:10:00",
-    "departure": null,
-    "recorded_at": "2026-12-19T07:30:49.043550"
+    "departure": "2026-12-20T20:17:00",
+    "recorded_at": "2026-12-20T13:34:15.129519"
   },
   {
     "vessel_name": "MERATUS KUMAI",
