@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:01:01+00:00",
+  "generated_at": "2026-12-21T05:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -290,15 +290,6 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
-        "voyage": "352S         / 352N",
-        "type": "INTERNATIONAL",
-        "carrier": "GOLD STAR LINE LTD",
-        "atb": "20/12/2026 13:02",
-        "etd": "21/12/2026 12:00"
-      },
-      {
         "name": "SHANGHAI VOYAGER",
         "code": "SHVO015",
         "voyage": "2610S        / 2610N",
@@ -308,15 +299,8 @@
         "etd": "21/12/2026 14:00"
       },
       {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "352S",
-        "code": "352N",
-        "carrier": "GOLD STAR LINE LTD",
-        "voyage": "SHANGHAI VOYAGER / SHVO015",
+        "name": "SHANGHAI VOYAGER",
+        "code": "SHVO015",
         "type": "INTERNATIONAL"
       }
     ],
@@ -441,7 +425,17 @@
         "closeC": "26/12/2026 12:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "AS CAROLINA",
+        "code": "ASRO011",
+        "voyage": "352S         / 352N",
+        "type": "INTERNATIONAL",
+        "carrier": "GOLD STAR LINE LTD",
+        "atb": "20/12/2026 13:02",
+        "atd": "21/12/2026 11:55"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }

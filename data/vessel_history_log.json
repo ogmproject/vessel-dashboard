@@ -4063,8 +4063,8 @@
     "vessel_name": "AS CAROLINA",
     "terminal": "TL",
     "arrival": "2026-12-20T13:02:00",
-    "departure": null,
-    "recorded_at": "2026-12-20T06:30:50.224272"
+    "departure": "2026-12-21T11:55:00",
+    "recorded_at": "2026-12-21T05:30:52.162446"
   },
   {
     "vessel_name": "CAPTAIN THANASIS I",
