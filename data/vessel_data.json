@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:30:53+00:00",
+  "generated_at": "2026-12-21T08:01:05+00:00",
   "tps": {
     "alongside": [
       {
@@ -66,48 +66,6 @@
         "verified": false
       },
       {
-        "name": "ES TREASURE",
-        "code": "651N / 651N",
-        "eta": "21/12/2026 00:01",
-        "etd": "22/12/2026 08:31",
-        "openstack": "16/12/2026 00:00",
-        "closeC": "20/12/2026 18:00",
-        "closeD": "20/12/2026 21:00",
-        "verified": false
-      },
-      {
-        "name": "KOTA HIDAYAH",
-        "code": "2701S / 2701S",
-        "eta": "21/12/2026 05:00",
-        "etd": "22/12/2026 12:30",
-        "openstack": "17/12/2026 05:00",
-        "closeC": "21/12/2026 23:00",
-        "closeD": "22/12/2026 02:00",
-        "verified": false
-      },
-      {
-        "name": "CHANTISA BHUM",
-        "code": "001S / 001N",
-        "eta": "21/12/2026 10:00",
-        "etd": "22/12/2026 14:00",
-        "openstack": "14/12/2026 01:00",
-        "closeC": "18/12/2026 19:00",
-        "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "WAN HAI 327",
-        "code": "S072 / N072",
-        "eta": "21/12/2026 11:00",
-        "etd": "22/12/2026 08:00",
-        "openstack": "16/12/2026 10:00",
-        "closeC": "21/12/2026 04:00",
-        "closeD": "21/12/2026 07:00",
-        "verified": false,
-        "mmsi": "563124300",
-        "imo": "9871490"
-      },
-      {
         "name": "SONGA SUCCESS",
         "code": "0059S / 0059N",
         "eta": "21/12/2026 14:00",
@@ -116,6 +74,18 @@
         "closeC": "21/12/2026 08:00",
         "closeD": "21/12/2026 11:00",
         "verified": false
+      },
+      {
+        "name": "WAN HAI 327",
+        "code": "S072 / N072",
+        "eta": "21/12/2026 16:00",
+        "etd": "22/12/2026 10:00",
+        "openstack": "16/12/2026 10:00",
+        "closeC": "21/12/2026 04:00",
+        "closeD": "21/12/2026 07:00",
+        "verified": false,
+        "mmsi": "563124300",
+        "imo": "9871490"
       },
       {
         "name": "EVER CHASTE",
@@ -128,10 +98,30 @@
         "verified": false
       },
       {
+        "name": "CHANTISA BHUM",
+        "code": "001S / 001N",
+        "eta": "21/12/2026 18:00",
+        "etd": "23/12/2026 00:01",
+        "openstack": "14/12/2026 01:00",
+        "closeC": "18/12/2026 19:00",
+        "closeD": "18/12/2026 22:00",
+        "verified": false
+      },
+      {
+        "name": "KOTA HIDAYAH",
+        "code": "2701S / 2701S",
+        "eta": "21/12/2026 22:00",
+        "etd": "22/12/2026 06:00",
+        "openstack": "17/12/2026 05:00",
+        "closeC": "21/12/2026 23:00",
+        "closeD": "22/12/2026 02:00",
+        "verified": false
+      },
+      {
         "name": "EVER BUILD",
         "code": "1218-090B / 1218-090B",
         "eta": "22/12/2026 08:00",
-        "etd": "23/12/2026 15:30",
+        "etd": "23/12/2026 00:01",
         "openstack": "17/12/2026 08:00",
         "closeC": "22/12/2026 02:00",
         "closeD": "22/12/2026 05:00",
@@ -142,11 +132,21 @@
       {
         "name": "EVER ORIENT",
         "code": "0506-115S / 0506-115N",
-        "eta": "22/12/2026 16:00",
-        "etd": "23/12/2026 06:30",
+        "eta": "22/12/2026 10:00",
+        "etd": "23/12/2026 00:01",
         "openstack": "17/12/2026 16:00",
         "closeC": "22/12/2026 10:00",
         "closeD": "22/12/2026 13:00",
+        "verified": false
+      },
+      {
+        "name": "ES TREASURE",
+        "code": "651N / 651N",
+        "eta": "22/12/2026 12:00",
+        "etd": "23/12/2026 12:00",
+        "openstack": "16/12/2026 00:00",
+        "closeC": "20/12/2026 18:00",
+        "closeD": "20/12/2026 21:00",
         "verified": false
       },
       {
@@ -286,22 +286,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "SHANGHAI VOYAGER",
-        "code": "SHVO015",
-        "voyage": "2610S        / 2610N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "atb": "20/12/2026 12:00",
-        "etd": "21/12/2026 14:30"
-      },
-      {
-        "name": "SHANGHAI VOYAGER",
-        "code": "SHVO015",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "ITAL BONNY",
@@ -432,6 +417,15 @@
         "carrier": "GOLD STAR LINE LTD",
         "atb": "20/12/2026 13:02",
         "atd": "21/12/2026 11:55"
+      },
+      {
+        "name": "SHANGHAI VOYAGER",
+        "code": "SHVO015",
+        "voyage": "2610S        / 2610N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "atb": "20/12/2026 12:00",
+        "atd": "21/12/2026 14:26"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
