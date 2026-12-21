@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:31:09+00:00",
+  "generated_at": "2026-12-21T00:01:16+00:00",
   "tps": {
     "alongside": [
       {
@@ -281,7 +281,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
         "atb": "20/12/2026 12:00",
-        "etd": "21/12/2026 16:00"
+        "etd": "21/12/2026 15:00"
       },
       {
         "name": "10426",
