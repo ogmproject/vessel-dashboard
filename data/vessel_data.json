@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:30:49+00:00",
+  "generated_at": "2026-12-21T17:01:11+00:00",
   "tps": {
     "alongside": [
       {
@@ -277,26 +277,6 @@
         "name": "KMTC SHANGHAI",
         "berth": "19/12/2026 16:20",
         "dep": "20/12/2026 11:35"
-      },
-      {
-        "name": "MSC AMEERA III",
-        "berth": "19/12/2026 01:15",
-        "dep": "19/12/2026 21:21"
-      },
-      {
-        "name": "KOTA JOHAN",
-        "berth": "18/12/2026 08:10",
-        "dep": "19/12/2026 11:17"
-      },
-      {
-        "name": "ES TREASURE",
-        "berth": "18/12/2026 09:00",
-        "dep": "19/12/2026 10:41"
-      },
-      {
-        "name": "EVER BIRTH",
-        "berth": "17/12/2026 17:53",
-        "dep": "19/12/2026 02:33"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
