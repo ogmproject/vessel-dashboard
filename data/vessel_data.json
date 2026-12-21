@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:01:05+00:00",
+  "generated_at": "2026-12-21T10:31:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -21,6 +21,13 @@
         "code": "HV651R / HV651R",
         "atb": "20/12/2026 18:50",
         "etd": "21/12/2026 19:30",
+        "verified": false
+      },
+      {
+        "name": "I1 - WAN HAI 327",
+        "code": "S072 / N072",
+        "atb": "21/12/2026 16:45",
+        "etd": "22/12/2026 10:00",
         "verified": false
       }
     ],
@@ -64,18 +71,6 @@
         "closeC": "21/12/2026 08:00",
         "closeD": "21/12/2026 11:00",
         "verified": false
-      },
-      {
-        "name": "WAN HAI 327",
-        "code": "S072 / N072",
-        "eta": "21/12/2026 16:00",
-        "etd": "22/12/2026 10:00",
-        "openstack": "16/12/2026 10:00",
-        "closeC": "21/12/2026 04:00",
-        "closeD": "21/12/2026 07:00",
-        "verified": false,
-        "mmsi": "563124300",
-        "imo": "9871490"
       },
       {
         "name": "EVER CHASTE",
@@ -240,9 +235,29 @@
         "code": "2611S / 2611N",
         "eta": "26/12/2026 12:00",
         "etd": "27/12/2026 00:30",
-        "openstack": "21/12/2026 16:00",
+        "openstack": "21/12/2026 12:00",
         "closeC": "26/12/2026 06:00",
         "closeD": "26/12/2026 09:00",
+        "verified": false
+      },
+      {
+        "name": "CMA CGM SAINTE ANNE",
+        "code": "KCS080S / KCS090N",
+        "eta": "26/12/2026 18:00",
+        "etd": "28/12/2026 14:30",
+        "openstack": "21/12/2026 18:00",
+        "closeC": "26/12/2026 12:00",
+        "closeD": "26/12/2026 15:00",
+        "verified": false
+      },
+      {
+        "name": "SINAR SUNDA",
+        "code": "254S / 254N",
+        "eta": "27/12/2026 00:01",
+        "etd": "28/12/2026 18:31",
+        "openstack": "22/12/2026 00:00",
+        "closeC": "26/12/2026 18:00",
+        "closeD": "26/12/2026 21:00",
         "verified": false
       }
     ],
@@ -296,18 +311,22 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "voyage": "S107         / N107",
         "type": "INTERNATIONAL",
-        "etb": "21/12/2026 16:00",
-        "etd": "22/12/2026 12:00",
-        "openstack": "15/12/2026 15:00",
-        "closeC": "19/12/2026 18:00"
+        "atb": "21/12/2026 17:10",
+        "etd": "22/12/2026 12:00"
       },
+      {
+        "name": "ITAL BONNY",
+        "code": "ITNY012",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "MERATUS KUTAI",
         "code": "MEKI007",
@@ -373,6 +392,17 @@
         "closeC": "24/12/2026 05:00"
       },
       {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "25/12/2026 00:00"
+      },
+      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -384,17 +414,6 @@
         "closeC": "24/12/2026 18:00",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "MERATUS KAIMANA",

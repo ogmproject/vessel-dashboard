@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:01:05.243654",
+  "generated_at": "2026-12-21T10:31:02.710223",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -252,28 +252,6 @@
       "interval_stddev_days": 3.1,
       "avg_dwelling_hours": 12.9,
       "visits_recorded": 5,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "WAN HAI 327",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-27T23:20:00",
-      "predicted_next_arrival": "2026-12-22T06:57:30",
-      "avg_interval_days": 24.3,
-      "interval_stddev_days": 0.7,
-      "avg_dwelling_hours": 21.7,
-      "visits_recorded": 5,
-      "confidence": "high"
-    },
-    {
-      "vessel_name": "ITAL BONNY",
-      "terminal": "TL",
-      "last_arrival": "2026-11-15T02:22:00",
-      "predicted_next_arrival": "2026-12-23T00:42:30",
-      "avg_interval_days": 37.9,
-      "interval_stddev_days": 3.2,
-      "avg_dwelling_hours": 19.1,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -871,6 +849,17 @@
       "confidence": "medium"
     },
     {
+      "vessel_name": "WAN HAI 327",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-21T16:45:00",
+      "predicted_next_arrival": "2027-01-14T21:32:00",
+      "avg_interval_days": 24.2,
+      "interval_stddev_days": 0.7,
+      "avg_dwelling_hours": 21.7,
+      "visits_recorded": 6,
+      "confidence": "high"
+    },
+    {
       "vessel_name": "KOTA JOHAN",
       "terminal": "TPS",
       "last_arrival": "2026-12-18T08:10:00",
@@ -1099,6 +1088,17 @@
       "interval_stddev_days": 1.0,
       "avg_dwelling_hours": 7.5,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "ITAL BONNY",
+      "terminal": "TL",
+      "last_arrival": "2026-12-21T17:10:00",
+      "predicted_next_arrival": "2027-01-28T04:59:40",
+      "avg_interval_days": 37.5,
+      "interval_stddev_days": 2.7,
+      "avg_dwelling_hours": 19.1,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
