@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T01:00:54+00:00",
+  "generated_at": "2026-12-21T01:30:52+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - ZHONG GU JI NAN",
         "code": "CHN0U0S / CHN0V0N",
         "atb": "21/12/2026 02:18",
-        "etd": "22/12/2026 00:00",
+        "etd": "23/12/2026 00:00",
         "verified": false
       },
       {
@@ -20,14 +20,14 @@
         "name": "I2 - MSC ZAINA III",
         "code": "HV651R / HV651R",
         "atb": "20/12/2026 18:50",
-        "etd": "21/12/2026 12:00",
+        "etd": "21/12/2026 23:00",
         "verified": false
       },
       {
         "name": "I1 - CAPTAIN THANASIS I",
         "code": "HV648A / HV648A",
         "atb": "20/12/2026 16:33",
-        "etd": "21/12/2026 09:00",
+        "etd": "21/12/2026 13:00",
         "verified": false
       }
     ],
@@ -197,6 +197,18 @@
         "closeC": "24/12/2026 04:00",
         "closeD": "24/12/2026 07:00",
         "verified": false
+      },
+      {
+        "name": "SITC BATANGAS",
+        "code": "2624S / 2625N",
+        "eta": "26/12/2026 01:00",
+        "etd": "26/12/2026 17:30",
+        "openstack": "21/12/2026 01:00",
+        "closeC": "25/12/2026 19:00",
+        "closeD": "25/12/2026 22:00",
+        "verified": false,
+        "mmsi": "477401900",
+        "imo": "9845738"
       },
       {
         "name": "HONG TAI 656",
@@ -409,14 +421,6 @@
       }
     ],
     "departed": [
-      {
-        "name": "MERATUS KUMAI",
-        "code": "MEKM015",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "19/12/2026 15:56",
-        "atd": "20/12/2026 08:14"
-      },
       {
         "name": "WAN HAI 351",
         "code": "WA51021",
