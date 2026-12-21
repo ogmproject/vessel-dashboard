@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-21T18:01:02+00:00",
+  "generated_at": "2026-12-21T18:30:57+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - EVER CHASTE",
+        "code": "0566-099S / 0566-099N",
+        "atb": "22/12/2026 01:05",
+        "etd": "22/12/2026 08:00",
+        "verified": false
+      },
       {
         "name": "I2 - CHANTISA BHUM",
         "code": "001S / 001N",
@@ -56,16 +63,6 @@
         "openstack": "16/12/2026 14:00",
         "closeC": "21/12/2026 08:00",
         "closeD": "21/12/2026 11:00",
-        "verified": false
-      },
-      {
-        "name": "EVER CHASTE",
-        "code": "0566-099S / 0566-099N",
-        "eta": "21/12/2026 18:00",
-        "etd": "22/12/2026 08:00",
-        "openstack": "16/12/2026 23:00",
-        "closeC": "21/12/2026 17:00",
-        "closeD": "21/12/2026 20:00",
         "verified": false
       },
       {

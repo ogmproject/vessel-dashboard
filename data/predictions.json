@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:01:02.466885",
+  "generated_at": "2026-12-21T18:30:57.433170",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -242,17 +242,6 @@
       "avg_dwelling_hours": 12.5,
       "visits_recorded": 6,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "EVER CHASTE",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-25T18:30:00",
-      "predicted_next_arrival": "2026-12-21T15:58:30",
-      "avg_interval_days": 25.9,
-      "interval_stddev_days": 3.1,
-      "avg_dwelling_hours": 12.9,
-      "visits_recorded": 5,
-      "confidence": "medium"
     },
     {
       "vessel_name": "KMTC SHIMIZU",
@@ -902,6 +891,17 @@
       "avg_dwelling_hours": 13.8,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "EVER CHASTE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-22T01:05:00",
+      "predicted_next_arrival": "2027-01-17T00:22:48",
+      "avg_interval_days": 26.0,
+      "interval_stddev_days": 2.8,
+      "avg_dwelling_hours": 12.9,
+      "visits_recorded": 6,
+      "confidence": "medium"
     },
     {
       "vessel_name": "SINAR BANDA",
