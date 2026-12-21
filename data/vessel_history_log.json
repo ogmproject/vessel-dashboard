@@ -4114,5 +4114,12 @@
     "arrival": "2026-12-21T19:19:00",
     "departure": null,
     "recorded_at": "2026-12-21T13:01:00.595108"
+  },
+  {
+    "vessel_name": "CHANTISA BHUM",
+    "terminal": "TPS",
+    "arrival": "2026-12-21T22:15:00",
+    "departure": null,
+    "recorded_at": "2026-12-21T15:30:59.258264"
   }
 ]

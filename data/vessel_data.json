@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:00:56+00:00",
+  "generated_at": "2026-12-21T15:30:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "CHN0U0S / CHN0V0N",
         "atb": "21/12/2026 02:18",
         "etd": "21/12/2026 22:30",
+        "verified": false
+      },
+      {
+        "name": "I2 - CHANTISA BHUM",
+        "code": "001S / 001N",
+        "atb": "21/12/2026 22:15",
+        "etd": "23/12/2026 04:00",
         "verified": false
       },
       {
@@ -66,16 +73,6 @@
         "openstack": "16/12/2026 23:00",
         "closeC": "21/12/2026 17:00",
         "closeD": "21/12/2026 20:00",
-        "verified": false
-      },
-      {
-        "name": "CHANTISA BHUM",
-        "code": "001S / 001N",
-        "eta": "21/12/2026 18:00",
-        "etd": "23/12/2026 04:00",
-        "openstack": "14/12/2026 01:00",
-        "closeC": "18/12/2026 19:00",
-        "closeD": "18/12/2026 22:00",
         "verified": false
       },
       {
