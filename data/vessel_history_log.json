@@ -4091,8 +4091,8 @@
     "vessel_name": "ZHONG GU JI NAN",
     "terminal": "TPS",
     "arrival": "2026-12-21T02:18:00",
-    "departure": null,
-    "recorded_at": "2026-12-20T19:30:51.193045"
+    "departure": "2026-12-21T22:47:00",
+    "recorded_at": "2026-12-21T16:00:56.814702"
   },
   {
     "vessel_name": "WAN HAI 327",
