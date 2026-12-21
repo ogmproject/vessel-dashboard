@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-21T09:00:55+00:00",
+  "generated_at": "2026-12-21T10:01:05+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - ZHONG GU JI NAN",
         "code": "CHN0U0S / CHN0V0N",
         "atb": "21/12/2026 02:18",
-        "etd": "21/12/2026 20:00",
+        "etd": "21/12/2026 22:30",
         "verified": false
       },
       {
         "name": "I3 - EVER OBEY",
         "code": "0504-060S / 0504-060N",
         "atb": "20/12/2026 17:50",
-        "etd": "21/12/2026 16:00",
+        "etd": "21/12/2026 20:30",
         "verified": false
       },
       {
         "name": "I2 - MSC ZAINA III",
         "code": "HV651R / HV651R",
         "atb": "20/12/2026 18:50",
-        "etd": "21/12/2026 16:00",
+        "etd": "21/12/2026 19:30",
         "verified": false
       }
     ],
@@ -189,6 +189,16 @@
         "openstack": "19/12/2026 10:00",
         "closeC": "24/12/2026 04:00",
         "closeD": "24/12/2026 07:00",
+        "verified": false
+      },
+      {
+        "name": "SEASPAN YINGKOU",
+        "code": "0032-046S / 0032-046N",
+        "eta": "25/12/2026 06:00",
+        "etd": "25/12/2026 07:30",
+        "openstack": "20/12/2026 06:00",
+        "closeC": "25/12/2026 00:00",
+        "closeD": "25/12/2026 03:00",
         "verified": false
       },
       {
@@ -363,17 +373,6 @@
         "closeC": "24/12/2026 05:00"
       },
       {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
-      },
-      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -385,6 +384,17 @@
         "closeC": "24/12/2026 18:00",
         "mmsi": "636024258",
         "imo": "9168207"
+      },
+      {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "MERATUS KAIMANA",
