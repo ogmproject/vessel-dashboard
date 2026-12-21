@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:00:59+00:00",
+  "generated_at": "2026-12-21T03:31:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -429,17 +429,7 @@
         "closeC": "26/12/2026 12:00"
       }
     ],
-    "departed": [
-      {
-        "name": "WAN HAI 351",
-        "code": "WA51021",
-        "voyage": "E050         / W051",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "19/12/2026 04:06",
-        "atd": "20/12/2026 10:30"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
