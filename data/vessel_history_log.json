@@ -4084,8 +4084,8 @@
     "vessel_name": "MSC ZAINA III",
     "terminal": "TPS",
     "arrival": "2026-12-20T18:50:00",
-    "departure": null,
-    "recorded_at": "2026-12-20T12:00:57.642148"
+    "departure": "2026-12-21T19:40:00",
+    "recorded_at": "2026-12-21T13:01:00.595108"
   },
   {
     "vessel_name": "ZHONG GU JI NAN",
@@ -4107,5 +4107,12 @@
     "arrival": "2026-12-21T17:10:00",
     "departure": null,
     "recorded_at": "2026-12-21T10:31:02.710223"
+  },
+  {
+    "vessel_name": "MERATUS KUTAI",
+    "terminal": "TL",
+    "arrival": "2026-12-21T19:19:00",
+    "departure": null,
+    "recorded_at": "2026-12-21T13:01:00.595108"
   }
 ]

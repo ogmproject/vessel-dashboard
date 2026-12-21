@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:30:49+00:00",
+  "generated_at": "2026-12-21T13:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,13 +14,6 @@
         "code": "0504-060S / 0504-060N",
         "atb": "20/12/2026 17:50",
         "etd": "21/12/2026 19:30",
-        "verified": false
-      },
-      {
-        "name": "I2 - MSC ZAINA III",
-        "code": "HV651R / HV651R",
-        "atb": "20/12/2026 18:50",
-        "etd": "21/12/2026 18:30",
         "verified": false
       },
       {
@@ -263,6 +256,11 @@
     ],
     "movement": [
       {
+        "name": "MSC ZAINA III",
+        "berth": "20/12/2026 18:50",
+        "dep": "21/12/2026 19:40"
+      },
+      {
         "name": "CAPTAIN THANASIS I",
         "berth": "20/12/2026 16:33",
         "dep": "21/12/2026 13:24"
@@ -313,6 +311,14 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "MERATUS KUTAI",
+        "code": "MEKI007",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "21/12/2026 19:19",
+        "etd": "22/12/2026 08:00"
+      },
+      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "voyage": "S107         / N107",
@@ -321,22 +327,18 @@
         "etd": "22/12/2026 12:00"
       },
       {
+        "name": "MERATUS KUTAI",
+        "code": "MEKI007",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE"
+      },
+      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "MERATUS KUTAI",
-        "code": "MEKI007",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "21/12/2026 17:00",
-        "etd": "22/12/2026 08:00",
-        "openstack": "16/12/2026 08:00",
-        "closeC": "21/12/2026 08:00"
-      },
       {
         "name": "KMTC SHIMIZU",
         "code": "KMZU031",
