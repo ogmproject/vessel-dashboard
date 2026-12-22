@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:31:14.484065",
+  "generated_at": "2026-12-22T08:01:05.405134",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -266,17 +266,6 @@
       "confidence": "medium"
     },
     {
-      "vessel_name": "ES TREASURE",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-18T09:00:00",
-      "predicted_next_arrival": "2026-12-25T13:04:22.500000",
-      "avg_interval_days": 7.2,
-      "interval_stddev_days": 3.5,
-      "avg_dwelling_hours": 28.4,
-      "visits_recorded": 17,
-      "confidence": "medium"
-    },
-    {
       "vessel_name": "BRIGHT COSMOS",
       "terminal": "TPS",
       "last_arrival": "2026-12-06T06:20:00",
@@ -396,6 +385,17 @@
       "avg_dwelling_hours": 25.2,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "ES TREASURE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-22T14:40:00",
+      "predicted_next_arrival": "2026-12-29T14:35:52.941176",
+      "avg_interval_days": 7.0,
+      "interval_stddev_days": 3.5,
+      "avg_dwelling_hours": 28.4,
+      "visits_recorded": 18,
+      "confidence": "medium"
     },
     {
       "vessel_name": "GSL MAMITSA",
