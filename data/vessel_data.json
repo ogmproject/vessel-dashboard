@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-22T09:00:58+00:00",
+  "generated_at": "2026-12-22T09:30:56+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - EVER CHASTE",
-        "code": "0566-099S / 0566-099N",
-        "atb": "22/12/2026 01:05",
-        "etd": "22/12/2026 16:30",
-        "verified": false
-      },
       {
         "name": "I2 - CHANTISA BHUM",
         "code": "001S / 001N",
@@ -39,7 +32,7 @@
         "name": "EVER BUILD",
         "code": "1218-090B / 1218-090B",
         "eta": "22/12/2026 15:00",
-        "etd": "23/12/2026 10:00",
+        "etd": "23/12/2026 15:00",
         "openstack": "17/12/2026 08:00",
         "closeC": "22/12/2026 02:00",
         "closeD": "22/12/2026 05:00",
@@ -51,7 +44,7 @@
         "name": "EVER ORIENT",
         "code": "0506-115S / 0506-115N",
         "eta": "22/12/2026 20:00",
-        "etd": "23/12/2026 10:00",
+        "etd": "23/12/2026 15:00",
         "openstack": "17/12/2026 16:00",
         "closeC": "22/12/2026 10:00",
         "closeD": "22/12/2026 13:00",
@@ -236,6 +229,11 @@
     ],
     "movement": [
       {
+        "name": "EVER CHASTE",
+        "berth": "22/12/2026 01:05",
+        "dep": "22/12/2026 16:09"
+      },
+      {
         "name": "WAN HAI 327",
         "berth": "21/12/2026 16:45",
         "dep": "22/12/2026 13:30",
@@ -393,17 +391,6 @@
         "closeC": "24/12/2026 17:00"
       },
       {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "HEUNG A LINE CO., LTD.",
-        "etb": "26/12/2026 16:00",
-        "etd": "27/12/2026 15:30",
-        "openstack": "21/12/2026 16:00",
-        "closeC": "26/12/2026 20:00"
-      },
-      {
         "name": "MARINA ONE",
         "code": "MAON006",
         "voyage": "0006S        / 0006N",
@@ -413,6 +400,17 @@
         "etd": "27/12/2026 14:30",
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 12:00"
+      },
+      {
+        "name": "TIANJIN VOYAGER",
+        "code": "TIIN021",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "HEUNG A LINE CO., LTD.",
+        "etb": "27/12/2026 01:00",
+        "etd": "28/12/2026 03:00",
+        "openstack": "22/12/2026 01:00",
+        "closeC": "26/12/2026 19:00"
       }
     ],
     "departed": [
