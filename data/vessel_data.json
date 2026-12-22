@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:30:53+00:00",
+  "generated_at": "2026-12-22T07:01:03+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,13 +14,6 @@
         "code": "001S / 001N",
         "atb": "21/12/2026 22:15",
         "etd": "23/12/2026 04:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - WAN HAI 327",
-        "code": "S072 / N072",
-        "atb": "21/12/2026 16:45",
-        "etd": "22/12/2026 13:00",
         "verified": false
       }
     ],
@@ -246,9 +239,16 @@
     ],
     "movement": [
       {
+        "name": "WAN HAI 327",
+        "berth": "21/12/2026 16:45",
+        "dep": "22/12/2026 13:30",
+        "mmsi": "563124300",
+        "imo": "9871490"
+      },
+      {
         "name": "KOTA HIDAYAH",
         "berth": "22/12/2026 03:50",
-        "dep": "22/12/2026 12:52"
+        "dep": "22/12/2026 13:07"
       },
       {
         "name": "ZHONG GU JI NAN",
@@ -313,8 +313,10 @@
         "etd": "22/12/2026 17:00"
       },
       {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
+        "name": "4526",
+        "code": "4526",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "KMTC SHIMIZU / KMZU031",
         "type": "INTERNATIONAL"
       },
       {
