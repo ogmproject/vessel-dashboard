@@ -1,19 +1,26 @@
 {
-  "generated_at": "2026-12-22T12:01:00+00:00",
+  "generated_at": "2026-12-22T12:30:55+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER BUILD",
         "code": "1218-090B / 1218-090B",
         "atb": "22/12/2026 16:00",
-        "etd": "23/12/2026 15:00",
+        "etd": "23/12/2026 12:00",
+        "verified": false
+      },
+      {
+        "name": "I3 - EVER ORIENT",
+        "code": "0506-115S / 0506-115N",
+        "atb": "22/12/2026 19:00",
+        "etd": "23/12/2026 14:00",
         "verified": false
       },
       {
         "name": "I2 - CHANTISA BHUM",
         "code": "001S / 001N",
         "atb": "21/12/2026 22:15",
-        "etd": "23/12/2026 04:00",
+        "etd": "23/12/2026 12:00",
         "verified": false
       },
       {
@@ -33,16 +40,6 @@
         "openstack": "14/12/2026 01:00",
         "closeC": "18/12/2026 19:00",
         "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "EVER ORIENT",
-        "code": "0506-115S / 0506-115N",
-        "eta": "22/12/2026 20:00",
-        "etd": "23/12/2026 15:00",
-        "openstack": "17/12/2026 16:00",
-        "closeC": "22/12/2026 10:00",
-        "closeD": "22/12/2026 13:00",
         "verified": false
       },
       {
@@ -306,26 +303,10 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "22/12/2026 12:55",
-        "etd": "23/12/2026 15:00"
-      },
-      {
         "name": "4526",
         "code": "4526",
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "KMTC SHIMIZU / KMZU031",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "2611S",
-        "code": "2611N",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "voyage": "ITAL BONNY / ITNY012",
         "type": "INTERNATIONAL"
       }
     ],
@@ -438,6 +419,14 @@
         "carrier": "PT. MERATUS LINE",
         "atb": "21/12/2026 19:19",
         "atd": "22/12/2026 11:52"
+      },
+      {
+        "name": "ITAL BONNY",
+        "code": "ITNY012",
+        "voyage": "S107         / N107",
+        "type": "INTERNATIONAL",
+        "atb": "21/12/2026 17:10",
+        "atd": "22/12/2026 19:18"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
