@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:01:00.647936",
+  "generated_at": "2026-12-22T11:30:56.426102",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -121,17 +121,6 @@
       "avg_dwelling_hours": 20.4,
       "visits_recorded": 4,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "EVER BUILD",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-20T08:15:00",
-      "predicted_next_arrival": "2026-12-19T08:35:00",
-      "avg_interval_days": 29.0,
-      "interval_stddev_days": 1.9,
-      "avg_dwelling_hours": 20.5,
-      "visits_recorded": 4,
-      "confidence": "high"
     },
     {
       "vessel_name": "AS CASPRIA",
@@ -1000,6 +989,17 @@
       "interval_stddev_days": 23.0,
       "avg_dwelling_hours": 16.1,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "EVER BUILD",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-22T16:00:00",
+      "predicted_next_arrival": "2027-01-21T12:11:15",
+      "avg_interval_days": 29.8,
+      "interval_stddev_days": 2.2,
+      "avg_dwelling_hours": 20.5,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {
