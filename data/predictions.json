@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:01:05.405134",
+  "generated_at": "2026-12-22T08:31:15.993552",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -376,6 +376,17 @@
       "confidence": "medium"
     },
     {
+      "vessel_name": "ES TREASURE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-22T15:02:00",
+      "predicted_next_arrival": "2026-12-29T05:39:20",
+      "avg_interval_days": 6.6,
+      "interval_stddev_days": 3.8,
+      "avg_dwelling_hours": 28.4,
+      "visits_recorded": 19,
+      "confidence": "medium"
+    },
+    {
       "vessel_name": "TIANJIN VOYAGER",
       "terminal": "TL",
       "last_arrival": "2026-11-26T22:25:00",
@@ -385,17 +396,6 @@
       "avg_dwelling_hours": 25.2,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "ES TREASURE",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-22T14:40:00",
-      "predicted_next_arrival": "2026-12-29T14:35:52.941176",
-      "avg_interval_days": 7.0,
-      "interval_stddev_days": 3.5,
-      "avg_dwelling_hours": 28.4,
-      "visits_recorded": 18,
-      "confidence": "medium"
     },
     {
       "vessel_name": "GSL MAMITSA",
