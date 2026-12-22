@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:30:50+00:00",
+  "generated_at": "2026-12-22T05:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -278,26 +278,12 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "MERATUS KUTAI",
-        "code": "MEKI007",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "21/12/2026 19:19",
-        "etd": "22/12/2026 11:00"
-      },
-      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "voyage": "S107         / N107",
         "type": "INTERNATIONAL",
         "atb": "21/12/2026 17:10",
         "etd": "22/12/2026 16:00"
-      },
-      {
-        "name": "MERATUS KUTAI",
-        "code": "MEKI007",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE"
       },
       {
         "name": "ITAL BONNY",
@@ -408,13 +394,12 @@
     ],
     "departed": [
       {
-        "name": "AS CAROLINA",
-        "code": "ASRO011",
-        "voyage": "352S         / 352N",
+        "name": "MERATUS KUTAI",
+        "code": "MEKI007",
         "type": "INTERNATIONAL",
-        "carrier": "GOLD STAR LINE LTD",
-        "atb": "20/12/2026 13:02",
-        "atd": "21/12/2026 11:55"
+        "carrier": "PT. MERATUS LINE",
+        "atb": "21/12/2026 19:19",
+        "atd": "22/12/2026 11:52"
       },
       {
         "name": "SHANGHAI VOYAGER",
