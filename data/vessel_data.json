@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-22T01:00:56+00:00",
+  "generated_at": "2026-12-22T01:30:55+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - KOTA HIDAYAH",
         "code": "2701S / 2701S",
         "atb": "22/12/2026 03:50",
-        "etd": "22/12/2026 10:00",
+        "etd": "22/12/2026 19:00",
         "verified": false
       },
       {
         "name": "I3 - EVER CHASTE",
         "code": "0566-099S / 0566-099N",
         "atb": "22/12/2026 01:05",
-        "etd": "22/12/2026 13:00",
+        "etd": "22/12/2026 18:30",
         "verified": false
       },
       {
         "name": "I2 - CHANTISA BHUM",
         "code": "001S / 001N",
         "atb": "21/12/2026 22:15",
-        "etd": "23/12/2026 04:00",
+        "etd": "24/12/2026 04:00",
         "verified": false
       },
       {
         "name": "I1 - WAN HAI 327",
         "code": "S072 / N072",
         "atb": "21/12/2026 16:45",
-        "etd": "22/12/2026 11:00",
+        "etd": "23/12/2026 13:00",
         "verified": false
       }
     ],
@@ -283,7 +283,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
         "atb": "21/12/2026 19:19",
-        "etd": "22/12/2026 11:00"
+        "etd": "22/12/2026 12:00"
       },
       {
         "name": "ITAL BONNY",
@@ -291,7 +291,7 @@
         "voyage": "S107         / N107",
         "type": "INTERNATIONAL",
         "atb": "21/12/2026 17:10",
-        "etd": "22/12/2026 14:00"
+        "etd": "22/12/2026 16:00"
       },
       {
         "name": "MERATUS KUTAI",
