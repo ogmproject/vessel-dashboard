@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:30:52+00:00",
+  "generated_at": "2026-12-22T06:01:05+00:00",
   "tps": {
     "alongside": [
       {
@@ -288,6 +288,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "22/12/2026 12:55",
+        "etd": "23/12/2026 14:00"
+      },
+      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "voyage": "S107         / N107",
@@ -296,23 +305,17 @@
         "etd": "22/12/2026 16:00"
       },
       {
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
+        "type": "INTERNATIONAL"
+      },
+      {
         "name": "ITAL BONNY",
         "code": "ITNY012",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "etb": "22/12/2026 13:00",
-        "etd": "23/12/2026 14:00",
-        "openstack": "16/12/2026 04:00",
-        "closeC": "21/12/2026 08:00"
-      },
       {
         "name": "WAN HAI 352",
         "code": "WA52009",
