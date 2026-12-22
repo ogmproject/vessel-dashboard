@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:30:34+00:00",
+  "generated_at": "2026-12-22T17:01:15+00:00",
   "tps": {
     "alongside": [
       {
@@ -276,26 +276,6 @@
         "name": "CAPTAIN THANASIS I",
         "berth": "20/12/2026 16:33",
         "dep": "21/12/2026 13:24"
-      },
-      {
-        "name": "SINAR SUNDA",
-        "berth": "19/12/2026 14:10",
-        "dep": "20/12/2026 20:17"
-      },
-      {
-        "name": "SMOOTH SAILING",
-        "berth": "20/12/2026 00:10",
-        "dep": "20/12/2026 13:23"
-      },
-      {
-        "name": "MARSA PRIDE",
-        "berth": "19/12/2026 21:00",
-        "dep": "20/12/2026 12:54"
-      },
-      {
-        "name": "KMTC SHANGHAI",
-        "berth": "19/12/2026 16:20",
-        "dep": "20/12/2026 11:35"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
@@ -317,8 +297,8 @@
         "voyage": "S049        / N050",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "23/12/2026 14:00",
-        "etd": "24/12/2026 17:30",
+        "etb": "24/12/2026 03:00",
+        "etd": "25/12/2026 00:00",
         "openstack": "18/12/2026 14:00",
         "closeC": "23/12/2026 03:00"
       },
@@ -328,21 +308,10 @@
         "voyage": "210S         / 210N",
         "type": "INTERNATIONAL",
         "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "etb": "24/12/2026 08:00",
-        "etd": "25/12/2026 10:00",
+        "etb": "24/12/2026 19:00",
+        "etd": "25/12/2026 21:00",
         "openstack": "19/12/2026 08:00",
         "closeC": "24/12/2026 03:00"
-      },
-      {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "voyage": "E079         / W080",
-        "type": "INTERNATIONAL",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "24/12/2026 10:00",
-        "etd": "25/12/2026 08:00",
-        "openstack": "19/12/2026 10:00",
-        "closeC": "24/12/2026 05:00"
       },
       {
         "name": "HALLEY",
@@ -353,6 +322,17 @@
         "etd": "26/12/2026 04:00",
         "openstack": "17/12/2026 16:00",
         "closeC": "22/12/2026 11:00"
+      },
+      {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "WANTAI",
@@ -366,17 +346,6 @@
         "closeC": "24/12/2026 18:00",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -409,6 +378,17 @@
         "etd": "28/12/2026 03:00",
         "openstack": "22/12/2026 01:00",
         "closeC": "26/12/2026 19:00"
+      },
+      {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "etb": "27/12/2026 02:00",
+        "etd": "28/12/2026 02:00",
+        "openstack": "19/12/2026 10:00",
+        "closeC": "24/12/2026 05:00"
       }
     ],
     "departed": [
