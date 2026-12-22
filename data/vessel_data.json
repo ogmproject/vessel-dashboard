@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:01:03+00:00",
+  "generated_at": "2026-12-22T23:30:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -324,17 +324,6 @@
         "closeC": "22/12/2026 11:00"
       },
       {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
-      },
-      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -346,6 +335,17 @@
         "closeC": "24/12/2026 18:00",
         "mmsi": "636024258",
         "imo": "9168207"
+      },
+      {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "MERATUS KAIMANA",
