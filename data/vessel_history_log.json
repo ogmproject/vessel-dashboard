@@ -4184,5 +4184,12 @@
     "arrival": "2026-12-23T19:30:00",
     "departure": null,
     "recorded_at": "2026-12-23T13:01:03.864011"
+  },
+  {
+    "vessel_name": "ANL KOKODA",
+    "terminal": "TPS",
+    "arrival": "2026-12-23T20:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-23T13:30:56.565680"
   }
 ]

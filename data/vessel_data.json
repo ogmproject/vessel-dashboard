@@ -1,19 +1,26 @@
 {
-  "generated_at": "2026-12-23T13:01:03+00:00",
+  "generated_at": "2026-12-23T13:30:56+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - ANL KOKODA",
+        "code": "2226S / 2226S",
+        "atb": "23/12/2026 20:10",
+        "etd": "24/12/2026 10:00",
+        "verified": false
+      },
       {
         "name": "I3 - SONGA SUCCESS",
         "code": "0059S / 0059N",
         "atb": "23/12/2026 19:30",
-        "etd": "24/12/2026 08:00",
+        "etd": "24/12/2026 14:00",
         "verified": false
       },
       {
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
         "atb": "23/12/2026 17:20",
-        "etd": "27/12/2026 12:30",
+        "etd": "25/12/2026 06:00",
         "verified": false
       },
       {
@@ -55,16 +62,6 @@
         "openstack": "18/12/2026 10:00",
         "closeC": "23/12/2026 04:00",
         "closeD": "23/12/2026 07:00",
-        "verified": false
-      },
-      {
-        "name": "ANL KOKODA",
-        "code": "2226S / 2226S",
-        "eta": "23/12/2026 20:00",
-        "etd": "24/12/2026 04:00",
-        "openstack": "15/12/2026 02:00",
-        "closeC": "19/12/2026 20:00",
-        "closeD": "19/12/2026 23:00",
         "verified": false
       },
       {
