@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:01:02+00:00",
+  "generated_at": "2026-12-23T12:30:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -415,14 +415,6 @@
         "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
         "atb": "22/12/2026 12:55",
         "atd": "23/12/2026 16:32"
-      },
-      {
-        "name": "ITAL BONNY",
-        "code": "ITNY012",
-        "voyage": "S107         / N107",
-        "type": "INTERNATIONAL",
-        "atb": "21/12/2026 17:10",
-        "atd": "22/12/2026 19:18"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
