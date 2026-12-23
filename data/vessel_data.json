@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:30:50+00:00",
+  "generated_at": "2026-12-23T04:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -327,8 +327,8 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "etb": "24/12/2026 06:00",
         "etd": "25/12/2026 04:00",
-        "openstack": "18/12/2026 14:00",
-        "closeC": "23/12/2026 09:00"
+        "openstack": "19/12/2026 06:00",
+        "closeC": "23/12/2026 11:30"
       },
       {
         "name": "YM EFFICIENCY",
