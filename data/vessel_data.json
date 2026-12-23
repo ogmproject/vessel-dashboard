@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:01:00+00:00",
+  "generated_at": "2026-12-23T23:31:13+00:00",
   "tps": {
     "alongside": [
       {
@@ -286,6 +286,17 @@
     "alongside": [],
     "schedule": [
       {
+        "name": "YM EFFICIENCY",
+        "code": "YMYM073",
+        "voyage": "210S         / 210N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.YANG MING SHIPPING INDONESIA",
+        "etb": "24/12/2026 14:00",
+        "etd": "25/12/2026 15:00",
+        "openstack": "19/12/2026 08:00",
+        "closeC": "24/12/2026 08:00"
+      },
+      {
         "name": "WAN HAI 352",
         "code": "WA52009",
         "voyage": "S049        / N050",
@@ -295,17 +306,6 @@
         "etd": "25/12/2026 16:00",
         "openstack": "19/12/2026 06:00",
         "closeC": "24/12/2026 00:00"
-      },
-      {
-        "name": "YM EFFICIENCY",
-        "code": "YMYM073",
-        "voyage": "210S         / 210N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "etb": "24/12/2026 16:00",
-        "etd": "25/12/2026 17:00",
-        "openstack": "19/12/2026 08:00",
-        "closeC": "24/12/2026 08:00"
       },
       {
         "name": "HALLEY",
