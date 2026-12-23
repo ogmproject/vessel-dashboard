@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:30:55+00:00",
+  "generated_at": "2026-12-23T01:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -283,10 +283,8 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "4526",
-        "code": "4526",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "KMTC SHIMIZU / KMZU031",
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
         "type": "INTERNATIONAL"
       }
     ],
