@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T05:30:55+00:00",
+  "generated_at": "2026-12-23T06:00:57+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER BUILD",
         "code": "1218-090B / 1218-090B",
         "atb": "22/12/2026 16:00",
-        "etd": "23/12/2026 12:00",
+        "etd": "23/12/2026 15:30",
         "verified": false
       },
       {
         "name": "I3 - EVER ORIENT",
         "code": "0506-115S / 0506-115N",
         "atb": "22/12/2026 19:00",
-        "etd": "23/12/2026 12:00",
+        "etd": "23/12/2026 14:00",
         "verified": false
       },
       {
         "name": "I2 - CHANTISA BHUM",
         "code": "001S / 001N",
         "atb": "21/12/2026 22:15",
-        "etd": "23/12/2026 12:00",
+        "etd": "23/12/2026 13:00",
         "verified": false
       },
       {
@@ -40,16 +40,6 @@
         "openstack": "18/12/2026 02:00",
         "closeC": "22/12/2026 20:00",
         "closeD": "22/12/2026 23:00",
-        "verified": false
-      },
-      {
-        "name": "MSC COLETTE III",
-        "code": "XF651A / XF651R",
-        "eta": "23/12/2026 04:00",
-        "etd": "24/12/2026 18:00",
-        "openstack": "15/12/2026 16:00",
-        "closeC": "20/12/2026 10:00",
-        "closeD": "20/12/2026 13:00",
         "verified": false
       },
       {
@@ -92,6 +82,16 @@
         "openstack": "16/12/2026 14:00",
         "closeC": "21/12/2026 08:00",
         "closeD": "21/12/2026 11:00",
+        "verified": false
+      },
+      {
+        "name": "MSC COLETTE III",
+        "code": "XF651A / XF651R",
+        "eta": "23/12/2026 15:00",
+        "etd": "25/12/2026 02:30",
+        "openstack": "15/12/2026 16:00",
+        "closeC": "20/12/2026 10:00",
+        "closeD": "20/12/2026 13:00",
         "verified": false
       },
       {
