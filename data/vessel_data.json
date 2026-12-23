@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:30:54+00:00",
+  "generated_at": "2026-12-23T10:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -307,13 +307,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "WAN HAI 352",
@@ -416,6 +410,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "KMTC SHIMIZU",
+        "code": "KMZU031",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
+        "atb": "22/12/2026 12:55",
+        "atd": "23/12/2026 16:32"
+      },
       {
         "name": "ITAL BONNY",
         "code": "ITNY012",
