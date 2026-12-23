@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:30:53+00:00",
+  "generated_at": "2026-12-23T03:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -32,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "HUA YUAN FU JIAN",
-        "code": "CS2100S / CS2110N",
-        "eta": "19/12/2026 18:00",
-        "etd": "20/12/2026 21:30",
-        "openstack": "14/12/2026 01:00",
-        "closeC": "18/12/2026 19:00",
-        "closeD": "18/12/2026 22:00",
-        "verified": false
-      },
       {
         "name": "CAPTAIN THANASIS I",
         "code": "HV652R / HV652R",
@@ -112,6 +102,16 @@
         "openstack": "16/12/2026 00:00",
         "closeC": "20/12/2026 18:00",
         "closeD": "20/12/2026 21:00",
+        "verified": false
+      },
+      {
+        "name": "HUA YUAN FU JIAN",
+        "code": "CS2100S / CS2110N",
+        "eta": "24/12/2026 08:00",
+        "etd": "26/12/2026 00:30",
+        "openstack": "14/12/2026 01:00",
+        "closeC": "18/12/2026 19:00",
+        "closeD": "18/12/2026 22:00",
         "verified": false
       },
       {
@@ -328,7 +328,7 @@
         "etb": "24/12/2026 03:00",
         "etd": "25/12/2026 00:00",
         "openstack": "18/12/2026 14:00",
-        "closeC": "23/12/2026 03:00"
+        "closeC": "23/12/2026 09:00"
       },
       {
         "name": "YM EFFICIENCY",
