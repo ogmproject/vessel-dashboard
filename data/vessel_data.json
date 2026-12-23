@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:00:57+00:00",
+  "generated_at": "2026-12-23T01:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -219,6 +219,16 @@
         "verified": false
       },
       {
+        "name": "GSL MAMITSA",
+        "code": "024S / 024N",
+        "eta": "28/12/2026 04:00",
+        "etd": "28/12/2026 23:30",
+        "openstack": "23/12/2026 04:00",
+        "closeC": "27/12/2026 22:00",
+        "closeD": "28/12/2026 01:00",
+        "verified": false
+      },
+      {
         "name": "TS NAGOYA",
         "code": "2635S / 2635N",
         "eta": "28/12/2026 10:00",
@@ -226,6 +236,16 @@
         "openstack": "23/12/2026 10:00",
         "closeC": "28/12/2026 04:00",
         "closeD": "28/12/2026 07:00",
+        "verified": false
+      },
+      {
+        "name": "WHUTTHI BHUM",
+        "code": "2649S / 2649N",
+        "eta": "29/12/2026 05:00",
+        "etd": "30/12/2026 04:30",
+        "openstack": "24/12/2026 05:00",
+        "closeC": "28/12/2026 23:00",
+        "closeD": "29/12/2026 02:00",
         "verified": false
       },
       {
