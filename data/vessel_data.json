@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:30:58+00:00",
+  "generated_at": "2026-12-23T17:01:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -283,26 +283,6 @@
         "name": "KOTA HIDAYAH",
         "berth": "22/12/2026 03:50",
         "dep": "22/12/2026 13:07"
-      },
-      {
-        "name": "ZHONG GU JI NAN",
-        "berth": "21/12/2026 02:18",
-        "dep": "21/12/2026 22:47"
-      },
-      {
-        "name": "EVER OBEY",
-        "berth": "20/12/2026 17:50",
-        "dep": "21/12/2026 20:18"
-      },
-      {
-        "name": "MSC ZAINA III",
-        "berth": "20/12/2026 18:50",
-        "dep": "21/12/2026 19:40"
-      },
-      {
-        "name": "CAPTAIN THANASIS I",
-        "berth": "20/12/2026 16:33",
-        "dep": "21/12/2026 13:24"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
