@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:00:56+00:00",
+  "generated_at": "2026-12-23T08:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,20 +7,6 @@
         "code": "1218-090B / 1218-090B",
         "atb": "22/12/2026 16:00",
         "etd": "23/12/2026 15:30",
-        "verified": false
-      },
-      {
-        "name": "I3 - EVER ORIENT",
-        "code": "0506-115S / 0506-115N",
-        "atb": "22/12/2026 19:00",
-        "etd": "23/12/2026 14:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - CHANTISA BHUM",
-        "code": "001S / 001N",
-        "atb": "21/12/2026 22:15",
-        "etd": "23/12/2026 13:00",
         "verified": false
       },
       {
@@ -270,6 +256,16 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER ORIENT",
+        "berth": "22/12/2026 19:00",
+        "dep": "23/12/2026 15:20"
+      },
+      {
+        "name": "CHANTISA BHUM",
+        "berth": "21/12/2026 22:15",
+        "dep": "23/12/2026 15:00"
+      },
       {
         "name": "EVER CHASTE",
         "berth": "22/12/2026 01:05",
