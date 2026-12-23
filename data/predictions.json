@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:01:01.751520",
+  "generated_at": "2026-12-23T10:30:55.996711",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -131,17 +131,6 @@
       "interval_stddev_days": 17.0,
       "avg_dwelling_hours": 25.5,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MSC COLETTE III",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-13T21:10:00",
-      "predicted_next_arrival": "2026-12-21T01:02:12",
-      "avg_interval_days": 7.2,
-      "interval_stddev_days": 2.9,
-      "avg_dwelling_hours": 19.8,
-      "visits_recorded": 6,
       "confidence": "medium"
     },
     {
@@ -396,6 +385,17 @@
       "avg_dwelling_hours": 14.0,
       "visits_recorded": 7,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "MSC COLETTE III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-23T17:20:00",
+      "predicted_next_arrival": "2026-12-31T07:55:10",
+      "avg_interval_days": 7.6,
+      "interval_stddev_days": 2.8,
+      "avg_dwelling_hours": 19.8,
+      "visits_recorded": 7,
+      "confidence": "medium"
     },
     {
       "vessel_name": "INTERASIA ENGAGE",
