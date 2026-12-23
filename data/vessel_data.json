@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-23T10:30:55+00:00",
+  "generated_at": "2026-12-23T11:01:02+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - EVER BUILD",
-        "code": "1218-090B / 1218-090B",
-        "atb": "22/12/2026 16:00",
-        "etd": "23/12/2026 15:30",
-        "verified": false
-      },
       {
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
@@ -253,6 +246,13 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER BUILD",
+        "berth": "22/12/2026 16:00",
+        "dep": "23/12/2026 17:35",
+        "mmsi": "370616000",
+        "imo": "9790062"
+      },
       {
         "name": "EVER ORIENT",
         "berth": "22/12/2026 19:00",
