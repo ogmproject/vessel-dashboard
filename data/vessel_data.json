@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:30:56+00:00",
+  "generated_at": "2026-12-23T05:01:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -420,14 +420,6 @@
       }
     ],
     "departed": [
-      {
-        "name": "MERATUS KUTAI",
-        "code": "MEKI007",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "21/12/2026 19:19",
-        "atd": "22/12/2026 11:52"
-      },
       {
         "name": "ITAL BONNY",
         "code": "ITNY012",
