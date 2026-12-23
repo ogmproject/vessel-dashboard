@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:30:55+00:00",
+  "generated_at": "2026-12-23T07:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -88,7 +88,7 @@
         "name": "MSC COLETTE III",
         "code": "XF651A / XF651R",
         "eta": "23/12/2026 15:00",
-        "etd": "25/12/2026 02:30",
+        "etd": "26/12/2026 12:30",
         "openstack": "15/12/2026 16:00",
         "closeC": "20/12/2026 10:00",
         "closeD": "20/12/2026 13:00",
@@ -352,6 +352,17 @@
         "closeC": "23/12/2026 16:00"
       },
       {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "etb": "25/12/2026 14:00",
+        "etd": "26/12/2026 22:30",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "25/12/2026 00:00"
+      },
+      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -363,17 +374,6 @@
         "closeC": "24/12/2026 18:00",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -397,6 +397,17 @@
         "closeC": "26/12/2026 12:00"
       },
       {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "etb": "26/12/2026 21:00",
+        "etd": "27/12/2026 14:30",
+        "openstack": "21/12/2026 21:00",
+        "closeC": "24/12/2026 05:00"
+      },
+      {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",
         "voyage": "2611S        / 2611N",
@@ -406,17 +417,6 @@
         "etd": "28/12/2026 03:00",
         "openstack": "22/12/2026 01:00",
         "closeC": "26/12/2026 19:00"
-      },
-      {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "voyage": "E079         / W080",
-        "type": "INTERNATIONAL",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "27/12/2026 02:00",
-        "etd": "28/12/2026 02:00",
-        "openstack": "19/12/2026 10:00",
-        "closeC": "24/12/2026 05:00"
       }
     ],
     "departed": [
