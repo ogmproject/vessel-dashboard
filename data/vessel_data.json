@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:30:55+00:00",
+  "generated_at": "2026-12-23T12:01:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -51,16 +51,6 @@
         "verified": false
       },
       {
-        "name": "ANL KOKODA",
-        "code": "2226S / 2226S",
-        "eta": "23/12/2026 12:00",
-        "etd": "24/12/2026 04:00",
-        "openstack": "15/12/2026 02:00",
-        "closeC": "19/12/2026 20:00",
-        "closeD": "19/12/2026 23:00",
-        "verified": false
-      },
-      {
         "name": "SONGA SUCCESS",
         "code": "0059S / 0059N",
         "eta": "23/12/2026 12:00",
@@ -68,6 +58,16 @@
         "openstack": "16/12/2026 14:00",
         "closeC": "21/12/2026 08:00",
         "closeD": "21/12/2026 11:00",
+        "verified": false
+      },
+      {
+        "name": "ANL KOKODA",
+        "code": "2226S / 2226S",
+        "eta": "23/12/2026 20:00",
+        "etd": "24/12/2026 10:00",
+        "openstack": "15/12/2026 02:00",
+        "closeC": "19/12/2026 20:00",
+        "closeD": "19/12/2026 23:00",
         "verified": false
       },
       {
