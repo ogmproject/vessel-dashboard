@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-23T12:30:59+00:00",
+  "generated_at": "2026-12-23T13:01:03+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - SONGA SUCCESS",
+        "code": "0059S / 0059N",
+        "atb": "23/12/2026 19:30",
+        "etd": "24/12/2026 08:00",
+        "verified": false
+      },
       {
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
@@ -51,20 +58,10 @@
         "verified": false
       },
       {
-        "name": "SONGA SUCCESS",
-        "code": "0059S / 0059N",
-        "eta": "23/12/2026 12:00",
-        "etd": "24/12/2026 08:00",
-        "openstack": "16/12/2026 14:00",
-        "closeC": "21/12/2026 08:00",
-        "closeD": "21/12/2026 11:00",
-        "verified": false
-      },
-      {
         "name": "ANL KOKODA",
         "code": "2226S / 2226S",
         "eta": "23/12/2026 20:00",
-        "etd": "24/12/2026 10:00",
+        "etd": "24/12/2026 04:00",
         "openstack": "15/12/2026 02:00",
         "closeC": "19/12/2026 20:00",
         "closeD": "19/12/2026 23:00",
@@ -243,6 +240,16 @@
         "closeC": "29/12/2026 17:00",
         "closeD": "29/12/2026 20:00",
         "verified": false
+      },
+      {
+        "name": "MSC SPARKLE III",
+        "code": "HF650A / HF652R",
+        "eta": "30/12/2026 00:00",
+        "etd": "31/12/2026 06:30",
+        "openstack": "25/12/2026 00:00",
+        "closeC": "29/12/2026 18:00",
+        "closeD": "29/12/2026 21:00",
+        "verified": false
       }
     ],
     "movement": [
@@ -336,7 +343,7 @@
         "etb": "25/12/2026 03:00",
         "etd": "26/12/2026 04:00",
         "openstack": "17/12/2026 16:00",
-        "closeC": "23/12/2026 16:00"
+        "closeC": "24/12/2026 01:00"
       },
       {
         "name": "EVER BURLY",

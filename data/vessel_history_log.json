@@ -4177,5 +4177,12 @@
     "arrival": "2026-12-23T17:20:00",
     "departure": null,
     "recorded_at": "2026-12-23T10:30:55.996711"
+  },
+  {
+    "vessel_name": "SONGA SUCCESS",
+    "terminal": "TPS",
+    "arrival": "2026-12-23T19:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-23T13:01:03.864011"
   }
 ]
