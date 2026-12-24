@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:01:02+00:00",
+  "generated_at": "2026-12-24T06:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -292,7 +292,7 @@
         "etb": "24/12/2026 14:00",
         "etd": "25/12/2026 15:00",
         "openstack": "19/12/2026 08:00",
-        "closeC": "24/12/2026 18:00"
+        "closeC": "24/12/2026 08:00"
       },
       {
         "name": "WAN HAI 352",
@@ -304,19 +304,6 @@
         "etd": "25/12/2026 18:00",
         "openstack": "19/12/2026 06:00",
         "closeC": "24/12/2026 14:00"
-      },
-      {
-        "name": "WANTAI",
-        "code": "WANT008",
-        "voyage": "2650S        / 2650N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 09:30",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "24/12/2026 18:00",
-        "mmsi": "636024258",
-        "imo": "9168207"
       },
       {
         "name": "HALLEY",
@@ -340,25 +327,17 @@
         "closeC": "25/12/2026 00:00"
       },
       {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI032",
+        "name": "WANTAI",
+        "code": "WANT008",
+        "voyage": "2650S        / 2650N",
         "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "26/12/2026 04:00",
-        "etd": "27/12/2026 15:30",
-        "openstack": "21/12/2026 04:00",
-        "closeC": "24/12/2026 17:00"
-      },
-      {
-        "name": "MARINA ONE",
-        "code": "MAON006",
-        "voyage": "0006S        / 0006N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "26/12/2026 18:00",
-        "etd": "27/12/2026 14:30",
-        "openstack": "21/12/2026 18:00",
-        "closeC": "26/12/2026 12:00"
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "etb": "26/12/2026 22:00",
+        "etd": "27/12/2026 17:00",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "24/12/2026 18:00",
+        "mmsi": "636024258",
+        "imo": "9168207"
       },
       {
         "name": "INTERASIA MOMENTUM",
@@ -366,8 +345,8 @@
         "voyage": "E079         / W080",
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "26/12/2026 21:00",
-        "etd": "27/12/2026 14:30",
+        "etb": "26/12/2026 22:00",
+        "etd": "27/12/2026 22:00",
         "openstack": "21/12/2026 21:00",
         "closeC": "24/12/2026 16:00"
       },
@@ -381,6 +360,27 @@
         "etd": "28/12/2026 03:00",
         "openstack": "22/12/2026 01:00",
         "closeC": "26/12/2026 19:00"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI032",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "27/12/2026 19:00",
+        "etd": "29/12/2026 05:00",
+        "openstack": "21/12/2026 04:00",
+        "closeC": "26/12/2026 10:00"
+      },
+      {
+        "name": "MARINA ONE",
+        "code": "MAON006",
+        "voyage": "0006S        / 0006N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "etb": "29/12/2026 04:00",
+        "etd": "30/12/2026 03:00",
+        "openstack": "21/12/2026 18:00",
+        "closeC": "26/12/2026 12:00"
       }
     ],
     "departed": [
