@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:30:50+00:00",
+  "generated_at": "2026-12-24T23:01:12+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,14 +20,7 @@
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
         "atb": "23/12/2026 17:20",
-        "etd": "25/12/2026 08:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - INFERRO",
-        "code": "050E / 050W",
-        "atb": "24/12/2026 03:05",
-        "etd": "25/12/2026 04:00",
+        "etd": "25/12/2026 06:30",
         "verified": false
       }
     ],
@@ -229,6 +222,11 @@
     ],
     "movement": [
       {
+        "name": "INFERRO",
+        "berth": "24/12/2026 03:05",
+        "dep": "25/12/2026 05:50"
+      },
+      {
         "name": "ANL KOKODA",
         "berth": "23/12/2026 20:10",
         "dep": "24/12/2026 12:14"
@@ -276,7 +274,7 @@
         "type": "INTERNATIONAL",
         "carrier": "PT.YANG MING SHIPPING INDONESIA",
         "atb": "24/12/2026 15:12",
-        "etd": "25/12/2026 15:00"
+        "etd": "25/12/2026 18:00"
       },
       {
         "name": "9826",
@@ -295,25 +293,25 @@
     ],
     "schedule": [
       {
-        "name": "HALLEY",
-        "code": "HALY012",
-        "voyage": "018N         / 019W",
-        "type": "INTERNATIONAL",
-        "etb": "25/12/2026 17:00",
-        "etd": "26/12/2026 20:00",
-        "openstack": "17/12/2026 16:00",
-        "closeC": "24/12/2026 01:00"
-      },
-      {
         "name": "EVER BURLY",
         "code": "EVLY009",
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 20:00",
-        "etd": "26/12/2026 20:00",
+        "etb": "25/12/2026 19:00",
+        "etd": "26/12/2026 19:00",
         "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 15:00"
+      },
+      {
+        "name": "HALLEY",
+        "code": "HALY012",
+        "voyage": "018N         / 019W",
+        "type": "INTERNATIONAL",
+        "etb": "25/12/2026 20:00",
+        "etd": "26/12/2026 23:00",
+        "openstack": "17/12/2026 16:00",
+        "closeC": "24/12/2026 01:00"
       },
       {
         "name": "WANTAI",

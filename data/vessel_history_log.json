@@ -4196,8 +4196,8 @@
     "vessel_name": "INFERRO",
     "terminal": "TPS",
     "arrival": "2026-12-24T03:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-23T20:31:12.528207"
+    "departure": "2026-12-25T05:50:00",
+    "recorded_at": "2026-12-24T23:01:12.685970"
   },
   {
     "vessel_name": "YM EFFICIENCY",
