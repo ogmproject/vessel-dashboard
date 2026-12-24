@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:00:56+00:00",
+  "generated_at": "2026-12-24T13:30:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -333,17 +333,6 @@
         "closeC": "25/12/2026 00:00"
       },
       {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "voyage": "E079         / W080",
-        "type": "INTERNATIONAL",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "26/12/2026 22:00",
-        "etd": "27/12/2026 22:00",
-        "openstack": "21/12/2026 21:00",
-        "closeC": "24/12/2026 16:00"
-      },
-      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -355,6 +344,17 @@
         "closeC": "24/12/2026 17:59",
         "mmsi": "636024258",
         "imo": "9168207"
+      },
+      {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "etb": "26/12/2026 22:00",
+        "etd": "27/12/2026 22:00",
+        "openstack": "21/12/2026 21:00",
+        "closeC": "24/12/2026 16:00"
       },
       {
         "name": "TIANJIN VOYAGER",
