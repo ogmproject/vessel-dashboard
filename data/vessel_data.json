@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:01:03+00:00",
+  "generated_at": "2026-12-24T04:30:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -302,20 +302,10 @@
         "voyage": "S049        / N050",
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "24/12/2026 16:00",
-        "etd": "25/12/2026 16:00",
+        "etb": "24/12/2026 17:00",
+        "etd": "25/12/2026 18:00",
         "openstack": "19/12/2026 06:00",
         "closeC": "24/12/2026 14:00"
-      },
-      {
-        "name": "HALLEY",
-        "code": "HALY012",
-        "voyage": "018N         / 019W",
-        "type": "INTERNATIONAL",
-        "etb": "25/12/2026 03:00",
-        "etd": "26/12/2026 04:00",
-        "openstack": "17/12/2026 16:00",
-        "closeC": "24/12/2026 01:00"
       },
       {
         "name": "WANTAI",
@@ -331,13 +321,23 @@
         "imo": "9168207"
       },
       {
+        "name": "HALLEY",
+        "code": "HALY012",
+        "voyage": "018N         / 019W",
+        "type": "INTERNATIONAL",
+        "etb": "25/12/2026 17:00",
+        "etd": "26/12/2026 20:00",
+        "openstack": "17/12/2026 16:00",
+        "closeC": "24/12/2026 01:00"
+      },
+      {
         "name": "EVER BURLY",
         "code": "EVLY009",
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 14:00",
-        "etd": "26/12/2026 22:30",
+        "etb": "25/12/2026 20:00",
+        "etd": "26/12/2026 20:00",
         "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 00:00"
       },
