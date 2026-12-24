@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:31:02+00:00",
+  "generated_at": "2026-12-24T10:01:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -387,17 +387,7 @@
         "closeC": "26/12/2026 12:00"
       }
     ],
-    "departed": [
-      {
-        "name": "KMTC SHIMIZU",
-        "code": "KMZU031",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "BUT. KOREA MARINE TRANSPORT CO., LTD.",
-        "atb": "22/12/2026 12:55",
-        "atd": "23/12/2026 16:32"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
