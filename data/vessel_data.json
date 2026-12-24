@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:00:58+00:00",
+  "generated_at": "2026-12-24T15:31:07+00:00",
   "tps": {
     "alongside": [
       {
@@ -284,7 +284,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "24/12/2026 16:10",
-        "etd": "25/12/2026 18:00"
+        "etd": "25/12/2026 17:00"
       },
       {
         "name": "YM EFFICIENCY",
