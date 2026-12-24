@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:01:03+00:00",
+  "generated_at": "2026-12-24T11:31:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -296,8 +296,10 @@
         "etd": "25/12/2026 15:00"
       },
       {
-        "name": "WAN HAI 352",
-        "code": "WA52009",
+        "name": "9826",
+        "code": "9826",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "WAN HAI 352 / WA52009",
         "type": "INTERNATIONAL"
       },
       {
