@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-24T08:30:55+00:00",
+  "generated_at": "2026-12-24T09:00:57+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - EVER BOOMY",
+        "code": "1222-095A / 1222-095A",
+        "atb": "24/12/2026 15:33",
+        "etd": "24/12/2026 13:30",
+        "verified": false
+      },
       {
         "name": "I3 - SONGA SUCCESS",
         "code": "0059S / 0059N",
@@ -34,18 +41,6 @@
         "closeC": "22/12/2026 20:00",
         "closeD": "22/12/2026 23:00",
         "verified": false
-      },
-      {
-        "name": "EVER BOOMY",
-        "code": "1222-095A / 1222-095A",
-        "eta": "23/12/2026 08:00",
-        "etd": "24/12/2026 13:30",
-        "openstack": "18/12/2026 08:00",
-        "closeC": "23/12/2026 02:00",
-        "closeD": "23/12/2026 05:00",
-        "verified": false,
-        "mmsi": "370700000",
-        "imo": "9787015"
       },
       {
         "name": "SINAR SULAWESI",

@@ -4205,5 +4205,12 @@
     "arrival": "2026-12-24T15:12:00",
     "departure": null,
     "recorded_at": "2026-12-24T08:23:40.329445"
+  },
+  {
+    "vessel_name": "EVER BOOMY",
+    "terminal": "TPS",
+    "arrival": "2026-12-24T15:33:00",
+    "departure": null,
+    "recorded_at": "2026-12-24T09:00:57.751370"
   }
 ]
