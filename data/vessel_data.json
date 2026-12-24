@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-24T05:00:58+00:00",
+  "generated_at": "2026-12-24T05:30:51+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - ANL KOKODA",
-        "code": "2226S / 2226S",
-        "atb": "23/12/2026 20:10",
-        "etd": "24/12/2026 12:00",
-        "verified": false
-      },
       {
         "name": "I3 - SONGA SUCCESS",
         "code": "0059S / 0059N",
@@ -240,6 +233,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "ANL KOKODA",
+        "berth": "23/12/2026 20:10",
+        "dep": "24/12/2026 12:14"
+      },
       {
         "name": "ES TREASURE",
         "berth": "22/12/2026 15:02",
