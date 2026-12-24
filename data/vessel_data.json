@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:01:12+00:00",
+  "generated_at": "2026-12-24T23:31:06+00:00",
   "tps": {
     "alongside": [
       {
@@ -298,10 +298,10 @@
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 19:00",
-        "etd": "26/12/2026 19:00",
+        "etb": "25/12/2026 20:00",
+        "etd": "26/12/2026 20:00",
         "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 15:00"
+        "closeC": "25/12/2026 00:00"
       },
       {
         "name": "HALLEY",
