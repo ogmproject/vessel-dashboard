@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:01:04+00:00",
+  "generated_at": "2026-12-24T10:30:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,14 +13,14 @@
         "name": "I3 - SONGA SUCCESS",
         "code": "0059S / 0059N",
         "atb": "23/12/2026 19:30",
-        "etd": "25/12/2026 07:00",
+        "etd": "25/12/2026 05:00",
         "verified": false
       },
       {
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
         "atb": "23/12/2026 17:20",
-        "etd": "25/12/2026 07:00",
+        "etd": "25/12/2026 10:00",
         "verified": false
       },
       {
