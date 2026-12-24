@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-24T09:00:57+00:00",
+  "generated_at": "2026-12-24T09:31:02+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER BOOMY",
         "code": "1222-095A / 1222-095A",
         "atb": "24/12/2026 15:33",
-        "etd": "24/12/2026 13:30",
+        "etd": "25/12/2026 09:00",
         "verified": false
       },
       {
         "name": "I3 - SONGA SUCCESS",
         "code": "0059S / 0059N",
         "atb": "23/12/2026 19:30",
-        "etd": "25/12/2026 02:00",
+        "etd": "25/12/2026 07:00",
         "verified": false
       },
       {
         "name": "I2 - MSC COLETTE III",
         "code": "XF651A / XF651R",
         "atb": "23/12/2026 17:20",
-        "etd": "25/12/2026 06:00",
+        "etd": "25/12/2026 07:00",
         "verified": false
       },
       {
@@ -278,6 +278,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "WAN HAI 352",
+        "code": "WA52009",
+        "voyage": "S049        / N050",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "24/12/2026 16:10",
+        "etd": "25/12/2026 18:00"
+      },
+      {
         "name": "YM EFFICIENCY",
         "code": "YMYM073",
         "voyage": "210S         / 210N",
@@ -287,23 +296,19 @@
         "etd": "25/12/2026 15:00"
       },
       {
-        "name": "YM EFFICIENCY",
-        "code": "YMYM073",
+        "name": "WAN HAI 352",
+        "code": "WA52009",
+        "type": "INTERNATIONAL"
+      },
+      {
+        "name": "S049",
+        "code": "N050",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "voyage": "YM EFFICIENCY / YMYM073",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "WAN HAI 352",
-        "code": "WA52009",
-        "voyage": "S049        / N050",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "etb": "24/12/2026 17:00",
-        "etd": "25/12/2026 18:00",
-        "openstack": "19/12/2026 06:00",
-        "closeC": "24/12/2026 14:00"
-      },
       {
         "name": "HALLEY",
         "code": "HALY012",
@@ -326,6 +331,17 @@
         "closeC": "25/12/2026 00:00"
       },
       {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "etb": "26/12/2026 22:00",
+        "etd": "27/12/2026 22:00",
+        "openstack": "21/12/2026 21:00",
+        "closeC": "24/12/2026 16:00"
+      },
+      {
         "name": "WANTAI",
         "code": "WANT008",
         "voyage": "2650S        / 2650N",
@@ -337,17 +353,6 @@
         "closeC": "24/12/2026 17:59",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "voyage": "E079         / W080",
-        "type": "INTERNATIONAL",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "26/12/2026 22:00",
-        "etd": "27/12/2026 22:00",
-        "openstack": "21/12/2026 21:00",
-        "closeC": "24/12/2026 16:00"
       },
       {
         "name": "TIANJIN VOYAGER",

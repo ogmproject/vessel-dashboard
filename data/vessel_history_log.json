@@ -4212,5 +4212,12 @@
     "arrival": "2026-12-24T15:33:00",
     "departure": null,
     "recorded_at": "2026-12-24T09:00:57.751370"
+  },
+  {
+    "vessel_name": "WAN HAI 352",
+    "terminal": "TL",
+    "arrival": "2026-12-24T16:10:00",
+    "departure": null,
+    "recorded_at": "2026-12-24T09:31:02.737334"
   }
 ]
