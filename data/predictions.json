@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:01:01.744924",
+  "generated_at": "2026-12-24T08:23:40.329445",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -163,17 +163,6 @@
       "avg_interval_days": 17.7,
       "interval_stddev_days": 12.6,
       "avg_dwelling_hours": 14.3,
-      "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "YM EFFICIENCY",
-      "terminal": "TL",
-      "last_arrival": "2026-11-23T13:48:00",
-      "predicted_next_arrival": "2026-12-21T14:47:20",
-      "avg_interval_days": 28.0,
-      "interval_stddev_days": 2.2,
-      "avg_dwelling_hours": 25.7,
       "visits_recorded": 4,
       "confidence": "medium"
     },
@@ -988,6 +977,17 @@
       "avg_interval_days": 29.8,
       "interval_stddev_days": 2.2,
       "avg_dwelling_hours": 21.5,
+      "visits_recorded": 5,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "YM EFFICIENCY",
+      "terminal": "TL",
+      "last_arrival": "2026-12-24T15:12:00",
+      "predicted_next_arrival": "2027-01-22T10:17:30",
+      "avg_interval_days": 28.8,
+      "interval_stddev_days": 2.3,
+      "avg_dwelling_hours": 25.7,
       "visits_recorded": 5,
       "confidence": "medium"
     },

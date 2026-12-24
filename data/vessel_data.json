@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:01:01+00:00",
+  "generated_at": "2026-12-24T08:23:40+00:00",
   "tps": {
     "alongside": [
       {
@@ -281,19 +281,23 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "YM EFFICIENCY",
         "code": "YMYM073",
         "voyage": "210S         / 210N",
         "type": "INTERNATIONAL",
         "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "etb": "24/12/2026 14:00",
-        "etd": "25/12/2026 15:00",
-        "openstack": "19/12/2026 08:00",
-        "closeC": "24/12/2026 08:00"
+        "atb": "24/12/2026 15:12",
+        "etd": "25/12/2026 15:00"
       },
+      {
+        "name": "YM EFFICIENCY",
+        "code": "YMYM073",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "WAN HAI 352",
         "code": "WA52009",
@@ -335,7 +339,7 @@
         "etb": "26/12/2026 22:00",
         "etd": "27/12/2026 17:00",
         "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 23:59",
+        "closeC": "24/12/2026 17:59",
         "mmsi": "636024258",
         "imo": "9168207"
       },

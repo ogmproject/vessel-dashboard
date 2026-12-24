@@ -4198,5 +4198,12 @@
     "arrival": "2026-12-24T03:05:00",
     "departure": null,
     "recorded_at": "2026-12-23T20:31:12.528207"
+  },
+  {
+    "vessel_name": "YM EFFICIENCY",
+    "terminal": "TL",
+    "arrival": "2026-12-24T15:12:00",
+    "departure": null,
+    "recorded_at": "2026-12-24T08:23:40.329445"
   }
 ]
