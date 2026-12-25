@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:33:43.000975",
+  "generated_at": "2026-12-25T02:00:58.195495",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -165,17 +165,6 @@
       "avg_dwelling_hours": 27.6,
       "visits_recorded": 18,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "SINAR SULAWESI",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-15T15:20:00",
-      "predicted_next_arrival": "2026-12-24T04:07:30",
-      "avg_interval_days": 8.5,
-      "interval_stddev_days": 0.6,
-      "avg_dwelling_hours": 38.5,
-      "visits_recorded": 15,
-      "confidence": "high"
     },
     {
       "vessel_name": "ERASMUS JUSTICE",
@@ -349,7 +338,7 @@
       "predicted_next_arrival": "2026-12-31T07:55:10",
       "avg_interval_days": 7.6,
       "interval_stddev_days": 2.8,
-      "avg_dwelling_hours": 19.8,
+      "avg_dwelling_hours": 22.6,
       "visits_recorded": 7,
       "confidence": "medium"
     },
@@ -407,6 +396,17 @@
       "avg_dwelling_hours": 22.2,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "SINAR SULAWESI",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-25T08:20:00",
+      "predicted_next_arrival": "2027-01-02T23:00:20",
+      "avg_interval_days": 8.6,
+      "interval_stddev_days": 0.7,
+      "avg_dwelling_hours": 38.5,
+      "visits_recorded": 16,
+      "confidence": "high"
     },
     {
       "vessel_name": "EVER BLINK",
