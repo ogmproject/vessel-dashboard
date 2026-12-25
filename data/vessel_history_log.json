@@ -4203,8 +4203,8 @@
     "vessel_name": "YM EFFICIENCY",
     "terminal": "TL",
     "arrival": "2026-12-24T15:12:00",
-    "departure": null,
-    "recorded_at": "2026-12-24T08:23:40.329445"
+    "departure": "2026-12-26T00:18:00",
+    "recorded_at": "2026-12-25T18:00:57.758177"
   },
   {
     "vessel_name": "EVER BOOMY",
@@ -4217,8 +4217,8 @@
     "vessel_name": "WAN HAI 352",
     "terminal": "TL",
     "arrival": "2026-12-24T16:10:00",
-    "departure": null,
-    "recorded_at": "2026-12-24T09:31:02.737334"
+    "departure": "2026-12-26T00:50:00",
+    "recorded_at": "2026-12-25T18:00:57.758177"
   },
   {
     "vessel_name": "SINAR SULAWESI",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:30:54+00:00",
+  "generated_at": "2026-12-25T18:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,7 +13,7 @@
         "name": "I3 - SEASPAN YINGKOU",
         "code": "0032-046S / 0032-046N",
         "atb": "25/12/2026 11:40",
-        "etd": "27/12/2026 23:00",
+        "etd": "27/12/2026 00:10",
         "verified": false
       },
       {
@@ -234,40 +234,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "WAN HAI 352",
-        "code": "WA52009",
-        "voyage": "S049        / N050",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "24/12/2026 16:10",
-        "etd": "26/12/2026 01:00"
-      },
-      {
-        "name": "YM EFFICIENCY",
-        "code": "YMYM073",
-        "voyage": "210S         / 210N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "atb": "24/12/2026 15:12",
-        "etd": "25/12/2026 23:30"
-      },
-      {
-        "name": "454",
-        "code": "455",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "voyage": "WAN HAI 352 / WA52009",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "S049",
-        "code": "N050",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "voyage": "YM EFFICIENCY / YMYM073",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "HALLEY",
@@ -368,7 +335,26 @@
         "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "WAN HAI 352",
+        "code": "WA52009",
+        "voyage": "S049        / N050",
+        "type": "INTERNATIONAL",
+        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
+        "atb": "24/12/2026 16:10",
+        "atd": "26/12/2026 00:50"
+      },
+      {
+        "name": "YM EFFICIENCY",
+        "code": "YMYM073",
+        "voyage": "210S         / 210N",
+        "type": "INTERNATIONAL",
+        "carrier": "PT.YANG MING SHIPPING INDONESIA",
+        "atb": "24/12/2026 15:12",
+        "atd": "26/12/2026 00:18"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
