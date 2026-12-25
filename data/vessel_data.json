@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:01:00+00:00",
+  "generated_at": "2026-12-25T11:30:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -261,9 +261,9 @@
         "etd": "25/12/2026 21:00"
       },
       {
-        "name": "6226",
-        "code": "6226",
-        "carrier": "PT. TEMAS SHIPPING",
+        "name": "454",
+        "code": "455",
+        "carrier": "PT PBM TANTOKARYA UTAMA",
         "voyage": "WAN HAI 352 / WA52009",
         "type": "INTERNATIONAL"
       },
