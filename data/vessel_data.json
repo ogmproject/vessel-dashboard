@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-25T05:01:03+00:00",
+  "generated_at": "2026-12-25T05:31:10+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I2 - HUA YUAN FU JIAN",
+        "code": "CS2100S / CS2110N",
+        "atb": "25/12/2026 12:15",
+        "etd": "26/12/2026 16:30",
+        "verified": false
+      },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "107S / 107N",
@@ -19,16 +26,6 @@
         "openstack": "18/12/2026 02:00",
         "closeC": "22/12/2026 20:00",
         "closeD": "22/12/2026 23:00",
-        "verified": false
-      },
-      {
-        "name": "HUA YUAN FU JIAN",
-        "code": "CS2100S / CS2110N",
-        "eta": "24/12/2026 08:00",
-        "etd": "26/12/2026 16:30",
-        "openstack": "14/12/2026 01:00",
-        "closeC": "18/12/2026 19:00",
-        "closeD": "18/12/2026 22:00",
         "verified": false
       },
       {
