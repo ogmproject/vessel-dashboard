@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:00:58+00:00",
+  "generated_at": "2026-12-25T08:31:07+00:00",
   "tps": {
     "alongside": [
       {
@@ -249,7 +249,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "24/12/2026 16:10",
-        "etd": "25/12/2026 19:00"
+        "etd": "25/12/2026 21:00"
       },
       {
         "name": "YM EFFICIENCY",
@@ -282,8 +282,8 @@
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 19:00",
-        "etd": "26/12/2026 19:00",
+        "etb": "25/12/2026 23:00",
+        "etd": "26/12/2026 23:00",
         "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 00:00"
       },
@@ -292,8 +292,8 @@
         "code": "HALY012",
         "voyage": "018N         / 019W",
         "type": "INTERNATIONAL",
-        "etb": "25/12/2026 20:00",
-        "etd": "26/12/2026 23:00",
+        "etb": "25/12/2026 23:00",
+        "etd": "27/12/2026 02:00",
         "openstack": "17/12/2026 16:00",
         "closeC": "24/12/2026 01:00"
       },
@@ -352,6 +352,27 @@
         "etd": "30/12/2026 03:00",
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 12:00"
+      },
+      {
+        "name": "MCC ANDALAS",
+        "code": "MCAN001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "etb": "30/12/2026 12:00",
+        "etd": "31/12/2026 12:00",
+        "openstack": "25/12/2026 12:00",
+        "closeC": "30/12/2026 07:00"
+      },
+      {
+        "name": "HUA DA 617",
+        "code": "HUD7003",
+        "voyage": "014E         / 015W",
+        "type": "INTERNATIONAL",
+        "etb": "31/12/2026 00:00",
+        "etd": "01/01/2027 00:00",
+        "openstack": "26/12/2026 00:00",
+        "closeC": "30/12/2026 19:00",
+        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
       }
     ],
     "departed": [],
