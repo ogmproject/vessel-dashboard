@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:30:56+00:00",
+  "generated_at": "2026-12-25T17:01:04+00:00",
   "tps": {
     "alongside": [
       {
@@ -27,7 +27,7 @@
         "name": "I1 - SINAR SULAWESI",
         "code": "107S / 107N",
         "atb": "25/12/2026 08:20",
-        "etd": "27/12/2026 06:00",
+        "etd": "28/12/2026 06:00",
         "verified": false
       }
     ],
@@ -229,23 +229,6 @@
         "name": "ES TREASURE",
         "berth": "22/12/2026 15:02",
         "dep": "24/12/2026 00:13"
-      },
-      {
-        "name": "EVER BUILD",
-        "berth": "22/12/2026 16:00",
-        "dep": "23/12/2026 17:35",
-        "mmsi": "370616000",
-        "imo": "9790062"
-      },
-      {
-        "name": "EVER ORIENT",
-        "berth": "22/12/2026 19:00",
-        "dep": "23/12/2026 15:20"
-      },
-      {
-        "name": "CHANTISA BHUM",
-        "berth": "21/12/2026 22:15",
-        "dep": "23/12/2026 15:00"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
