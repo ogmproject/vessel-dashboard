@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:30:51.691283",
+  "generated_at": "2026-12-25T23:00:57.093855",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -893,17 +893,6 @@
       "confidence": "medium"
     },
     {
-      "vessel_name": "HALLEY",
-      "terminal": "TL",
-      "last_arrival": "2026-12-15T19:20:00",
-      "predicted_next_arrival": "2027-01-19T05:51:40",
-      "avg_interval_days": 34.4,
-      "interval_stddev_days": 1.4,
-      "avg_dwelling_hours": 24.4,
-      "visits_recorded": 4,
-      "confidence": "high"
-    },
-    {
       "vessel_name": "CMA CGM FORT DIAMANT",
       "terminal": "TPS",
       "last_arrival": "2026-12-13T17:20:00",
@@ -1012,6 +1001,17 @@
       "avg_dwelling_hours": 15.9,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "HALLEY",
+      "terminal": "TL",
+      "last_arrival": "2026-12-26T05:43:00",
+      "predicted_next_arrival": "2027-01-23T16:12:30",
+      "avg_interval_days": 28.4,
+      "interval_stddev_days": 10.5,
+      "avg_dwelling_hours": 24.4,
+      "visits_recorded": 5,
+      "confidence": "medium"
     },
     {
       "vessel_name": "KMTC YOKOHAMA",
