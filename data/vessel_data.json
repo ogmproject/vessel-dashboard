@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:30:55+00:00",
+  "generated_at": "2026-12-25T08:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -304,7 +304,7 @@
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
         "etb": "26/12/2026 21:00",
-        "etd": "27/12/2026 21:00",
+        "etd": "27/12/2026 21:01",
         "openstack": "21/12/2026 21:00",
         "closeC": "25/12/2026 09:00"
       },
