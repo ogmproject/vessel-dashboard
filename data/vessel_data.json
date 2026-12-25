@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:30:53+00:00",
+  "generated_at": "2026-12-25T15:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -259,7 +259,7 @@
         "type": "INTERNATIONAL",
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "24/12/2026 16:10",
-        "etd": "25/12/2026 23:59"
+        "etd": "26/12/2026 01:00"
       },
       {
         "name": "YM EFFICIENCY",
@@ -268,12 +268,12 @@
         "type": "INTERNATIONAL",
         "carrier": "PT.YANG MING SHIPPING INDONESIA",
         "atb": "24/12/2026 15:12",
-        "etd": "26/12/2026 01:00"
+        "etd": "26/12/2026 00:00"
       },
       {
-        "name": "454",
-        "code": "455",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
+        "name": "6226",
+        "code": "6226",
+        "carrier": "PT. TEMAS SHIPPING",
         "voyage": "WAN HAI 352 / WA52009",
         "type": "INTERNATIONAL"
       },
@@ -287,25 +287,25 @@
     ],
     "schedule": [
       {
+        "name": "HALLEY",
+        "code": "HALY012",
+        "voyage": "018N         / 019W",
+        "type": "INTERNATIONAL",
+        "etb": "26/12/2026 02:00",
+        "etd": "27/12/2026 05:00",
+        "openstack": "17/12/2026 16:00",
+        "closeC": "24/12/2026 01:00"
+      },
+      {
         "name": "EVER BURLY",
         "code": "EVLY009",
         "voyage": "S096         / N096",
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "25/12/2026 23:00",
-        "etd": "26/12/2026 23:00",
+        "etb": "26/12/2026 03:00",
+        "etd": "27/12/2026 03:00",
         "openstack": "20/12/2026 14:00",
         "closeC": "25/12/2026 00:00"
-      },
-      {
-        "name": "HALLEY",
-        "code": "HALY012",
-        "voyage": "018N         / 019W",
-        "type": "INTERNATIONAL",
-        "etb": "25/12/2026 23:00",
-        "etd": "27/12/2026 02:00",
-        "openstack": "17/12/2026 16:00",
-        "closeC": "24/12/2026 01:00"
       },
       {
         "name": "INTERASIA MOMENTUM",
@@ -316,7 +316,7 @@
         "etb": "26/12/2026 21:00",
         "etd": "27/12/2026 21:01",
         "openstack": "21/12/2026 21:00",
-        "closeC": "25/12/2026 09:00"
+        "closeC": "26/12/2026 00:00"
       },
       {
         "name": "WANTAI",
