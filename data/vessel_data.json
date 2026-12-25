@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-25T05:31:10+00:00",
+  "generated_at": "2026-12-25T06:00:59+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - CAPTAIN THANASIS I",
+        "code": "HV652R / HV652R",
+        "atb": "25/12/2026 12:30",
+        "etd": "26/12/2026 06:30",
+        "verified": false
+      },
+      {
+        "name": "I3 - SEASPAN YINGKOU",
+        "code": "0032-046S / 0032-046N",
+        "atb": "25/12/2026 11:40",
+        "etd": "26/12/2026 14:30",
+        "verified": false
+      },
       {
         "name": "I2 - HUA YUAN FU JIAN",
         "code": "CS2100S / CS2110N",
@@ -19,16 +33,6 @@
     ],
     "schedule": [
       {
-        "name": "CAPTAIN THANASIS I",
-        "code": "HV652R / HV652R",
-        "eta": "23/12/2026 02:00",
-        "etd": "26/12/2026 06:30",
-        "openstack": "18/12/2026 02:00",
-        "closeC": "22/12/2026 20:00",
-        "closeD": "22/12/2026 23:00",
-        "verified": false
-      },
-      {
         "name": "BRIGHT COSMOS",
         "code": "037S / 037N",
         "eta": "24/12/2026 10:00",
@@ -36,16 +40,6 @@
         "openstack": "19/12/2026 10:00",
         "closeC": "24/12/2026 04:00",
         "closeD": "24/12/2026 07:00",
-        "verified": false
-      },
-      {
-        "name": "SEASPAN YINGKOU",
-        "code": "0032-046S / 0032-046N",
-        "eta": "25/12/2026 06:00",
-        "etd": "26/12/2026 14:30",
-        "openstack": "20/12/2026 06:00",
-        "closeC": "25/12/2026 00:00",
-        "closeD": "25/12/2026 03:00",
         "verified": false
       },
       {

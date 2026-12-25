@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:31:10.711927",
+  "generated_at": "2026-12-25T06:00:59.512949",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1142,6 +1142,17 @@
       "avg_interval_days": 51.4,
       "interval_stddev_days": 47.4,
       "avg_dwelling_hours": 21.0,
+      "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "CAPTAIN THANASIS I",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-25T12:30:00",
+      "predicted_next_arrival": "2027-02-23T14:10:00",
+      "avg_interval_days": 60.1,
+      "interval_stddev_days": 55.2,
+      "avg_dwelling_hours": 18.5,
       "visits_recorded": 3,
       "confidence": "medium"
     }

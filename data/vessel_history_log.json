@@ -4228,10 +4228,24 @@
     "recorded_at": "2026-12-25T02:00:58.195495"
   },
   {
+    "vessel_name": "SEASPAN YINGKOU",
+    "terminal": "TPS",
+    "arrival": "2026-12-25T11:40:00",
+    "departure": null,
+    "recorded_at": "2026-12-25T06:00:59.512949"
+  },
+  {
     "vessel_name": "HUA YUAN FU JIAN",
     "terminal": "TPS",
     "arrival": "2026-12-25T12:15:00",
     "departure": null,
     "recorded_at": "2026-12-25T05:31:10.711927"
+  },
+  {
+    "vessel_name": "CAPTAIN THANASIS I",
+    "terminal": "TPS",
+    "arrival": "2026-12-25T12:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-25T06:00:59.512949"
   }
 ]
