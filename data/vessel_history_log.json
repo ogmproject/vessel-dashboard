@@ -4182,8 +4182,8 @@
     "vessel_name": "SONGA SUCCESS",
     "terminal": "TPS",
     "arrival": "2026-12-23T19:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-23T13:01:03.864011"
+    "departure": "2026-12-25T10:27:00",
+    "recorded_at": "2026-12-25T03:30:52.224270"
   },
   {
     "vessel_name": "ANL KOKODA",
@@ -4210,8 +4210,8 @@
     "vessel_name": "EVER BOOMY",
     "terminal": "TPS",
     "arrival": "2026-12-24T15:33:00",
-    "departure": null,
-    "recorded_at": "2026-12-24T09:00:57.751370"
+    "departure": "2026-12-25T10:07:00",
+    "recorded_at": "2026-12-25T03:30:52.224270"
   },
   {
     "vessel_name": "WAN HAI 352",
