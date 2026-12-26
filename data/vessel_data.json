@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:00:55+00:00",
+  "generated_at": "2026-12-26T07:31:02+00:00",
   "tps": {
     "alongside": [
       {
@@ -341,6 +341,16 @@
         "etd": "01/01/2027 00:00",
         "openstack": "26/12/2026 00:00",
         "closeC": "30/12/2026 19:00"
+      },
+      {
+        "name": "ERASMUS JUSTICE",
+        "code": "ERJU010",
+        "voyage": "016S         / 016N",
+        "type": "INTERNATIONAL",
+        "etb": "31/12/2026 16:00",
+        "etd": "01/01/2027 02:30",
+        "openstack": "26/12/2026 16:00",
+        "closeC": "31/12/2026 03:00"
       }
     ],
     "departed": [
