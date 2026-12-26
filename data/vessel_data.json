@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:00:57+00:00",
+  "generated_at": "2026-12-26T18:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,14 +13,14 @@
         "name": "I2 - SITC BATANGAS",
         "code": "2624S / 2625N",
         "atb": "26/12/2026 20:55",
-        "etd": "27/12/2026 11:00",
+        "etd": "27/12/2026 10:00",
         "verified": false
       },
       {
         "name": "I1 - SINAR SULAWESI",
         "code": "107S / 107N",
         "atb": "25/12/2026 08:20",
-        "etd": "27/12/2026 08:30",
+        "etd": "27/12/2026 09:00",
         "verified": false
       }
     ],
