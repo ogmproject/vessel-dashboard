@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:30:52+00:00",
+  "generated_at": "2026-12-26T11:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,13 +14,6 @@
         "code": "0032-046S / 0032-046N",
         "atb": "25/12/2026 11:40",
         "etd": "26/12/2026 22:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - HUA YUAN FU JIAN",
-        "code": "CS2100S / CS2110N",
-        "atb": "25/12/2026 12:15",
-        "etd": "26/12/2026 18:00",
         "verified": false
       },
       {
@@ -208,6 +201,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "HUA YUAN FU JIAN",
+        "berth": "25/12/2026 12:15",
+        "dep": "26/12/2026 17:37"
+      },
       {
         "name": "CAPTAIN THANASIS I",
         "berth": "25/12/2026 12:30",
