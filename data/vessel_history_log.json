@@ -4268,5 +4268,12 @@
     "arrival": "2026-12-26T15:07:00",
     "departure": null,
     "recorded_at": "2026-12-26T08:15:40.495863"
+  },
+  {
+    "vessel_name": "SITC BATANGAS",
+    "terminal": "TPS",
+    "arrival": "2026-12-26T20:55:00",
+    "departure": null,
+    "recorded_at": "2026-12-26T14:30:52.872945"
   }
 ]
