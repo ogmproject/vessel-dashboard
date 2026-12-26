@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:01:00+00:00",
+  "generated_at": "2026-12-26T17:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -360,15 +360,6 @@
         "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
         "atb": "24/12/2026 16:10",
         "atd": "26/12/2026 00:50"
-      },
-      {
-        "name": "YM EFFICIENCY",
-        "code": "YMYM073",
-        "voyage": "210S         / 210N",
-        "type": "INTERNATIONAL",
-        "carrier": "PT.YANG MING SHIPPING INDONESIA",
-        "atb": "24/12/2026 15:12",
-        "atd": "26/12/2026 00:18"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
