@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:30:45+00:00",
+  "generated_at": "2026-12-26T23:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -228,7 +228,7 @@
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 12:00"
+        "etd": "27/12/2026 15:00"
       },
       {
         "name": "HALLEY",
@@ -283,8 +283,8 @@
         "code": "MEAI032",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "27/12/2026 10:00",
-        "etd": "28/12/2026 16:00",
+        "etb": "27/12/2026 12:00",
+        "etd": "28/12/2026 20:00",
         "openstack": "21/12/2026 04:00",
         "closeC": "26/12/2026 11:00"
       },
@@ -294,8 +294,8 @@
         "voyage": "E079         / W080",
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "27/12/2026 14:00",
-        "etd": "28/12/2026 14:00",
+        "etb": "27/12/2026 17:00",
+        "etd": "28/12/2026 17:00",
         "openstack": "21/12/2026 21:00",
         "closeC": "25/12/2026 09:00"
       },
