@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:00:57+00:00",
+  "generated_at": "2026-12-26T05:30:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -240,7 +240,7 @@
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 06:00"
+        "etd": "27/12/2026 08:00"
       },
       {
         "name": "HALLEY",
@@ -294,8 +294,8 @@
         "voyage": "E079         / W080",
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "27/12/2026 08:00",
-        "etd": "28/12/2026 08:00",
+        "etb": "27/12/2026 10:00",
+        "etd": "28/12/2026 10:00",
         "openstack": "21/12/2026 21:00",
         "closeC": "25/12/2026 09:00"
       },
