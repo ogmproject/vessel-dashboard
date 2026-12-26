@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:30:57+00:00",
+  "generated_at": "2026-12-26T17:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -20,7 +20,7 @@
         "name": "I1 - SINAR SULAWESI",
         "code": "107S / 107N",
         "atb": "25/12/2026 08:20",
-        "etd": "27/12/2026 08:00",
+        "etd": "27/12/2026 08:30",
         "verified": false
       }
     ],
@@ -225,16 +225,6 @@
         "name": "INFERRO",
         "berth": "24/12/2026 03:05",
         "dep": "25/12/2026 05:50"
-      },
-      {
-        "name": "ANL KOKODA",
-        "berth": "23/12/2026 20:10",
-        "dep": "24/12/2026 12:14"
-      },
-      {
-        "name": "ES TREASURE",
-        "berth": "22/12/2026 15:02",
-        "dep": "24/12/2026 00:13"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
