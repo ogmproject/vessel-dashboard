@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:30:49.677101",
+  "generated_at": "2026-12-26T22:00:56.676985",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -77,17 +77,6 @@
       "avg_dwelling_hours": 12.7,
       "visits_recorded": 5,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "WAN HAI 375",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-01T09:30:00",
-      "predicted_next_arrival": "2026-12-07T03:30:00",
-      "avg_interval_days": 35.8,
-      "interval_stddev_days": 13.5,
-      "avg_dwelling_hours": 24.5,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "MSC SPARKLE III",
@@ -1121,6 +1110,17 @@
       "interval_stddev_days": 16.5,
       "avg_dwelling_hours": 27.4,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "WAN HAI 375",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-27T04:45:00",
+      "predicted_next_arrival": "2027-02-07T15:10:00",
+      "avg_interval_days": 42.4,
+      "interval_stddev_days": 14.5,
+      "avg_dwelling_hours": 24.5,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
