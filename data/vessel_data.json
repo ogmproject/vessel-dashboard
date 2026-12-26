@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:30:52+00:00",
+  "generated_at": "2026-12-26T15:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "2611S / 2611N",
         "atb": "26/12/2026 15:07",
         "etd": "27/12/2026 02:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - SEASPAN YINGKOU",
-        "code": "0032-046S / 0032-046N",
-        "atb": "25/12/2026 11:40",
-        "etd": "26/12/2026 22:00",
         "verified": false
       },
       {
@@ -196,6 +189,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "SEASPAN YINGKOU",
+        "berth": "25/12/2026 11:40",
+        "dep": "26/12/2026 21:42"
+      },
       {
         "name": "HUA YUAN FU JIAN",
         "berth": "25/12/2026 12:15",

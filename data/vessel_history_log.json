@@ -4231,8 +4231,8 @@
     "vessel_name": "SEASPAN YINGKOU",
     "terminal": "TPS",
     "arrival": "2026-12-25T11:40:00",
-    "departure": null,
-    "recorded_at": "2026-12-25T06:00:59.512949"
+    "departure": "2026-12-26T21:42:00",
+    "recorded_at": "2026-12-26T15:00:56.080652"
   },
   {
     "vessel_name": "HUA YUAN FU JIAN",
