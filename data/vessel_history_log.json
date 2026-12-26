@@ -4254,5 +4254,12 @@
     "arrival": "2026-12-26T05:43:00",
     "departure": null,
     "recorded_at": "2026-12-25T23:00:57.093855"
+  },
+  {
+    "vessel_name": "EVER BURLY",
+    "terminal": "TL",
+    "arrival": "2026-12-26T07:12:00",
+    "departure": null,
+    "recorded_at": "2026-12-26T00:30:50.210246"
   }
 ]

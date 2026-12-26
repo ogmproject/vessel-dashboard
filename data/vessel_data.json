@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:01:01+00:00",
+  "generated_at": "2026-12-26T00:30:50+00:00",
   "tps": {
     "alongside": [
       {
@@ -236,6 +236,15 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "atb": "26/12/2026 07:12",
+        "etd": "27/12/2026 06:00"
+      },
+      {
         "name": "HALLEY",
         "code": "HALY012",
         "voyage": "018N         / 019W",
@@ -244,23 +253,19 @@
         "etd": "27/12/2026 08:00"
       },
       {
-        "name": "HALLEY",
-        "code": "HALY012",
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "type": "INTERNATIONAL"
+      },
+      {
+        "name": "S096",
+        "code": "N096",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "voyage": "HALLEY / HALY012",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "etb": "26/12/2026 06:30",
-        "etd": "27/12/2026 06:00",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "25/12/2026 00:00"
-      },
       {
         "name": "INTERASIA MOMENTUM",
         "code": "INUM001",
