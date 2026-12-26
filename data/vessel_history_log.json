@@ -4245,8 +4245,8 @@
     "vessel_name": "CAPTAIN THANASIS I",
     "terminal": "TPS",
     "arrival": "2026-12-25T12:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-25T06:00:59.512949"
+    "departure": "2026-12-26T11:10:00",
+    "recorded_at": "2026-12-26T04:30:51.641814"
   },
   {
     "vessel_name": "HALLEY",
