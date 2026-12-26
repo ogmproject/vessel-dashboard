@@ -4266,8 +4266,8 @@
     "vessel_name": "KMTC INCHEON",
     "terminal": "TPS",
     "arrival": "2026-12-26T15:07:00",
-    "departure": null,
-    "recorded_at": "2026-12-26T08:15:40.495863"
+    "departure": "2026-12-27T00:51:00",
+    "recorded_at": "2026-12-26T18:00:57.862716"
   },
   {
     "vessel_name": "SITC BATANGAS",
@@ -4275,5 +4275,12 @@
     "arrival": "2026-12-26T20:55:00",
     "departure": null,
     "recorded_at": "2026-12-26T14:30:52.872945"
+  },
+  {
+    "vessel_name": "EVER CONSIST",
+    "terminal": "TPS",
+    "arrival": "2026-12-27T00:45:00",
+    "departure": null,
+    "recorded_at": "2026-12-26T18:00:57.862716"
   }
 ]

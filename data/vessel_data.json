@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T17:30:48+00:00",
+  "generated_at": "2026-12-26T18:00:57+00:00",
   "tps": {
     "alongside": [
       {
-        "name": "I4 - KMTC INCHEON",
-        "code": "2611S / 2611N",
-        "atb": "26/12/2026 15:07",
-        "etd": "27/12/2026 00:30",
+        "name": "I3 - EVER CONSIST",
+        "code": "0567-073S / 0567-073N",
+        "atb": "27/12/2026 00:45",
+        "etd": "27/12/2026 14:00",
         "verified": false
       },
       {
@@ -33,16 +33,6 @@
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 12:00",
         "closeD": "26/12/2026 15:00",
-        "verified": false
-      },
-      {
-        "name": "EVER CONSIST",
-        "code": "0567-073S / 0567-073N",
-        "eta": "27/12/2026 00:01",
-        "etd": "27/12/2026 14:00",
-        "openstack": "21/12/2026 22:00",
-        "closeC": "26/12/2026 16:00",
-        "closeD": "26/12/2026 19:00",
         "verified": false
       },
       {
@@ -189,6 +179,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "KMTC INCHEON",
+        "berth": "26/12/2026 15:07",
+        "dep": "27/12/2026 00:51"
+      },
       {
         "name": "SEASPAN YINGKOU",
         "berth": "25/12/2026 11:40",
@@ -351,17 +346,7 @@
         "closeC": "31/12/2026 03:00"
       }
     ],
-    "departed": [
-      {
-        "name": "WAN HAI 352",
-        "code": "WA52009",
-        "voyage": "S049        / N050",
-        "type": "INTERNATIONAL",
-        "carrier": "WAN HAI LINES SINGAPORE PTE LTD",
-        "atb": "24/12/2026 16:10",
-        "atd": "26/12/2026 00:50"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
