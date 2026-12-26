@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-26T08:01:01+00:00",
+  "generated_at": "2026-12-26T08:15:40+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - KMTC INCHEON",
+        "code": "2611S / 2611N",
+        "atb": "26/12/2026 15:07",
+        "etd": "27/12/2026 06:00",
+        "verified": false
+      },
       {
         "name": "I3 - SEASPAN YINGKOU",
         "code": "0032-046S / 0032-046N",
@@ -65,16 +72,6 @@
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 12:00",
         "closeD": "26/12/2026 15:00",
-        "verified": false
-      },
-      {
-        "name": "KMTC INCHEON",
-        "code": "2611S / 2611N",
-        "eta": "26/12/2026 18:00",
-        "etd": "27/12/2026 06:00",
-        "openstack": "21/12/2026 12:00",
-        "closeC": "26/12/2026 06:00",
-        "closeD": "26/12/2026 09:00",
         "verified": false
       },
       {

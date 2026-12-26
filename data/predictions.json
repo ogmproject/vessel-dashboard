@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:01:01.542660",
+  "generated_at": "2026-12-26T08:15:40.495863",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -120,17 +120,6 @@
       "interval_stddev_days": 11.2,
       "avg_dwelling_hours": 24.4,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "KMTC INCHEON",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-19T17:20:00",
-      "predicted_next_arrival": "2026-12-21T03:30:00",
-      "avg_interval_days": 31.4,
-      "interval_stddev_days": 2.5,
-      "avg_dwelling_hours": 13.9,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1087,6 +1076,17 @@
       "avg_interval_days": 37.5,
       "interval_stddev_days": 2.7,
       "avg_dwelling_hours": 20.8,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "KMTC INCHEON",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-26T15:07:00",
+      "predicted_next_arrival": "2027-01-28T21:09:20",
+      "avg_interval_days": 33.3,
+      "interval_stddev_days": 3.3,
+      "avg_dwelling_hours": 13.9,
       "visits_recorded": 4,
       "confidence": "medium"
     },

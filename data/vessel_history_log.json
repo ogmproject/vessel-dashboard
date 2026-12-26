@@ -4261,5 +4261,12 @@
     "arrival": "2026-12-26T07:12:00",
     "departure": null,
     "recorded_at": "2026-12-26T00:30:50.210246"
+  },
+  {
+    "vessel_name": "KMTC INCHEON",
+    "terminal": "TPS",
+    "arrival": "2026-12-26T15:07:00",
+    "departure": null,
+    "recorded_at": "2026-12-26T08:15:40.495863"
   }
 ]
