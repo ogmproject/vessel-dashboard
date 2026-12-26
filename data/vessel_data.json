@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:30:51+00:00",
+  "generated_at": "2026-12-26T10:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -177,6 +177,16 @@
         "verified": false
       },
       {
+        "name": "EVER BEFIT",
+        "code": "1219-083B / 1219-083B",
+        "eta": "30/12/2026 16:00",
+        "etd": "31/12/2026 23:30",
+        "openstack": "25/12/2026 16:00",
+        "closeC": "30/12/2026 10:00",
+        "closeD": "30/12/2026 13:00",
+        "verified": false
+      },
+      {
         "name": "SIMAG SHANGHAI",
         "code": "2702S / 2702S",
         "eta": "31/12/2026 01:00",
@@ -184,6 +194,16 @@
         "openstack": "26/12/2026 01:00",
         "closeC": "30/12/2026 19:00",
         "closeD": "30/12/2026 22:00",
+        "verified": false
+      },
+      {
+        "name": "AS CASPRIA",
+        "code": "383S / 383N",
+        "eta": "01/01/2027 21:00",
+        "etd": "03/01/2027 04:30",
+        "openstack": "27/12/2026 21:00",
+        "closeC": "01/01/2027 15:00",
+        "closeD": "01/01/2027 18:00",
         "verified": false
       }
     ],
