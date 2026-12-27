@@ -4259,8 +4259,8 @@
     "vessel_name": "EVER BURLY",
     "terminal": "TL",
     "arrival": "2026-12-26T07:12:00",
-    "departure": null,
-    "recorded_at": "2026-12-26T00:30:50.210246"
+    "departure": "2026-12-27T22:12:00",
+    "recorded_at": "2026-12-27T15:30:53.609138"
   },
   {
     "vessel_name": "KMTC INCHEON",

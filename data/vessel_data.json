@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:00:59+00:00",
+  "generated_at": "2026-12-27T15:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -231,11 +231,6 @@
         "code": "MEAI032",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE"
-      },
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -317,6 +312,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "EVER BURLY",
+        "code": "EVLY009",
+        "voyage": "S096         / N096",
+        "type": "INTERNATIONAL",
+        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
+        "atb": "26/12/2026 07:12",
+        "atd": "27/12/2026 22:12"
+      },
       {
         "name": "HALLEY",
         "code": "HALY012",
