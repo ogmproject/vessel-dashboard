@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:00:55+00:00",
+  "generated_at": "2026-12-27T12:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -28,8 +28,8 @@
       {
         "name": "BRIGHT COSMOS",
         "code": "037S / 037N",
-        "eta": "27/12/2026 21:00",
-        "etd": "28/12/2026 13:00",
+        "eta": "27/12/2026 22:00",
+        "etd": "28/12/2026 16:30",
         "openstack": "19/12/2026 10:00",
         "closeC": "24/12/2026 04:00",
         "closeD": "24/12/2026 07:00",
@@ -312,8 +312,7 @@
         "etb": "31/12/2026 16:00",
         "etd": "01/01/2027 02:30",
         "openstack": "26/12/2026 16:00",
-        "closeC": "31/12/2026 03:00",
-        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
+        "closeC": "31/12/2026 03:00"
       }
     ],
     "departed": [
