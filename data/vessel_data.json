@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:00:59+00:00",
+  "generated_at": "2026-12-27T08:30:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -8,19 +8,16 @@
         "atb": "27/12/2026 04:45",
         "etd": "27/12/2026 18:00",
         "verified": false
+      },
+      {
+        "name": "I1 - HONG TAI 656",
+        "code": "651S / 651S",
+        "atb": "27/12/2026 14:55",
+        "etd": "28/12/2026 12:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "HONG TAI 656",
-        "code": "651S / 651S",
-        "eta": "27/12/2026 14:00",
-        "etd": "28/12/2026 12:00",
-        "openstack": "21/12/2026 06:30",
-        "closeC": "26/12/2026 00:00",
-        "closeD": "26/12/2026 03:00",
-        "verified": false
-      },
       {
         "name": "NIKEN",
         "code": "650S / 652N",
@@ -224,7 +221,7 @@
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 17:00"
+        "etd": "27/12/2026 19:00"
       },
       {
         "name": "EVER BURLY",
