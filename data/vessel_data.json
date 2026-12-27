@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:30:51+00:00",
+  "generated_at": "2026-12-27T13:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -126,6 +126,16 @@
         "verified": false
       },
       {
+        "name": "CMA CGM POINTE DU PITON",
+        "code": "KCS0D0S / KCS0E0N",
+        "eta": "01/01/2027 20:00",
+        "etd": "03/01/2027 16:30",
+        "openstack": "27/12/2026 20:00",
+        "closeC": "01/01/2027 14:00",
+        "closeD": "01/01/2027 17:00",
+        "verified": false
+      },
+      {
         "name": "AS CASPRIA",
         "code": "383S / 383N",
         "eta": "01/01/2027 21:00",
@@ -215,15 +225,6 @@
         "carrier": "PT. MERATUS LINE",
         "atb": "27/12/2026 17:00",
         "etd": "28/12/2026 23:00"
-      },
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 21:00"
       },
       {
         "name": "MERATUS KAIMANA",
