@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:01:13.359992",
+  "generated_at": "2026-12-27T16:31:00.490208",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -130,17 +130,6 @@
       "avg_interval_days": 26.6,
       "interval_stddev_days": 3.7,
       "avg_dwelling_hours": 11.3,
-      "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "BRIGHT COSMOS",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-06T06:20:00",
-      "predicted_next_arrival": "2026-12-25T17:57:40",
-      "avg_interval_days": 19.5,
-      "interval_stddev_days": 2.2,
-      "avg_dwelling_hours": 11.2,
       "visits_recorded": 4,
       "confidence": "medium"
     },
@@ -748,6 +737,17 @@
       "avg_dwelling_hours": 13.8,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "BRIGHT COSMOS",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-27T23:00:00",
+      "predicted_next_arrival": "2027-01-16T23:53:15",
+      "avg_interval_days": 20.0,
+      "interval_stddev_days": 2.1,
+      "avg_dwelling_hours": 11.2,
+      "visits_recorded": 5,
+      "confidence": "medium"
     },
     {
       "vessel_name": "EVER CHASTE",
