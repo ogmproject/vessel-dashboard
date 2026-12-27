@@ -4287,8 +4287,8 @@
     "vessel_name": "WAN HAI 375",
     "terminal": "TPS",
     "arrival": "2026-12-27T04:45:00",
-    "departure": null,
-    "recorded_at": "2026-12-26T22:00:56.676985"
+    "departure": "2026-12-27T18:20:00",
+    "recorded_at": "2026-12-27T11:31:06.069366"
   },
   {
     "vessel_name": "HONG TAI 656",
