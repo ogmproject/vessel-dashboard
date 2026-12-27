@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:52:52+00:00",
+  "generated_at": "2026-12-27T10:00:54+00:00",
   "tps": {
     "alongside": [
       {
@@ -42,7 +42,7 @@
         "name": "BRIGHT COSMOS",
         "code": "037S / 037N",
         "eta": "27/12/2026 21:00",
-        "etd": "28/12/2026 11:00",
+        "etd": "28/12/2026 13:00",
         "openstack": "19/12/2026 10:00",
         "closeC": "24/12/2026 04:00",
         "closeD": "24/12/2026 07:00",
@@ -215,6 +215,14 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI032",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "27/12/2026 17:00",
+        "etd": "28/12/2026 23:00"
+      },
+      {
         "name": "EVER BURLY",
         "code": "EVLY009",
         "voyage": "S096         / N096",
@@ -222,6 +230,12 @@
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
         "etd": "27/12/2026 19:00"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI032",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE"
       },
       {
         "name": "EVER BURLY",
@@ -240,16 +254,6 @@
         "etd": "28/12/2026 03:00",
         "openstack": "22/12/2026 01:00",
         "closeC": "26/12/2026 23:00"
-      },
-      {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI032",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "etb": "27/12/2026 17:00",
-        "etd": "28/12/2026 23:00",
-        "openstack": "21/12/2026 04:00",
-        "closeC": "26/12/2026 11:00"
       },
       {
         "name": "INTERASIA MOMENTUM",
