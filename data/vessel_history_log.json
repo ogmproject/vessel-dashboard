@@ -4280,8 +4280,8 @@
     "vessel_name": "EVER CONSIST",
     "terminal": "TPS",
     "arrival": "2026-12-27T00:45:00",
-    "departure": null,
-    "recorded_at": "2026-12-26T18:00:57.862716"
+    "departure": "2026-12-27T13:15:00",
+    "recorded_at": "2026-12-27T06:30:49.950616"
   },
   {
     "vessel_name": "WAN HAI 375",

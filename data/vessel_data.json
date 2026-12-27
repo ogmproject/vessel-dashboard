@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:00:56+00:00",
+  "generated_at": "2026-12-27T06:30:49+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,13 +7,6 @@
         "code": "S027 / N028",
         "atb": "27/12/2026 04:45",
         "etd": "27/12/2026 18:00",
-        "verified": false
-      },
-      {
-        "name": "I3 - EVER CONSIST",
-        "code": "0567-073S / 0567-073N",
-        "atb": "27/12/2026 00:45",
-        "etd": "27/12/2026 13:00",
         "verified": false
       }
     ],
@@ -161,6 +154,11 @@
     ],
     "movement": [
       {
+        "name": "EVER CONSIST",
+        "berth": "27/12/2026 00:45",
+        "dep": "27/12/2026 13:15"
+      },
+      {
         "name": "SITC BATANGAS",
         "berth": "26/12/2026 20:55",
         "dep": "27/12/2026 11:32",
@@ -236,19 +234,6 @@
     ],
     "schedule": [
       {
-        "name": "WANTAI",
-        "code": "WANT008",
-        "voyage": "2650S        / 2650N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "26/12/2026 22:00",
-        "etd": "27/12/2026 17:00",
-        "openstack": "20/12/2026 14:00",
-        "closeC": "26/12/2026 17:59",
-        "mmsi": "636024258",
-        "imo": "9168207"
-      },
-      {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",
         "voyage": "2611S        / 2611N",
@@ -264,8 +249,8 @@
         "code": "MEAI032",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "27/12/2026 12:00",
-        "etd": "28/12/2026 20:00",
+        "etb": "27/12/2026 15:00",
+        "etd": "28/12/2026 23:00",
         "openstack": "21/12/2026 04:00",
         "closeC": "26/12/2026 11:00"
       },
@@ -275,8 +260,8 @@
         "voyage": "E079         / W080",
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "etb": "27/12/2026 17:00",
-        "etd": "28/12/2026 17:00",
+        "etb": "27/12/2026 19:00",
+        "etd": "28/12/2026 19:00",
         "openstack": "21/12/2026 21:00",
         "closeC": "25/12/2026 09:00"
       },
@@ -286,10 +271,23 @@
         "voyage": "0006S        / 0006N",
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
-        "etb": "29/12/2026 04:00",
-        "etd": "30/12/2026 03:00",
+        "etb": "28/12/2026 21:00",
+        "etd": "29/12/2026 20:00",
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 20:00"
+      },
+      {
+        "name": "WANTAI",
+        "code": "WANT008",
+        "voyage": "2650S        / 2650N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "etb": "29/12/2026 01:00",
+        "etd": "29/12/2026 16:00",
+        "openstack": "20/12/2026 14:00",
+        "closeC": "26/12/2026 17:59",
+        "mmsi": "636024258",
+        "imo": "9168207"
       },
       {
         "name": "MCC ANDALAS",
@@ -319,7 +317,8 @@
         "etb": "31/12/2026 16:00",
         "etd": "01/01/2027 02:30",
         "openstack": "26/12/2026 16:00",
-        "closeC": "31/12/2026 03:00"
+        "closeC": "31/12/2026 03:00",
+        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
       }
     ],
     "departed": [
