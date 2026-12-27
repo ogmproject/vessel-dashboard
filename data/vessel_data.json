@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-27T11:31:05+00:00",
+  "generated_at": "2026-12-27T12:00:55+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - NIKEN",
+        "code": "650S / 652N",
+        "atb": "27/12/2026 17:25",
+        "etd": "28/12/2026 05:00",
+        "verified": false
+      },
       {
         "name": "I2 - SINAR SUNDA",
         "code": "254S / 254N",
@@ -18,16 +25,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "NIKEN",
-        "code": "650S / 652N",
-        "eta": "27/12/2026 16:00",
-        "etd": "28/12/2026 05:00",
-        "openstack": "22/12/2026 22:00",
-        "closeC": "27/12/2026 16:00",
-        "closeD": "27/12/2026 19:00",
-        "verified": false
-      },
       {
         "name": "BRIGHT COSMOS",
         "code": "037S / 037N",
@@ -226,7 +223,7 @@
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 19:00"
+        "etd": "27/12/2026 21:00"
       },
       {
         "name": "MERATUS KAIMANA",
@@ -241,17 +238,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "HEUNG A LINE CO., LTD.",
-        "etb": "27/12/2026 01:00",
-        "etd": "28/12/2026 03:00",
-        "openstack": "22/12/2026 01:00",
-        "closeC": "26/12/2026 23:00"
-      },
       {
         "name": "INTERASIA MOMENTUM",
         "code": "INUM001",
@@ -286,6 +272,17 @@
         "closeC": "26/12/2026 17:59",
         "mmsi": "636024258",
         "imo": "9168207"
+      },
+      {
+        "name": "TIANJIN VOYAGER",
+        "code": "TIIN021",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "HEUNG A LINE CO., LTD.",
+        "etb": "29/12/2026 18:00",
+        "etd": "30/12/2026 20:00",
+        "openstack": "22/12/2026 01:00",
+        "closeC": "26/12/2026 23:00"
       },
       {
         "name": "MCC ANDALAS",

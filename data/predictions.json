@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:31:06.069366",
+  "generated_at": "2026-12-27T12:00:55.934954",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1099,6 +1099,17 @@
       "interval_stddev_days": 2.5,
       "avg_dwelling_hours": 25.0,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "NIKEN",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-27T17:25:00",
+      "predicted_next_arrival": "2027-02-01T04:03:30",
+      "avg_interval_days": 35.4,
+      "interval_stddev_days": 0.3,
+      "avg_dwelling_hours": 16.0,
+      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
