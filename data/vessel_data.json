@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:30:48+00:00",
+  "generated_at": "2026-12-27T08:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -249,7 +249,7 @@
         "code": "MEAI032",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "27/12/2026 15:00",
+        "etb": "27/12/2026 17:00",
         "etd": "28/12/2026 23:00",
         "openstack": "21/12/2026 04:00",
         "closeC": "26/12/2026 11:00"
