@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:01:02+00:00",
+  "generated_at": "2026-12-27T05:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -229,23 +229,8 @@
         "etd": "27/12/2026 17:00"
       },
       {
-        "name": "HALLEY",
-        "code": "HALY012",
-        "voyage": "018N         / 019W",
-        "type": "INTERNATIONAL",
-        "atb": "26/12/2026 05:43",
-        "etd": "27/12/2026 11:00"
-      },
-      {
         "name": "EVER BURLY",
         "code": "EVLY009",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "S096",
-        "code": "N096",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "voyage": "HALLEY / HALY012",
         "type": "INTERNATIONAL"
       }
     ],
@@ -337,7 +322,16 @@
         "closeC": "31/12/2026 03:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "HALLEY",
+        "code": "HALY012",
+        "voyage": "018N         / 019W",
+        "type": "INTERNATIONAL",
+        "atb": "26/12/2026 05:43",
+        "atd": "27/12/2026 12:10"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }

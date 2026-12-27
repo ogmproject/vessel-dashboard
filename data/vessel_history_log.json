@@ -4252,8 +4252,8 @@
     "vessel_name": "HALLEY",
     "terminal": "TL",
     "arrival": "2026-12-26T05:43:00",
-    "departure": null,
-    "recorded_at": "2026-12-25T23:00:57.093855"
+    "departure": "2026-12-27T12:10:00",
+    "recorded_at": "2026-12-27T05:30:53.678877"
   },
   {
     "vessel_name": "EVER BURLY",
