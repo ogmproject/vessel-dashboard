@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:00:52+00:00",
+  "generated_at": "2026-12-27T04:30:48+00:00",
   "tps": {
     "alongside": [
       {
@@ -13,7 +13,7 @@
         "name": "I3 - EVER CONSIST",
         "code": "0567-073S / 0567-073N",
         "atb": "27/12/2026 00:45",
-        "etd": "27/12/2026 12:00",
+        "etd": "27/12/2026 13:00",
         "verified": false
       },
       {
@@ -21,13 +21,6 @@
         "code": "2624S / 2625N",
         "atb": "26/12/2026 20:55",
         "etd": "27/12/2026 11:00",
-        "verified": false
-      },
-      {
-        "name": "I1 - SINAR SULAWESI",
-        "code": "107S / 107N",
-        "atb": "25/12/2026 08:20",
-        "etd": "27/12/2026 09:30",
         "verified": false
       }
     ],
@@ -175,6 +168,11 @@
     ],
     "movement": [
       {
+        "name": "SINAR SULAWESI",
+        "berth": "25/12/2026 08:20",
+        "dep": "27/12/2026 10:18"
+      },
+      {
         "name": "KMTC INCHEON",
         "berth": "26/12/2026 15:07",
         "dep": "27/12/2026 00:51"
@@ -228,7 +226,7 @@
         "type": "INTERNATIONAL",
         "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
         "atb": "26/12/2026 07:12",
-        "etd": "27/12/2026 15:00"
+        "etd": "27/12/2026 17:00"
       },
       {
         "name": "HALLEY",
@@ -239,10 +237,8 @@
         "etd": "27/12/2026 11:00"
       },
       {
-        "name": "7826",
-        "code": "7826",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "EVER BURLY / EVLY009",
+        "name": "EVER BURLY",
+        "code": "EVLY009",
         "type": "INTERNATIONAL"
       },
       {
