@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:49:14+00:00",
+  "generated_at": "2026-12-27T17:01:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -187,28 +187,6 @@
         "name": "CAPTAIN THANASIS I",
         "berth": "25/12/2026 12:30",
         "dep": "26/12/2026 11:10"
-      },
-      {
-        "name": "SONGA SUCCESS",
-        "berth": "23/12/2026 19:30",
-        "dep": "25/12/2026 10:27"
-      },
-      {
-        "name": "EVER BOOMY",
-        "berth": "24/12/2026 15:33",
-        "dep": "25/12/2026 10:07",
-        "mmsi": "370700000",
-        "imo": "9787015"
-      },
-      {
-        "name": "MSC COLETTE III",
-        "berth": "23/12/2026 17:20",
-        "dep": "25/12/2026 08:25"
-      },
-      {
-        "name": "INFERRO",
-        "berth": "24/12/2026 03:05",
-        "dep": "25/12/2026 05:50"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
