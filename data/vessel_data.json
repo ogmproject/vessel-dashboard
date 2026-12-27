@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:30:46+00:00",
+  "generated_at": "2026-12-27T01:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -239,9 +239,9 @@
         "etd": "27/12/2026 10:00"
       },
       {
-        "name": "7226",
-        "code": "7226",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "name": "7826",
+        "code": "7826",
+        "carrier": "PT. TEMAS SHIPPING",
         "voyage": "EVER BURLY / EVLY009",
         "type": "INTERNATIONAL"
       },
