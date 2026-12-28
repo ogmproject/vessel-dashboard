@@ -4315,8 +4315,8 @@
     "vessel_name": "NIKEN",
     "terminal": "TPS",
     "arrival": "2026-12-27T17:25:00",
-    "departure": null,
-    "recorded_at": "2026-12-27T12:00:55.934954"
+    "departure": "2026-12-28T09:04:00",
+    "recorded_at": "2026-12-28T02:30:49.935807"
   },
   {
     "vessel_name": "BRIGHT COSMOS",
