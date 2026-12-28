@@ -4294,8 +4294,8 @@
     "vessel_name": "HONG TAI 656",
     "terminal": "TPS",
     "arrival": "2026-12-27T14:55:00",
-    "departure": null,
-    "recorded_at": "2026-12-27T08:30:49.220776"
+    "departure": "2026-12-28T22:44:00",
+    "recorded_at": "2026-12-28T16:01:01.466831"
   },
   {
     "vessel_name": "MERATUS KAIMANA",
