@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:30:55+00:00",
+  "generated_at": "2026-12-28T05:01:15+00:00",
   "tps": {
     "alongside": [
       {
@@ -291,6 +291,17 @@
         "etd": "01/01/2027 02:30",
         "openstack": "26/12/2026 16:00",
         "closeC": "31/12/2026 03:00"
+      },
+      {
+        "name": "HOCHIMINH VOYAGER",
+        "code": "HOVO016",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "etb": "03/01/2027 18:00",
+        "etd": "05/01/2027 15:30",
+        "openstack": "29/12/2026 18:00",
+        "closeC": "04/01/2027 13:00"
       }
     ],
     "departed": [
