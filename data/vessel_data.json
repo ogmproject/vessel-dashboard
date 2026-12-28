@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:01:01+00:00",
+  "generated_at": "2026-12-28T16:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -282,7 +282,7 @@
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
         "atb": "28/12/2026 00:42",
-        "etd": "29/12/2026 01:00"
+        "etd": "29/12/2026 02:00"
       },
       {
         "name": "INTERASIA MOMENTUM",
