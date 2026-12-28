@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-28T14:01:02+00:00",
+  "generated_at": "2026-12-28T14:30:55+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - APL PUSAN",
+        "code": "CS2120S / CS2130N",
+        "atb": "28/12/2026 21:05",
+        "etd": "29/12/2026 19:00",
+        "verified": false
+      },
       {
         "name": "I3 - GSL MAMITSA",
         "code": "024S / 024N",
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "APL PUSAN",
-        "code": "CS2120S / CS2130N",
-        "eta": "28/12/2026 17:00",
-        "etd": "29/12/2026 19:00",
-        "openstack": "23/12/2026 00:00",
-        "closeC": "27/12/2026 18:00",
-        "closeD": "27/12/2026 21:00",
-        "verified": false
-      },
       {
         "name": "TS NAGOYA",
         "code": "2635S / 2635N",
@@ -287,7 +284,7 @@
         "type": "INTERNATIONAL",
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
         "atb": "28/12/2026 00:42",
-        "etd": "28/12/2026 23:00"
+        "etd": "29/12/2026 01:00"
       },
       {
         "name": "INTERASIA MOMENTUM",
@@ -302,8 +299,8 @@
         "voyage": "0006S        / 0006N",
         "type": "INTERNATIONAL",
         "carrier": "HMM CO.,LTD",
-        "etb": "29/12/2026 00:00",
-        "etd": "29/12/2026 23:00",
+        "etb": "29/12/2026 03:00",
+        "etd": "30/12/2026 00:00",
         "openstack": "21/12/2026 18:00",
         "closeC": "26/12/2026 20:00"
       },
@@ -313,8 +310,8 @@
         "voyage": "2650S        / 2650N",
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "29/12/2026 07:00",
-        "etd": "29/12/2026 22:00",
+        "etb": "29/12/2026 12:00",
+        "etd": "30/12/2026 03:00",
         "openstack": "20/12/2026 14:00",
         "closeC": "26/12/2026 17:59",
         "mmsi": "636024258",

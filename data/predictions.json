@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:01:02.255347",
+  "generated_at": "2026-12-28T14:30:55.138119",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -176,17 +176,6 @@
       "avg_dwelling_hours": 22.7,
       "visits_recorded": 3,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "APL PUSAN",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-30T19:50:00",
-      "predicted_next_arrival": "2026-12-28T03:50:00",
-      "avg_interval_days": 27.3,
-      "interval_stddev_days": 0.8,
-      "avg_dwelling_hours": 31.6,
-      "visits_recorded": 5,
-      "confidence": "high"
     },
     {
       "vessel_name": "ITAL BONUS",
@@ -1023,6 +1012,17 @@
       "avg_dwelling_hours": 17.8,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "APL PUSAN",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-28T21:05:00",
+      "predicted_next_arrival": "2027-01-25T08:32:00",
+      "avg_interval_days": 27.5,
+      "interval_stddev_days": 0.8,
+      "avg_dwelling_hours": 31.6,
+      "visits_recorded": 6,
+      "confidence": "high"
     },
     {
       "vessel_name": "EVER ORIENT",
