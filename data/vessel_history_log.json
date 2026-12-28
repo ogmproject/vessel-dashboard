@@ -4352,5 +4352,12 @@
     "arrival": "2026-12-29T02:20:00",
     "departure": null,
     "recorded_at": "2026-12-28T19:30:51.252177"
+  },
+  {
+    "vessel_name": "MARINA ONE",
+    "terminal": "TL",
+    "arrival": "2026-12-29T05:24:00",
+    "departure": null,
+    "recorded_at": "2026-12-28T23:01:00.201253"
   }
 ]

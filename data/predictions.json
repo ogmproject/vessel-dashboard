@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:30:55.945167",
+  "generated_at": "2026-12-28T23:01:00.201253",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -318,17 +318,6 @@
       "interval_stddev_days": 3.6,
       "avg_dwelling_hours": 27.8,
       "visits_recorded": 19,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MARINA ONE",
-      "terminal": "TL",
-      "last_arrival": "2026-12-01T05:06:00",
-      "predicted_next_arrival": "2027-01-04T04:28:00",
-      "avg_interval_days": 34.0,
-      "interval_stddev_days": 2.3,
-      "avg_dwelling_hours": 22.8,
-      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
@@ -1077,6 +1066,17 @@
       "interval_stddev_days": 20.6,
       "avg_dwelling_hours": 20.2,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MARINA ONE",
+      "terminal": "TL",
+      "last_arrival": "2026-12-29T05:24:00",
+      "predicted_next_arrival": "2027-01-30T17:00:00",
+      "avg_interval_days": 32.5,
+      "interval_stddev_days": 3.2,
+      "avg_dwelling_hours": 22.8,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {
