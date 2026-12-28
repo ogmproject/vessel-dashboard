@@ -4345,5 +4345,12 @@
     "arrival": "2026-12-28T21:05:00",
     "departure": null,
     "recorded_at": "2026-12-28T14:30:55.138119"
+  },
+  {
+    "vessel_name": "TS NAGOYA",
+    "terminal": "TPS",
+    "arrival": "2026-12-29T02:20:00",
+    "departure": null,
+    "recorded_at": "2026-12-28T19:30:51.252177"
   }
 ]

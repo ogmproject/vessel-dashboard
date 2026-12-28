@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:01:00+00:00",
+  "generated_at": "2026-12-28T19:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,19 +22,16 @@
         "atb": "27/12/2026 17:00",
         "etd": "29/12/2026 05:00",
         "verified": false
+      },
+      {
+        "name": "I1 - TS NAGOYA",
+        "code": "2635S / 2635N",
+        "atb": "29/12/2026 02:20",
+        "etd": "29/12/2026 14:00",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "TS NAGOYA",
-        "code": "2635S / 2635N",
-        "eta": "28/12/2026 22:00",
-        "etd": "29/12/2026 14:00",
-        "openstack": "23/12/2026 10:00",
-        "closeC": "28/12/2026 04:00",
-        "closeD": "28/12/2026 07:00",
-        "verified": false
-      },
       {
         "name": "CMA CGM SAINTE ANNE",
         "code": "KCS080S / KCS090N",
