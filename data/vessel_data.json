@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:30:49+00:00",
+  "generated_at": "2026-12-28T03:01:09+00:00",
   "tps": {
     "alongside": [
       {
@@ -106,6 +106,16 @@
         "verified": false
       },
       {
+        "name": "ES TREASURE",
+        "code": "652S / 652S",
+        "eta": "31/12/2026 18:00",
+        "etd": "31/12/2026 19:30",
+        "openstack": "26/12/2026 18:00",
+        "closeC": "31/12/2026 12:00",
+        "closeD": "31/12/2026 15:00",
+        "verified": false
+      },
+      {
         "name": "WHUTTHI BHUM",
         "code": "2649S / 2649N",
         "eta": "01/01/2027 04:00",
@@ -133,6 +143,16 @@
         "openstack": "27/12/2026 21:00",
         "closeC": "01/01/2027 15:00",
         "closeD": "01/01/2027 18:00",
+        "verified": false
+      },
+      {
+        "name": "SINAR SULAWESI",
+        "code": "108S / 108N",
+        "eta": "02/01/2027 00:01",
+        "etd": "03/01/2027 18:31",
+        "openstack": "21/12/2026 00:00",
+        "closeC": "01/01/2027 18:01",
+        "closeD": "01/01/2027 21:01",
         "verified": false
       }
     ],
