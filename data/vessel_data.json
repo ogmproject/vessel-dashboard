@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:30:51+00:00",
+  "generated_at": "2026-12-28T19:49:43+00:00",
   "tps": {
     "alongside": [
       {
@@ -256,22 +256,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "voyage": "E079         / W080",
-        "type": "INTERNATIONAL",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "atb": "28/12/2026 00:42",
-        "etd": "29/12/2026 02:00"
-      },
-      {
-        "name": "INTERASIA MOMENTUM",
-        "code": "INUM001",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "MARINA ONE",
@@ -350,7 +335,17 @@
         "closeC": "03/01/2027 12:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
+        "voyage": "E079         / W080",
+        "type": "INTERNATIONAL",
+        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
+        "atb": "28/12/2026 00:42",
+        "atd": "29/12/2026 02:24"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
