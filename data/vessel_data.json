@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:30:51+00:00",
+  "generated_at": "2026-12-28T04:00:55+00:00",
   "tps": {
     "alongside": [
       {
@@ -148,11 +148,11 @@
       {
         "name": "SINAR SULAWESI",
         "code": "108S / 108N",
-        "eta": "02/01/2027 00:01",
-        "etd": "03/01/2027 18:31",
-        "openstack": "28/12/2026 12:01",
-        "closeC": "01/01/2027 18:01",
-        "closeD": "01/01/2027 21:01",
+        "eta": "02/01/2027 12:00",
+        "etd": "04/01/2027 06:30",
+        "openstack": "28/12/2026 12:00",
+        "closeC": "02/01/2027 06:00",
+        "closeD": "02/01/2027 09:00",
         "verified": false
       }
     ],
@@ -221,13 +221,23 @@
         "etd": "29/12/2026 00:00"
       },
       {
-        "name": "2612",
-        "code": "2612",
-        "voyage": "INTERASIA MOMENTUM / INUM001",
+        "name": "INTERASIA MOMENTUM",
+        "code": "INUM001",
         "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
+      {
+        "name": "MARINA ONE",
+        "code": "MAON006",
+        "voyage": "0006S        / 0006N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "etb": "29/12/2026 02:00",
+        "etd": "30/12/2026 01:00",
+        "openstack": "21/12/2026 18:00",
+        "closeC": "26/12/2026 20:00"
+      },
       {
         "name": "WANTAI",
         "code": "WANT008",
@@ -242,24 +252,13 @@
         "imo": "9168207"
       },
       {
-        "name": "MARINA ONE",
-        "code": "MAON006",
-        "voyage": "0006S        / 0006N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "etb": "29/12/2026 02:00",
-        "etd": "30/12/2026 01:00",
-        "openstack": "21/12/2026 18:00",
-        "closeC": "26/12/2026 20:00"
-      },
-      {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",
         "voyage": "2611S        / 2611N",
         "type": "INTERNATIONAL",
         "carrier": "HEUNG A LINE CO., LTD.",
-        "etb": "29/12/2026 18:00",
-        "etd": "30/12/2026 20:00",
+        "etb": "29/12/2026 19:00",
+        "etd": "30/12/2026 21:00",
         "openstack": "22/12/2026 01:00",
         "closeC": "26/12/2026 23:00"
       },
