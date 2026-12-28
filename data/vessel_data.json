@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:01:00+00:00",
+  "generated_at": "2026-12-28T15:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -370,17 +370,7 @@
         "closeC": "03/01/2027 12:00"
       }
     ],
-    "departed": [
-      {
-        "name": "EVER BURLY",
-        "code": "EVLY009",
-        "voyage": "S096         / N096",
-        "type": "INTERNATIONAL",
-        "carrier": "EVERGREEN MARINE (ASIA) PTE. LTD.",
-        "atb": "26/12/2026 07:12",
-        "atd": "27/12/2026 22:12"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
