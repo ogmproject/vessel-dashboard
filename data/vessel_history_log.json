@@ -4322,8 +4322,8 @@
     "vessel_name": "BRIGHT COSMOS",
     "terminal": "TPS",
     "arrival": "2026-12-27T23:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-27T16:31:00.490208"
+    "departure": "2026-12-28T15:14:00",
+    "recorded_at": "2026-12-28T08:30:47.297999"
   },
   {
     "vessel_name": "INTERASIA MOMENTUM",
