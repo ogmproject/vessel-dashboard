@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:30:52+00:00",
+  "generated_at": "2026-12-28T17:01:13+00:00",
   "tps": {
     "alongside": [
       {
@@ -254,21 +254,6 @@
         "name": "KMTC INCHEON",
         "berth": "26/12/2026 15:07",
         "dep": "27/12/2026 00:51"
-      },
-      {
-        "name": "SEASPAN YINGKOU",
-        "berth": "25/12/2026 11:40",
-        "dep": "26/12/2026 21:42"
-      },
-      {
-        "name": "HUA YUAN FU JIAN",
-        "berth": "25/12/2026 12:15",
-        "dep": "26/12/2026 17:37"
-      },
-      {
-        "name": "CAPTAIN THANASIS I",
-        "berth": "25/12/2026 12:30",
-        "dep": "26/12/2026 11:10"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
