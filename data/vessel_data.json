@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:31:02+00:00",
+  "generated_at": "2026-12-28T00:01:01+00:00",
   "tps": {
     "alongside": [
       {
@@ -203,24 +203,9 @@
         "etd": "29/12/2026 00:00"
       },
       {
-        "name": "MERATUS KAIMANA",
-        "code": "MEAI032",
-        "type": "INTERNATIONAL",
-        "carrier": "PT. MERATUS LINE",
-        "atb": "27/12/2026 17:00",
-        "etd": "28/12/2026 23:00"
-      },
-      {
         "name": "2612",
         "code": "2612",
         "voyage": "INTERASIA MOMENTUM / INUM001",
-        "type": "INTERNATIONAL"
-      },
-      {
-        "name": "E079",
-        "code": "W080",
-        "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
-        "voyage": "MERATUS KAIMANA / MEAI032",
         "type": "INTERNATIONAL"
       }
     ],
