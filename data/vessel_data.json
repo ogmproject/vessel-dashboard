@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-28T11:00:57+00:00",
+  "generated_at": "2026-12-28T11:30:56+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I3 - GSL MAMITSA",
+        "code": "024S / 024N",
+        "atb": "28/12/2026 18:05",
+        "etd": "29/12/2026 14:00",
+        "verified": false
+      },
       {
         "name": "I2 - SINAR SUNDA",
         "code": "254S / 254N",
@@ -26,16 +33,6 @@
         "openstack": "23/12/2026 00:00",
         "closeC": "27/12/2026 18:00",
         "closeD": "27/12/2026 21:00",
-        "verified": false
-      },
-      {
-        "name": "GSL MAMITSA",
-        "code": "024S / 024N",
-        "eta": "28/12/2026 17:00",
-        "etd": "29/12/2026 14:00",
-        "openstack": "23/12/2026 04:00",
-        "closeC": "27/12/2026 22:00",
-        "closeD": "28/12/2026 01:00",
         "verified": false
       },
       {
@@ -169,6 +166,18 @@
         "verified": false
       },
       {
+        "name": "XIN YAN TAI",
+        "code": "277S / 277N",
+        "eta": "02/01/2027 08:00",
+        "etd": "04/01/2027 00:30",
+        "openstack": "28/12/2026 08:00",
+        "closeC": "02/01/2027 02:00",
+        "closeD": "02/01/2027 05:00",
+        "verified": false,
+        "mmsi": "413125000",
+        "imo": "9304801"
+      },
+      {
         "name": "SINAR SULAWESI",
         "code": "108S / 108N",
         "eta": "02/01/2027 12:00",
@@ -197,6 +206,18 @@
         "closeC": "03/01/2027 06:00",
         "closeD": "03/01/2027 09:00",
         "verified": false
+      },
+      {
+        "name": "KMTC HAIPHONG",
+        "code": "2610S / 2610N",
+        "eta": "04/01/2027 18:00",
+        "etd": "05/01/2027 04:30",
+        "openstack": "30/12/2026 18:00",
+        "closeC": "04/01/2027 12:00",
+        "closeD": "04/01/2027 15:00",
+        "verified": false,
+        "mmsi": "538007503",
+        "imo": "9793806"
       }
     ],
     "movement": [

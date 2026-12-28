@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:00:57.627115",
+  "generated_at": "2026-12-28T11:30:56.727650",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -220,17 +220,6 @@
       "avg_dwelling_hours": 25.2,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "GSL MAMITSA",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-07T19:40:00",
-      "predicted_next_arrival": "2026-12-30T08:11:00",
-      "avg_interval_days": 22.5,
-      "interval_stddev_days": 2.9,
-      "avg_dwelling_hours": 21.1,
-      "visits_recorded": 6,
-      "confidence": "medium"
     },
     {
       "vessel_name": "SIMAG SHANGHAI",
@@ -868,6 +857,17 @@
       "interval_stddev_days": 18.8,
       "avg_dwelling_hours": 19.6,
       "visits_recorded": 5,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "GSL MAMITSA",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-28T18:05:00",
+      "predicted_next_arrival": "2027-01-20T00:15:00",
+      "avg_interval_days": 22.3,
+      "interval_stddev_days": 2.7,
+      "avg_dwelling_hours": 21.1,
+      "visits_recorded": 7,
       "confidence": "medium"
     },
     {
