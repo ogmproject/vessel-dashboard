@@ -4336,8 +4336,8 @@
     "vessel_name": "GSL MAMITSA",
     "terminal": "TPS",
     "arrival": "2026-12-28T18:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-28T11:30:56.727650"
+    "departure": "2026-12-30T03:15:00",
+    "recorded_at": "2026-12-29T21:30:53.343297"
   },
   {
     "vessel_name": "APL PUSAN",

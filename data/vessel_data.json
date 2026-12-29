@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-29T21:01:00+00:00",
+  "generated_at": "2026-12-29T21:30:53+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - GSL MAMITSA",
-        "code": "024S / 024N",
-        "atb": "28/12/2026 18:05",
-        "etd": "30/12/2026 02:30",
-        "verified": false
-      },
       {
         "name": "I2 - CMA CGM SAINTE ANNE",
         "code": "KCS080S / KCS090N",
@@ -235,6 +228,11 @@
     ],
     "movement": [
       {
+        "name": "GSL MAMITSA",
+        "berth": "28/12/2026 18:05",
+        "dep": "30/12/2026 03:15"
+      },
+      {
         "name": "APL PUSAN",
         "berth": "28/12/2026 21:05",
         "dep": "29/12/2026 23:46"
@@ -279,15 +277,6 @@
         "etd": "30/12/2026 17:00",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "MARINA ONE",
-        "code": "MAON006",
-        "voyage": "0006S        / 0006N",
-        "type": "INTERNATIONAL",
-        "carrier": "HMM CO.,LTD",
-        "atb": "29/12/2026 05:24",
-        "etd": "30/12/2026 07:00"
       },
       {
         "name": "WANTAI",
