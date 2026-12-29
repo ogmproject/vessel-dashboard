@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:30:57+00:00",
+  "generated_at": "2026-12-29T15:01:07+00:00",
   "tps": {
     "alongside": [
       {
@@ -324,8 +324,8 @@
         "voyage": "2650S        / 2650N",
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "29/12/2026 22:00",
-        "etd": "30/12/2026 16:00",
+        "etb": "29/12/2026 23:00",
+        "etd": "30/12/2026 17:00",
         "openstack": "24/12/2026 22:00",
         "closeC": "26/12/2026 17:59",
         "mmsi": "636024258",
