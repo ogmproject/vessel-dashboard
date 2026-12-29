@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T05:30:59+00:00",
+  "generated_at": "2026-12-29T06:01:02+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS2120S / CS2130N",
         "atb": "28/12/2026 21:05",
-        "etd": "29/12/2026 22:00",
+        "etd": "29/12/2026 19:00",
         "verified": false
       },
       {
@@ -14,6 +14,13 @@
         "code": "024S / 024N",
         "atb": "28/12/2026 18:05",
         "etd": "29/12/2026 20:00",
+        "verified": false
+      },
+      {
+        "name": "I2 - CMA CGM SAINTE ANNE",
+        "code": "KCS080S / KCS090N",
+        "atb": "29/12/2026 12:30",
+        "etd": "30/01/2027 14:00",
         "verified": false
       },
       {
@@ -25,16 +32,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "CMA CGM SAINTE ANNE",
-        "code": "KCS080S / KCS090N",
-        "eta": "29/12/2026 11:30",
-        "etd": "30/01/2027 14:00",
-        "openstack": "21/12/2026 18:00",
-        "closeC": "26/12/2026 12:00",
-        "closeD": "26/12/2026 15:00",
-        "verified": false
-      },
       {
         "name": "HONG TAI 656",
         "code": "652N / 652N",
@@ -93,6 +90,16 @@
         "openstack": "26/12/2026 22:00",
         "closeC": "31/12/2026 16:00",
         "closeD": "31/12/2026 19:00",
+        "verified": false
+      },
+      {
+        "name": "MSC VAIGA III",
+        "code": "HV649A / HV649A",
+        "eta": "01/01/2027 03:00",
+        "etd": "02/01/2027 09:30",
+        "openstack": "27/12/2026 03:00",
+        "closeC": "22/02/2027 09:00",
+        "closeD": "22/02/2027 12:00",
         "verified": false
       },
       {
@@ -178,6 +185,16 @@
         "verified": false
       },
       {
+        "name": "MSC CORINNA III",
+        "code": "HV650A / HV650A",
+        "eta": "03/01/2027 08:00",
+        "etd": "04/01/2027 14:30",
+        "openstack": "29/12/2026 08:00",
+        "closeC": "03/01/2027 02:00",
+        "closeD": "03/01/2027 05:00",
+        "verified": false
+      },
+      {
         "name": "SITC YUNCHENG",
         "code": "2626S / 2701N",
         "eta": "03/01/2027 12:00",
@@ -193,8 +210,8 @@
         "eta": "04/01/2027 02:00",
         "etd": "05/01/2027 08:30",
         "openstack": "30/12/2026 02:00",
-        "closeC": "29/12/2026 20:00",
-        "closeD": "29/12/2026 23:00",
+        "closeC": "03/01/2027 20:00",
+        "closeD": "03/01/2027 23:00",
         "verified": false
       },
       {

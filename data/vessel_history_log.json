@@ -4359,5 +4359,12 @@
     "arrival": "2026-12-29T05:24:00",
     "departure": null,
     "recorded_at": "2026-12-28T23:01:00.201253"
+  },
+  {
+    "vessel_name": "CMA CGM SAINTE ANNE",
+    "terminal": "TPS",
+    "arrival": "2026-12-29T12:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-29T06:01:02.224613"
   }
 ]

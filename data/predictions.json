@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:30:59.242092",
+  "generated_at": "2026-12-29T06:01:02.224613",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -153,17 +153,6 @@
       "interval_stddev_days": 6.4,
       "avg_dwelling_hours": 22.2,
       "visits_recorded": 5,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "CMA CGM SAINTE ANNE",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-15T01:05:00",
-      "predicted_next_arrival": "2026-12-26T08:35:00",
-      "avg_interval_days": 41.3,
-      "interval_stddev_days": 2.5,
-      "avg_dwelling_hours": 31.6,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1143,6 +1132,17 @@
       "interval_stddev_days": 2.3,
       "avg_dwelling_hours": 13.6,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "CMA CGM SAINTE ANNE",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-29T12:30:00",
+      "predicted_next_arrival": "2027-02-09T21:18:20",
+      "avg_interval_days": 42.4,
+      "interval_stddev_days": 2.5,
+      "avg_dwelling_hours": 31.6,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {
