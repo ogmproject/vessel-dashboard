@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T15:01:07+00:00",
+  "generated_at": "2026-12-29T15:30:58+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS2120S / CS2130N",
         "atb": "28/12/2026 21:05",
-        "etd": "30/12/2026 01:00",
+        "etd": "29/12/2026 23:15",
         "verified": false
       },
       {
@@ -415,6 +415,14 @@
         "carrier": "INTERASIA LINES SINGAPORE PTE.LTD",
         "atb": "28/12/2026 00:42",
         "atd": "29/12/2026 02:24"
+      },
+      {
+        "name": "MERATUS KAIMANA",
+        "code": "MEAI032",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE",
+        "atb": "27/12/2026 17:00",
+        "atd": "29/12/2026 22:10"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."

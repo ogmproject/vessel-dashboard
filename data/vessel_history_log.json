@@ -4301,8 +4301,8 @@
     "vessel_name": "MERATUS KAIMANA",
     "terminal": "TL",
     "arrival": "2026-12-27T17:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-27T10:00:54.608872"
+    "departure": "2026-12-29T22:10:00",
+    "recorded_at": "2026-12-29T15:30:58.253437"
   },
   {
     "vessel_name": "SINAR SUNDA",
