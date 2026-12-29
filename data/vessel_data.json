@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:01:13+00:00",
+  "generated_at": "2026-12-29T11:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -395,6 +395,17 @@
         "etd": "05/01/2027 15:30",
         "openstack": "29/12/2026 18:00",
         "closeC": "03/01/2027 12:00"
+      },
+      {
+        "name": "ITAL BONUS",
+        "code": "ITBO012",
+        "voyage": "S128         / N128",
+        "type": "INTERNATIONAL",
+        "etb": "04/01/2027 14:00",
+        "etd": "05/01/2027 14:00",
+        "openstack": "30/12/2026 14:00",
+        "closeC": "04/01/2027 09:00",
+        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
       }
     ],
     "departed": [
