@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:01:18+00:00",
+  "generated_at": "2026-12-29T03:30:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -265,8 +265,10 @@
         "etd": "30/12/2026 05:00"
       },
       {
-        "name": "MARINA ONE",
-        "code": "MAON006",
+        "name": "441",
+        "code": "442",
+        "carrier": "PT PBM TANTOKARYA UTAMA",
+        "voyage": "MARINA ONE / MAON006",
         "type": "INTERNATIONAL"
       }
     ],
