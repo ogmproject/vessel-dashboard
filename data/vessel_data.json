@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:31:11+00:00",
+  "generated_at": "2026-12-29T17:00:56+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - APL PUSAN",
-        "code": "CS2120S / CS2130N",
-        "atb": "28/12/2026 21:05",
-        "etd": "29/12/2026 23:15",
-        "verified": false
-      },
       {
         "name": "I3 - GSL MAMITSA",
         "code": "024S / 024N",
@@ -242,6 +235,11 @@
     ],
     "movement": [
       {
+        "name": "APL PUSAN",
+        "berth": "28/12/2026 21:05",
+        "dep": "29/12/2026 23:46"
+      },
+      {
         "name": "TS NAGOYA",
         "berth": "29/12/2026 02:20",
         "dep": "29/12/2026 20:18"
@@ -265,35 +263,6 @@
         "name": "NIKEN",
         "berth": "27/12/2026 17:25",
         "dep": "28/12/2026 09:04"
-      },
-      {
-        "name": "WAN HAI 375",
-        "berth": "27/12/2026 04:45",
-        "dep": "27/12/2026 18:20",
-        "mmsi": "563232800",
-        "imo": "9958121"
-      },
-      {
-        "name": "EVER CONSIST",
-        "berth": "27/12/2026 00:45",
-        "dep": "27/12/2026 13:15"
-      },
-      {
-        "name": "SITC BATANGAS",
-        "berth": "26/12/2026 20:55",
-        "dep": "27/12/2026 11:32",
-        "mmsi": "477401900",
-        "imo": "9845738"
-      },
-      {
-        "name": "SINAR SULAWESI",
-        "berth": "25/12/2026 08:20",
-        "dep": "27/12/2026 10:18"
-      },
-      {
-        "name": "KMTC INCHEON",
-        "berth": "26/12/2026 15:07",
-        "dep": "27/12/2026 00:51"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."

@@ -4343,8 +4343,8 @@
     "vessel_name": "APL PUSAN",
     "terminal": "TPS",
     "arrival": "2026-12-28T21:05:00",
-    "departure": null,
-    "recorded_at": "2026-12-28T14:30:55.138119"
+    "departure": "2026-12-29T23:46:00",
+    "recorded_at": "2026-12-29T17:00:56.500871"
   },
   {
     "vessel_name": "TS NAGOYA",
