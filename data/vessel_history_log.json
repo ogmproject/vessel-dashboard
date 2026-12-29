@@ -4308,8 +4308,8 @@
     "vessel_name": "SINAR SUNDA",
     "terminal": "TPS",
     "arrival": "2026-12-27T17:00:00",
-    "departure": null,
-    "recorded_at": "2026-12-27T10:30:51.684016"
+    "departure": "2026-12-29T06:55:00",
+    "recorded_at": "2026-12-29T00:30:50.971654"
   },
   {
     "vessel_name": "NIKEN",
