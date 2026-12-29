@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T05:01:16+00:00",
+  "generated_at": "2026-12-29T05:30:59+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - APL PUSAN",
         "code": "CS2120S / CS2130N",
         "atb": "28/12/2026 21:05",
-        "etd": "30/12/2026 19:00",
+        "etd": "29/12/2026 22:00",
         "verified": false
       },
       {
         "name": "I3 - GSL MAMITSA",
         "code": "024S / 024N",
         "atb": "28/12/2026 18:05",
-        "etd": "30/12/2026 14:00",
+        "etd": "29/12/2026 20:00",
         "verified": false
       },
       {
