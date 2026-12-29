@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:01:20+00:00",
+  "generated_at": "2026-12-29T16:31:11+00:00",
   "tps": {
     "alongside": [
       {
@@ -301,6 +301,17 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "WANTAI",
+        "code": "WANT008",
+        "voyage": "2650S        / 2650N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "atb": "29/12/2026 23:02",
+        "etd": "30/12/2026 17:00",
+        "mmsi": "636024258",
+        "imo": "9168207"
+      },
+      {
         "name": "MARINA ONE",
         "code": "MAON006",
         "voyage": "0006S        / 0006N",
@@ -308,6 +319,13 @@
         "carrier": "HMM CO.,LTD",
         "atb": "29/12/2026 05:24",
         "etd": "30/12/2026 05:00"
+      },
+      {
+        "name": "WANTAI",
+        "code": "WANT008",
+        "type": "INTERNATIONAL",
+        "mmsi": "636024258",
+        "imo": "9168207"
       },
       {
         "name": "441",
@@ -318,19 +336,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "WANTAI",
-        "code": "WANT008",
-        "voyage": "2650S        / 2650N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "etb": "29/12/2026 23:00",
-        "etd": "30/12/2026 17:00",
-        "openstack": "24/12/2026 22:00",
-        "closeC": "26/12/2026 17:59",
-        "mmsi": "636024258",
-        "imo": "9168207"
-      },
       {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",

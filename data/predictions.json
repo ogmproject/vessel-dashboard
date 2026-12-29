@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:01:20.274059",
+  "generated_at": "2026-12-29T16:31:11.453230",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -11,17 +11,6 @@
       "avg_dwelling_hours": 36.1,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "WANTAI",
-      "terminal": "TL",
-      "last_arrival": "2026-10-01T11:50:00",
-      "predicted_next_arrival": "2026-10-22T11:44:00",
-      "avg_interval_days": 21.0,
-      "interval_stddev_days": 1.2,
-      "avg_dwelling_hours": 15.4,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "MTT SANDAKAN",
@@ -1154,6 +1143,17 @@
       "interval_stddev_days": 47.4,
       "avg_dwelling_hours": 21.0,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "WANTAI",
+      "terminal": "TL",
+      "last_arrival": "2026-12-29T23:02:00",
+      "predicted_next_arrival": "2027-02-11T18:42:00",
+      "avg_interval_days": 43.8,
+      "interval_stddev_days": 32.3,
+      "avg_dwelling_hours": 15.4,
+      "visits_recorded": 4,
       "confidence": "medium"
     },
     {

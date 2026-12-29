@@ -4366,5 +4366,12 @@
     "arrival": "2026-12-29T12:30:00",
     "departure": null,
     "recorded_at": "2026-12-29T06:01:02.224613"
+  },
+  {
+    "vessel_name": "WANTAI",
+    "terminal": "TL",
+    "arrival": "2026-12-29T23:02:00",
+    "departure": null,
+    "recorded_at": "2026-12-29T16:31:11.453230"
   }
 ]
