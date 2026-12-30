@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T09:30:51+00:00",
+  "generated_at": "2026-12-30T10:01:04+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - MSC SPARKLE III",
         "code": "HF650A / HF652R",
         "atb": "30/12/2026 07:20",
-        "etd": "31/12/2026 06:00",
+        "etd": "31/12/2026 05:00",
         "verified": false
       },
       {
         "name": "I2 - CMA CGM SAINTE ANNE",
         "code": "KCS080S / KCS090N",
         "atb": "29/12/2026 12:30",
-        "etd": "30/01/2027 16:00",
+        "etd": "31/01/2027 06:00",
         "verified": false
       }
     ],
