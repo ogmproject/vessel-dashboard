@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:30:55+00:00",
+  "generated_at": "2026-12-30T14:58:39+00:00",
   "tps": {
     "alongside": [
       {
@@ -291,7 +291,7 @@
         "type": "INTERNATIONAL",
         "carrier": "HEUNG A LINE CO., LTD.",
         "atb": "30/12/2026 12:12",
-        "etd": "31/12/2026 13:00"
+        "etd": "31/12/2026 10:00"
       },
       {
         "name": "TIANJIN VOYAGER",
