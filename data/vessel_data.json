@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:30:51+00:00",
+  "generated_at": "2026-12-30T03:01:07+00:00",
   "tps": {
     "alongside": [
       {
@@ -191,6 +191,16 @@
         "verified": false
       },
       {
+        "name": "SINAR SUNDA",
+        "code": "255S / 255N",
+        "eta": "04/01/2027 12:00",
+        "etd": "06/01/2027 04:30",
+        "openstack": "30/12/2026 12:00",
+        "closeC": "04/01/2027 06:00",
+        "closeD": "04/01/2027 09:00",
+        "verified": false
+      },
+      {
         "name": "ES TREASURE",
         "code": "653N / 653N",
         "eta": "04/01/2027 16:00",
@@ -361,6 +371,16 @@
         "type": "INTERNATIONAL",
         "etb": "04/01/2027 14:00",
         "etd": "05/01/2027 14:00",
+        "openstack": "30/12/2026 14:00",
+        "closeC": "04/01/2027 09:00"
+      },
+      {
+        "name": "COSCO HOUSTON",
+        "code": "COHO055",
+        "voyage": "146S         / 146N",
+        "type": "INTERNATIONAL",
+        "etb": "04/01/2027 14:00",
+        "etd": "05/01/2027 16:00",
         "openstack": "30/12/2026 14:00",
         "closeC": "04/01/2027 09:00",
         "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
