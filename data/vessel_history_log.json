@@ -4371,8 +4371,8 @@
     "vessel_name": "WANTAI",
     "terminal": "TL",
     "arrival": "2026-12-29T23:02:00",
-    "departure": null,
-    "recorded_at": "2026-12-29T16:31:11.453230"
+    "departure": "2026-12-30T18:28:00",
+    "recorded_at": "2026-12-30T12:01:10.291965"
   },
   {
     "vessel_name": "MSC SPARKLE III",
