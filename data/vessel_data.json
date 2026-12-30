@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:01:04+00:00",
+  "generated_at": "2026-12-30T10:30:53+00:00",
   "tps": {
     "alongside": [
       {
@@ -300,7 +300,7 @@
         "type": "INTERNATIONAL",
         "carrier": "SEA CONSORTIUM PTE LTD",
         "atb": "29/12/2026 23:02",
-        "etd": "30/12/2026 17:00",
+        "etd": "30/12/2026 18:30",
         "mmsi": "636024258",
         "imo": "9168207"
       },
