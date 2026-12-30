@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:00:54+00:00",
+  "generated_at": "2026-12-30T05:30:52+00:00",
   "tps": {
     "alongside": [
       {
@@ -275,6 +275,20 @@
   "teluk_lamong": {
     "alongside": [
       {
+        "name": "TIANJIN VOYAGER",
+        "code": "TIIN021",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "HEUNG A LINE CO., LTD.",
+        "atb": "30/12/2026 12:12",
+        "etd": "31/12/2026 13:00"
+      },
+      {
+        "name": "TIANJIN VOYAGER",
+        "code": "TIIN021",
+        "type": "INTERNATIONAL"
+      },
+      {
         "name": "WANTAI",
         "code": "WANT008",
         "type": "INTERNATIONAL",
@@ -284,23 +298,12 @@
     ],
     "schedule": [
       {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "HEUNG A LINE CO., LTD.",
-        "etb": "30/12/2026 11:00",
-        "etd": "31/12/2026 12:00",
-        "openstack": "22/12/2026 01:00",
-        "closeC": "27/12/2026 14:00"
-      },
-      {
         "name": "ERASMUS JUSTICE",
         "code": "ERJU010",
         "voyage": "016S         / 016N",
         "type": "INTERNATIONAL",
-        "etb": "31/12/2026 02:00",
-        "etd": "31/12/2026 15:00",
+        "etb": "31/12/2026 10:00",
+        "etd": "31/12/2026 23:00",
         "openstack": "26/12/2026 16:00",
         "closeC": "31/12/2026 03:00"
       },
@@ -336,17 +339,6 @@
         "closeC": "03/01/2027 11:00"
       },
       {
-        "name": "HOCHIMINH VOYAGER",
-        "code": "HOVO016",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "03/01/2027 18:00",
-        "etd": "05/01/2027 15:30",
-        "openstack": "29/12/2026 18:00",
-        "closeC": "03/01/2027 12:00"
-      },
-      {
         "name": "ITAL BONUS",
         "code": "ITBO012",
         "voyage": "S128         / N128",
@@ -364,8 +356,18 @@
         "etb": "04/01/2027 14:00",
         "etd": "05/01/2027 16:00",
         "openstack": "30/12/2026 14:00",
-        "closeC": "04/01/2027 09:00",
-        "carrier": "Semua informasi yang diinput oleh Pengguna Jasa dalam situs https://app.teluklamong.co.id/webaccess/, dipublikasikan dengan itikad baik."
+        "closeC": "04/01/2027 09:00"
+      },
+      {
+        "name": "HOCHIMINH VOYAGER",
+        "code": "HOVO016",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "SINOKOR MERCHANT MARINE CO LTD",
+        "etb": "06/01/2027 06:00",
+        "etd": "07/01/2027 03:30",
+        "openstack": "01/01/2027 06:00",
+        "closeC": "05/01/2027 20:00"
       }
     ],
     "departed": [

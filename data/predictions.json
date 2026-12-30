@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:00:54.289365",
+  "generated_at": "2026-12-30T05:30:52.125349",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -154,17 +154,6 @@
       "avg_dwelling_hours": 28.6,
       "visits_recorded": 19,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "TIANJIN VOYAGER",
-      "terminal": "TL",
-      "last_arrival": "2026-11-26T22:25:00",
-      "predicted_next_arrival": "2026-12-29T06:30:40",
-      "avg_interval_days": 32.3,
-      "interval_stddev_days": 0.4,
-      "avg_dwelling_hours": 25.2,
-      "visits_recorded": 4,
-      "confidence": "high"
     },
     {
       "vessel_name": "SIMAG SHANGHAI",
@@ -1067,6 +1056,17 @@
       "avg_dwelling_hours": 18.4,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "TIANJIN VOYAGER",
+      "terminal": "TL",
+      "last_arrival": "2026-12-30T12:12:00",
+      "predicted_next_arrival": "2027-02-01T03:43:00",
+      "avg_interval_days": 32.6,
+      "interval_stddev_days": 0.6,
+      "avg_dwelling_hours": 25.2,
+      "visits_recorded": 5,
+      "confidence": "high"
     },
     {
       "vessel_name": "NIKEN",
