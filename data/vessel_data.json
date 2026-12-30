@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:30:52+00:00",
+  "generated_at": "2026-12-30T06:00:58+00:00",
   "tps": {
     "alongside": [
       {
@@ -284,6 +284,17 @@
         "etd": "31/12/2026 13:00"
       },
       {
+        "name": "WANTAI",
+        "code": "WANT008",
+        "voyage": "2650S        / 2650N",
+        "type": "INTERNATIONAL",
+        "carrier": "SEA CONSORTIUM PTE LTD",
+        "atb": "29/12/2026 23:02",
+        "etd": "30/12/2026 17:00",
+        "mmsi": "636024258",
+        "imo": "9168207"
+      },
+      {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",
         "type": "INTERNATIONAL"
@@ -364,10 +375,10 @@
         "voyage": "2611S        / 2611N",
         "type": "INTERNATIONAL",
         "carrier": "SINOKOR MERCHANT MARINE CO LTD",
-        "etb": "06/01/2027 06:00",
-        "etd": "07/01/2027 03:30",
-        "openstack": "01/01/2027 06:00",
-        "closeC": "05/01/2027 20:00"
+        "etb": "06/01/2027 02:00",
+        "etd": "07/01/2027 23:30",
+        "openstack": "01/01/2027 02:00",
+        "closeC": "05/01/2027 21:00"
       }
     ],
     "departed": [
