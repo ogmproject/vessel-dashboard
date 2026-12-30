@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:00:56.583345",
+  "generated_at": "2026-12-30T15:31:03.052961",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -253,17 +253,6 @@
       "avg_dwelling_hours": 18.8,
       "visits_recorded": 4,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "EVER BEFIT",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-03T10:15:00",
-      "predicted_next_arrival": "2027-01-03T16:56:40",
-      "avg_interval_days": 31.3,
-      "interval_stddev_days": 2.4,
-      "avg_dwelling_hours": 28.4,
-      "visits_recorded": 4,
-      "confidence": "medium"
     },
     {
       "vessel_name": "HONG TAI 656",
@@ -1022,6 +1011,17 @@
       "interval_stddev_days": 20.6,
       "avg_dwelling_hours": 20.2,
       "visits_recorded": 3,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "EVER BEFIT",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-30T22:25:00",
+      "predicted_next_arrival": "2027-01-30T06:28:45",
+      "avg_interval_days": 30.3,
+      "interval_stddev_days": 2.7,
+      "avg_dwelling_hours": 28.4,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {
