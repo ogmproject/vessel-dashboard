@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:10:04.999786",
+  "generated_at": "2026-12-30T00:30:51.762763",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -66,17 +66,6 @@
       "avg_dwelling_hours": 12.7,
       "visits_recorded": 5,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "MSC SPARKLE III",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-18T11:30:00",
-      "predicted_next_arrival": "2026-12-15T23:25:00",
-      "avg_interval_days": 27.5,
-      "interval_stddev_days": 23.9,
-      "avg_dwelling_hours": 18.4,
-      "visits_recorded": 3,
-      "confidence": "medium"
     },
     {
       "vessel_name": "AS CASPRIA",
@@ -1065,6 +1054,17 @@
       "avg_interval_days": 35.8,
       "interval_stddev_days": 2.5,
       "avg_dwelling_hours": 28.5,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MSC SPARKLE III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-30T07:20:00",
+      "predicted_next_arrival": "2027-01-31T13:53:20",
+      "avg_interval_days": 32.3,
+      "interval_stddev_days": 20.6,
+      "avg_dwelling_hours": 18.4,
       "visits_recorded": 4,
       "confidence": "medium"
     },
