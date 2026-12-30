@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:30:59+00:00",
+  "generated_at": "2026-12-30T17:01:00+00:00",
   "tps": {
     "alongside": [
       {
@@ -260,21 +260,6 @@
         "name": "SINAR SUNDA",
         "berth": "27/12/2026 17:00",
         "dep": "29/12/2026 06:55"
-      },
-      {
-        "name": "HONG TAI 656",
-        "berth": "27/12/2026 14:55",
-        "dep": "28/12/2026 22:44"
-      },
-      {
-        "name": "BRIGHT COSMOS",
-        "berth": "27/12/2026 23:00",
-        "dep": "28/12/2026 15:14"
-      },
-      {
-        "name": "NIKEN",
-        "berth": "27/12/2026 17:25",
-        "dep": "28/12/2026 09:04"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
