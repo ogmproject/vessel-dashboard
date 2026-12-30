@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:30:49+00:00",
+  "generated_at": "2026-12-30T04:01:07+00:00",
   "tps": {
     "alongside": [
       {
@@ -291,13 +291,6 @@
         "type": "INTERNATIONAL",
         "mmsi": "636024258",
         "imo": "9168207"
-      },
-      {
-        "name": "441",
-        "code": "442",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "voyage": "MARINA ONE / MAON006",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -387,6 +380,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "MARINA ONE",
+        "code": "MAON006",
+        "voyage": "0006S        / 0006N",
+        "type": "INTERNATIONAL",
+        "carrier": "HMM CO.,LTD",
+        "atb": "29/12/2026 05:24",
+        "atd": "30/12/2026 10:42"
+      },
       {
         "name": "MERATUS KAIMANA",
         "code": "MEAI032",
