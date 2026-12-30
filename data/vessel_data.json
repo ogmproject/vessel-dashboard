@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-30T22:00:57+00:00",
+  "generated_at": "2026-12-30T22:30:51+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - MSC SPARKLE III",
-        "code": "HF650A / HF652R",
-        "atb": "30/12/2026 07:20",
-        "etd": "31/12/2026 04:00",
-        "verified": false
-      },
       {
         "name": "I3 - EVER BEFIT",
         "code": "1219-083B / 1219-083B",
@@ -234,6 +227,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC SPARKLE III",
+        "berth": "30/12/2026 07:20",
+        "dep": "31/12/2026 04:20"
+      },
       {
         "name": "CMA CGM SAINTE ANNE",
         "berth": "29/12/2026 12:30",

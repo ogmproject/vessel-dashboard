@@ -4378,8 +4378,8 @@
     "vessel_name": "MSC SPARKLE III",
     "terminal": "TPS",
     "arrival": "2026-12-30T07:20:00",
-    "departure": null,
-    "recorded_at": "2026-12-30T00:30:51.762763"
+    "departure": "2026-12-31T04:20:00",
+    "recorded_at": "2026-12-30T22:30:51.302548"
   },
   {
     "vessel_name": "TIANJIN VOYAGER",
