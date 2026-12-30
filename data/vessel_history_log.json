@@ -4364,8 +4364,8 @@
     "vessel_name": "CMA CGM SAINTE ANNE",
     "terminal": "TPS",
     "arrival": "2026-12-29T12:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-29T06:01:02.224613"
+    "departure": "2026-12-31T02:25:00",
+    "recorded_at": "2026-12-30T20:00:57.123084"
   },
   {
     "vessel_name": "WANTAI",

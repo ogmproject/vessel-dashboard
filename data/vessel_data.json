@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:30:53+00:00",
+  "generated_at": "2026-12-30T20:00:57+00:00",
   "tps": {
     "alongside": [
       {
@@ -14,13 +14,6 @@
         "code": "1219-083B / 1219-083B",
         "atb": "30/12/2026 22:25",
         "etd": "31/12/2027 14:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - CMA CGM SAINTE ANNE",
-        "code": "KCS080S / KCS090N",
-        "atb": "29/12/2026 12:30",
-        "etd": "31/01/2027 01:00",
         "verified": false
       }
     ],
@@ -241,6 +234,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "CMA CGM SAINTE ANNE",
+        "berth": "29/12/2026 12:30",
+        "dep": "31/12/2026 02:25"
+      },
       {
         "name": "GSL MAMITSA",
         "berth": "28/12/2026 18:05",
