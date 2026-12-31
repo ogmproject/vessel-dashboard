@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:00:50+00:00",
+  "generated_at": "2026-12-31T18:30:46+00:00",
   "tps": {
     "alongside": [
       {
@@ -240,8 +240,10 @@
         "etd": "02/01/2027 05:00"
       },
       {
-        "name": "HUA DA 617",
-        "code": "HUD7003",
+        "name": "0127",
+        "code": "0127",
+        "carrier": "PT. MENTARI MAS MULTIMODA",
+        "voyage": "HUA DA 617\t / HUD7003",
         "type": "INTERNATIONAL"
       },
       {
