@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:05:43+00:00",
+  "generated_at": "2026-12-31T17:30:45+00:00",
   "tps": {
     "alongside": [
       {
@@ -238,14 +238,6 @@
         "type": "INTERNATIONAL",
         "atb": "31/12/2026 23:43",
         "etd": "02/01/2027 05:00"
-      },
-      {
-        "name": "ERASMUS JUSTICE",
-        "code": "ERJU010",
-        "voyage": "016S         / 016N",
-        "type": "INTERNATIONAL",
-        "atb": "31/12/2026 12:30",
-        "etd": "01/01/2027 01:00"
       },
       {
         "name": "HUA DA 617",
