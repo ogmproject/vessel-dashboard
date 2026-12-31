@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-31T07:00:59+00:00",
+  "generated_at": "2026-12-31T07:30:56+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - EVER BEFIT",
-        "code": "1219-083B / 1219-083B",
-        "atb": "30/12/2026 22:25",
-        "etd": "31/12/2027 13:30",
-        "verified": false
-      },
       {
         "name": "I2 - HONG TAI 656",
         "code": "652N / 652N",
@@ -221,6 +214,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER BEFIT",
+        "berth": "30/12/2026 22:25",
+        "dep": "31/12/2026 14:24"
+      },
       {
         "name": "MSC SPARKLE III",
         "berth": "30/12/2026 07:20",
