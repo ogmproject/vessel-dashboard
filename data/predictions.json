@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:30:55.917478",
+  "generated_at": "2026-12-31T00:00:57.503862",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -255,17 +255,6 @@
       "confidence": "high"
     },
     {
-      "vessel_name": "HONG TAI 656",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-27T14:55:00",
-      "predicted_next_arrival": "2027-01-04T01:12:30",
-      "avg_interval_days": 7.4,
-      "interval_stddev_days": 3.6,
-      "avg_dwelling_hours": 27.8,
-      "visits_recorded": 19,
-      "confidence": "medium"
-    },
-    {
       "vessel_name": "CHENNAI VOYAGER",
       "terminal": "TL",
       "last_arrival": "2026-11-28T20:00:00",
@@ -363,6 +352,17 @@
       "avg_dwelling_hours": 35.9,
       "visits_recorded": 4,
       "confidence": "high"
+    },
+    {
+      "vessel_name": "HONG TAI 656",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-31T06:35:00",
+      "predicted_next_arrival": "2027-01-07T12:06:18.947368",
+      "avg_interval_days": 7.2,
+      "interval_stddev_days": 3.6,
+      "avg_dwelling_hours": 27.8,
+      "visits_recorded": 20,
+      "confidence": "medium"
     },
     {
       "vessel_name": "SINAR SOLO",

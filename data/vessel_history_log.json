@@ -4394,5 +4394,12 @@
     "arrival": "2026-12-30T22:25:00",
     "departure": null,
     "recorded_at": "2026-12-30T15:31:03.052961"
+  },
+  {
+    "vessel_name": "HONG TAI 656",
+    "terminal": "TPS",
+    "arrival": "2026-12-31T06:35:00",
+    "departure": null,
+    "recorded_at": "2026-12-31T00:00:57.503862"
   }
 ]
