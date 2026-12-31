@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:30:49.353814",
+  "generated_at": "2026-12-31T16:00:56.198068",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -527,17 +527,6 @@
       "interval_stddev_days": 2.7,
       "avg_dwelling_hours": 31.6,
       "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "MSC VAIGA III",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-26T14:40:00",
-      "predicted_next_arrival": "2027-01-14T04:05:00",
-      "avg_interval_days": 48.6,
-      "interval_stddev_days": 3.9,
-      "avg_dwelling_hours": 33.0,
-      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
@@ -1153,6 +1142,17 @@
       "avg_interval_days": 43.8,
       "interval_stddev_days": 32.3,
       "avg_dwelling_hours": 16.4,
+      "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "MSC VAIGA III",
+      "terminal": "TPS",
+      "last_arrival": "2026-12-31T22:40:00",
+      "predicted_next_arrival": "2027-02-14T02:16:40",
+      "avg_interval_days": 44.2,
+      "interval_stddev_days": 7.0,
+      "avg_dwelling_hours": 33.0,
       "visits_recorded": 4,
       "confidence": "medium"
     },

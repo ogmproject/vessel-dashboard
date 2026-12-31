@@ -1,11 +1,18 @@
 {
-  "generated_at": "2026-12-31T15:30:49+00:00",
+  "generated_at": "2026-12-31T16:00:56+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - EVER CANDID",
         "code": "0568-094S / 0568-094N",
         "atb": "31/12/2026 20:35",
+        "etd": "01/01/2027 11:00",
+        "verified": false
+      },
+      {
+        "name": "I3 - MSC VAIGA III",
+        "code": "HV649A / HV649A",
+        "atb": "31/12/2026 22:40",
         "etd": "01/01/2027 11:00",
         "verified": false
       },
@@ -18,16 +25,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "MSC VAIGA III",
-        "code": "HV649A / HV649A",
-        "eta": "31/12/2026 21:00",
-        "etd": "01/01/2027 11:00",
-        "openstack": "27/12/2026 03:00",
-        "closeC": "31/12/2026 21:00",
-        "closeD": "01/01/2027 00:00",
-        "verified": false
-      },
       {
         "name": "WHUTTHI BHUM",
         "code": "2649S / 2649N",
