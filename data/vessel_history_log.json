@@ -4401,5 +4401,12 @@
     "arrival": "2026-12-31T06:35:00",
     "departure": null,
     "recorded_at": "2026-12-31T00:00:57.503862"
+  },
+  {
+    "vessel_name": "SIMAG SHANGHAI",
+    "terminal": "TPS",
+    "arrival": "2026-12-31T08:30:00",
+    "departure": null,
+    "recorded_at": "2026-12-31T01:50:40.606824"
   }
 ]
