@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:00:50+00:00",
+  "generated_at": "2026-12-31T20:00:56+00:00",
   "tps": {
     "alongside": [
       {
@@ -245,13 +245,6 @@
         "carrier": "PT. MENTARI MAS MULTIMODA",
         "voyage": "HUA DA 617\t / HUD7003",
         "type": "INTERNATIONAL"
-      },
-      {
-        "name": "455",
-        "code": "456",
-        "carrier": "PT PBM TANTOKARYA UTAMA",
-        "voyage": "ERASMUS JUSTICE / ERJU010",
-        "type": "INTERNATIONAL"
       }
     ],
     "schedule": [
@@ -343,6 +336,14 @@
       }
     ],
     "departed": [
+      {
+        "name": "ERASMUS JUSTICE",
+        "code": "ERJU010",
+        "voyage": "016S         / 016N",
+        "type": "INTERNATIONAL",
+        "atb": "31/12/2026 12:30",
+        "atd": "01/01/2027 02:26"
+      },
       {
         "name": "TIANJIN VOYAGER",
         "code": "TIIN021",

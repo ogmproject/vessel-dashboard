@@ -4413,8 +4413,8 @@
     "vessel_name": "ERASMUS JUSTICE",
     "terminal": "TL",
     "arrival": "2026-12-31T12:30:00",
-    "departure": null,
-    "recorded_at": "2026-12-31T06:01:12.267714"
+    "departure": "2027-01-01T02:26:00",
+    "recorded_at": "2026-12-31T20:00:56.647183"
   },
   {
     "vessel_name": "EVER CANDID",
