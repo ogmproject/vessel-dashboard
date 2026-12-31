@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:30:52+00:00",
+  "generated_at": "2026-12-31T05:01:13+00:00",
   "tps": {
     "alongside": [
       {
@@ -266,8 +266,10 @@
         "etd": "31/12/2026 11:00"
       },
       {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
+        "name": "0127",
+        "code": "0127",
+        "carrier": "PT. TEMAS SHIPPING",
+        "voyage": "TIANJIN VOYAGER / TIIN021",
         "type": "INTERNATIONAL"
       }
     ],
