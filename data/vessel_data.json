@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:59:57+00:00",
+  "generated_at": "2026-12-31T09:01:12+00:00",
   "tps": {
     "alongside": [
       {
@@ -7,6 +7,13 @@
         "code": "652N / 652N",
         "atb": "31/12/2026 06:35",
         "etd": "01/01/2027 10:30",
+        "verified": false
+      },
+      {
+        "name": "I1 - SIMAG SHANGHAI",
+        "code": "2702S / 2702S",
+        "atb": "31/12/2026 08:30",
+        "etd": "31/12/2026 14:30",
         "verified": false
       }
     ],
@@ -207,11 +214,6 @@
       }
     ],
     "movement": [
-      {
-        "name": "SIMAG SHANGHAI",
-        "berth": "31/12/2026 08:30",
-        "dep": "31/12/2026 15:40"
-      },
       {
         "name": "EVER BEFIT",
         "berth": "30/12/2026 22:25",
