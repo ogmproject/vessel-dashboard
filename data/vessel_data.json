@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:00:58+00:00",
+  "generated_at": "2026-12-31T11:30:51+00:00",
   "tps": {
     "alongside": [
       {
@@ -375,17 +375,6 @@
         "carrier": "HEUNG A LINE CO., LTD.",
         "atb": "30/12/2026 12:12",
         "atd": "31/12/2026 12:45"
-      },
-      {
-        "name": "WANTAI",
-        "code": "WANT008",
-        "voyage": "2650S        / 2650N",
-        "type": "INTERNATIONAL",
-        "carrier": "SEA CONSORTIUM PTE LTD",
-        "atb": "29/12/2026 23:02",
-        "atd": "30/12/2026 18:28",
-        "mmsi": "636024258",
-        "imo": "9168207"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
