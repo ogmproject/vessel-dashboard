@@ -4429,5 +4429,12 @@
     "arrival": "2026-12-31T22:40:00",
     "departure": null,
     "recorded_at": "2026-12-31T16:00:56.198068"
+  },
+  {
+    "vessel_name": "HUA DA 617",
+    "terminal": "TL",
+    "arrival": "2026-12-31T23:43:00",
+    "departure": null,
+    "recorded_at": "2026-12-31T17:00:58.077018"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:31:04.225744",
+  "generated_at": "2026-12-31T17:00:58.077018",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -1154,6 +1154,17 @@
       "interval_stddev_days": 7.0,
       "avg_dwelling_hours": 33.0,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "HUA DA 617",
+      "terminal": "TL",
+      "last_arrival": "2026-12-31T23:43:00",
+      "predicted_next_arrival": "2027-02-18T01:53:00",
+      "avg_interval_days": 48.1,
+      "interval_stddev_days": 11.6,
+      "avg_dwelling_hours": 40.2,
+      "visits_recorded": 3,
       "confidence": "medium"
     },
     {
