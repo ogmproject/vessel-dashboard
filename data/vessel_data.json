@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:30:53+00:00",
+  "generated_at": "2026-12-31T06:01:12+00:00",
   "tps": {
     "alongside": [
       {
@@ -257,33 +257,20 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "HEUNG A LINE CO., LTD.",
-        "atb": "30/12/2026 12:12",
-        "etd": "31/12/2026 11:00"
-      },
-      {
-        "name": "0127",
-        "code": "0127",
-        "carrier": "PT. TEMAS SHIPPING",
-        "voyage": "TIANJIN VOYAGER / TIIN021",
-        "type": "INTERNATIONAL"
-      }
-    ],
-    "schedule": [
-      {
         "name": "ERASMUS JUSTICE",
         "code": "ERJU010",
         "voyage": "016S         / 016N",
         "type": "INTERNATIONAL",
-        "etb": "31/12/2026 11:00",
-        "etd": "01/01/2027 00:00",
-        "openstack": "26/12/2026 16:00",
-        "closeC": "31/12/2026 03:00"
+        "atb": "31/12/2026 12:30",
+        "etd": "01/01/2027 00:00"
       },
+      {
+        "name": "ERASMUS JUSTICE",
+        "code": "ERJU010",
+        "type": "INTERNATIONAL"
+      }
+    ],
+    "schedule": [
       {
         "name": "HUA DA 617",
         "code": "HUD7003",
@@ -327,22 +314,22 @@
         "closeC": "03/01/2027 12:00"
       },
       {
-        "name": "ITAL BONUS",
-        "code": "ITBO012",
-        "voyage": "S128         / N128",
-        "type": "INTERNATIONAL",
-        "etb": "04/01/2027 14:00",
-        "etd": "05/01/2027 14:00",
-        "openstack": "30/12/2026 14:00",
-        "closeC": "04/01/2027 09:00"
-      },
-      {
         "name": "COSCO HOUSTON",
         "code": "COHO055",
         "voyage": "146S         / 146N",
         "type": "INTERNATIONAL",
         "etb": "04/01/2027 14:00",
         "etd": "05/01/2027 16:00",
+        "openstack": "30/12/2026 14:00",
+        "closeC": "04/01/2027 09:00"
+      },
+      {
+        "name": "ITAL BONUS",
+        "code": "ITBO012",
+        "voyage": "S128         / N128",
+        "type": "INTERNATIONAL",
+        "etb": "04/01/2027 14:00",
+        "etd": "05/01/2027 14:00",
         "openstack": "30/12/2026 14:00",
         "closeC": "04/01/2027 09:00"
       },
@@ -372,6 +359,15 @@
       }
     ],
     "departed": [
+      {
+        "name": "TIANJIN VOYAGER",
+        "code": "TIIN021",
+        "voyage": "2611S        / 2611N",
+        "type": "INTERNATIONAL",
+        "carrier": "HEUNG A LINE CO., LTD.",
+        "atb": "30/12/2026 12:12",
+        "atd": "31/12/2026 12:45"
+      },
       {
         "name": "WANTAI",
         "code": "WANT008",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:30:54.031894",
+  "generated_at": "2026-12-31T06:01:12.267714",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -97,17 +97,6 @@
       "avg_interval_days": 17.7,
       "interval_stddev_days": 12.6,
       "avg_dwelling_hours": 14.3,
-      "visits_recorded": 4,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "ERASMUS JUSTICE",
-      "terminal": "TL",
-      "last_arrival": "2026-11-28T00:04:00",
-      "predicted_next_arrival": "2026-12-24T14:35:20",
-      "avg_interval_days": 26.6,
-      "interval_stddev_days": 3.7,
-      "avg_dwelling_hours": 11.3,
       "visits_recorded": 4,
       "confidence": "medium"
     },
@@ -992,6 +981,17 @@
       "confidence": "medium"
     },
     {
+      "vessel_name": "ERASMUS JUSTICE",
+      "terminal": "TL",
+      "last_arrival": "2026-12-31T12:30:00",
+      "predicted_next_arrival": "2027-01-28T20:30:00",
+      "avg_interval_days": 28.3,
+      "interval_stddev_days": 4.4,
+      "avg_dwelling_hours": 11.3,
+      "visits_recorded": 5,
+      "confidence": "medium"
+    },
+    {
       "vessel_name": "KMTC INCHEON",
       "terminal": "TPS",
       "last_arrival": "2026-12-26T15:07:00",
@@ -1064,7 +1064,7 @@
       "predicted_next_arrival": "2027-02-01T03:43:00",
       "avg_interval_days": 32.6,
       "interval_stddev_days": 0.6,
-      "avg_dwelling_hours": 25.2,
+      "avg_dwelling_hours": 25.0,
       "visits_recorded": 5,
       "confidence": "high"
     },
