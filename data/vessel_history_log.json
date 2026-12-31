@@ -4415,5 +4415,12 @@
     "arrival": "2026-12-31T12:30:00",
     "departure": null,
     "recorded_at": "2026-12-31T06:01:12.267714"
+  },
+  {
+    "vessel_name": "EVER CANDID",
+    "terminal": "TPS",
+    "arrival": "2026-12-31T20:35:00",
+    "departure": null,
+    "recorded_at": "2026-12-31T14:00:52.734871"
   }
 ]
