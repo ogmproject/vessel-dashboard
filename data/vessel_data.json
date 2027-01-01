@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:00:49+00:00",
+  "generated_at": "2027-01-01T09:31:02+00:00",
   "tps": {
     "alongside": [],
     "schedule": [
@@ -178,6 +178,16 @@
         "verified": false
       },
       {
+        "name": "EVER BEAMY",
+        "code": "1220-084B / 1220-084B",
+        "eta": "06/01/2027 12:00",
+        "etd": "07/01/2027 18:30",
+        "openstack": "01/01/2027 12:00",
+        "closeC": "06/01/2027 06:00",
+        "closeD": "06/01/2027 09:00",
+        "verified": false
+      },
+      {
         "name": "MTT SANDAKAN",
         "code": "84E / 84W",
         "eta": "06/01/2027 20:00",
@@ -185,6 +195,16 @@
         "openstack": "01/01/2027 20:00",
         "closeC": "06/01/2027 14:00",
         "closeD": "06/01/2027 17:00",
+        "verified": false
+      },
+      {
+        "name": "HUA DA 618",
+        "code": "CS2140S / CS2150N",
+        "eta": "07/01/2027 00:00",
+        "etd": "08/01/2027 06:30",
+        "openstack": "02/01/2027 00:00",
+        "closeC": "06/01/2027 18:00",
+        "closeD": "06/01/2027 21:00",
         "verified": false
       }
     ],
@@ -235,10 +255,8 @@
   "teluk_lamong": {
     "alongside": [
       {
-        "name": "0127",
-        "code": "0127",
-        "carrier": "PT. MENTARI MAS MULTIMODA",
-        "voyage": "HUA DA 617\t / HUD7003",
+        "name": "HUA DA 617",
+        "code": "HUD7003",
         "type": "INTERNATIONAL"
       }
     ],
