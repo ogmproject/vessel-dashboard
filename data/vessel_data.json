@@ -1,14 +1,7 @@
 {
-  "generated_at": "2027-01-01T00:31:05+00:00",
+  "generated_at": "2027-01-01T01:00:49+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - EVER CANDID",
-        "code": "0568-094S / 0568-094N",
-        "atb": "31/12/2026 20:35",
-        "etd": "01/01/2027 07:00",
-        "verified": false
-      },
       {
         "name": "I3 - MSC VAIGA III",
         "code": "HV649A / HV649A",
@@ -211,6 +204,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER CANDID",
+        "berth": "31/12/2026 20:35",
+        "dep": "01/01/2027 07:55"
+      },
       {
         "name": "SIMAG SHANGHAI",
         "berth": "31/12/2026 08:30",

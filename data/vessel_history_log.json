@@ -4420,8 +4420,8 @@
     "vessel_name": "EVER CANDID",
     "terminal": "TPS",
     "arrival": "2026-12-31T20:35:00",
-    "departure": null,
-    "recorded_at": "2026-12-31T14:00:52.734871"
+    "departure": "2027-01-01T07:55:00",
+    "recorded_at": "2027-01-01T01:00:49.956863"
   },
   {
     "vessel_name": "MSC VAIGA III",
