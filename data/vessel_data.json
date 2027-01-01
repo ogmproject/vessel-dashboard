@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:01:05+00:00",
+  "generated_at": "2027-01-01T06:01:08+00:00",
   "tps": {
     "alongside": [],
     "schedule": [
@@ -338,15 +338,6 @@
         "type": "INTERNATIONAL",
         "atb": "31/12/2026 12:30",
         "atd": "01/01/2027 02:26"
-      },
-      {
-        "name": "TIANJIN VOYAGER",
-        "code": "TIIN021",
-        "voyage": "2611S        / 2611N",
-        "type": "INTERNATIONAL",
-        "carrier": "HEUNG A LINE CO., LTD.",
-        "atb": "30/12/2026 12:12",
-        "atd": "31/12/2026 12:45"
       }
     ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
