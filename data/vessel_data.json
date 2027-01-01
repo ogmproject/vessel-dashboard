@@ -1,18 +1,16 @@
 {
-  "generated_at": "2027-01-01T10:00:50+00:00",
+  "generated_at": "2027-01-01T10:30:49+00:00",
   "tps": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
-        "name": "EVER BLISS",
+        "name": "I2 - EVER BLISS",
         "code": "1224-118A / 1224-118A",
-        "eta": "01/01/2027 16:00",
+        "atb": "01/01/2027 17:05",
         "etd": "03/01/2027 05:30",
-        "openstack": "27/12/2026 20:00",
-        "closeC": "01/01/2027 14:00",
-        "closeD": "01/01/2027 17:00",
         "verified": false
-      },
+      }
+    ],
+    "schedule": [
       {
         "name": "ES TREASURE",
         "code": "652S / 652S",
