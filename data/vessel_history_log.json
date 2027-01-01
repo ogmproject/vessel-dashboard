@@ -4399,8 +4399,8 @@
     "vessel_name": "HONG TAI 656",
     "terminal": "TPS",
     "arrival": "2026-12-31T06:35:00",
-    "departure": null,
-    "recorded_at": "2026-12-31T00:00:57.503862"
+    "departure": "2027-01-01T11:20:00",
+    "recorded_at": "2027-01-01T04:30:45.997863"
   },
   {
     "vessel_name": "SIMAG SHANGHAI",

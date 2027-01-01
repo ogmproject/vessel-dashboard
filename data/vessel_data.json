@@ -1,15 +1,7 @@
 {
-  "generated_at": "2027-01-01T04:00:54+00:00",
+  "generated_at": "2027-01-01T04:30:45+00:00",
   "tps": {
-    "alongside": [
-      {
-        "name": "I2 - HONG TAI 656",
-        "code": "652N / 652N",
-        "atb": "31/12/2026 06:35",
-        "etd": "01/01/2027 04:00",
-        "verified": false
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "WHUTTHI BHUM",
@@ -197,6 +189,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "HONG TAI 656",
+        "berth": "31/12/2026 06:35",
+        "dep": "01/01/2027 11:20"
+      },
       {
         "name": "MSC VAIGA III",
         "berth": "31/12/2026 22:40",
