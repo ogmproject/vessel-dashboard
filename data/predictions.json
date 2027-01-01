@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:30:41.630172",
+  "generated_at": "2027-01-01T23:00:53.182815",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -143,17 +143,6 @@
       "avg_dwelling_hours": 27.8,
       "visits_recorded": 4,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "EVER OPTIMA",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-29T11:04:00",
-      "predicted_next_arrival": "2026-12-31T20:22:00",
-      "avg_interval_days": 32.4,
-      "interval_stddev_days": 1.6,
-      "avg_dwelling_hours": 18.0,
-      "visits_recorded": 4,
-      "confidence": "high"
     },
     {
       "vessel_name": "KMTC HAIPHONG",
@@ -1078,6 +1067,17 @@
       "avg_dwelling_hours": 21.5,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "EVER OPTIMA",
+      "terminal": "TPS",
+      "last_arrival": "2027-01-02T05:25:00",
+      "predicted_next_arrival": "2027-02-03T22:58:45",
+      "avg_interval_days": 32.7,
+      "interval_stddev_days": 1.5,
+      "avg_dwelling_hours": 18.0,
+      "visits_recorded": 5,
+      "confidence": "high"
     },
     {
       "vessel_name": "HYUNDAI UNITY",
