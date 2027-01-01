@@ -4434,8 +4434,8 @@
     "vessel_name": "HUA DA 617",
     "terminal": "TL",
     "arrival": "2026-12-31T23:43:00",
-    "departure": null,
-    "recorded_at": "2026-12-31T17:00:58.077018"
+    "departure": "2027-01-02T03:55:00",
+    "recorded_at": "2027-01-01T21:00:52.267017"
   },
   {
     "vessel_name": "EVER BLISS",

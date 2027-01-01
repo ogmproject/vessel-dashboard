@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:30:44+00:00",
+  "generated_at": "2027-01-01T21:00:52+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - ES TREASURE",
         "code": "652S / 652S",
         "atb": "01/01/2027 20:20",
-        "etd": "02/01/2027 11:00",
+        "etd": "02/01/2027 10:00",
         "verified": false
       },
       {
@@ -263,13 +263,7 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [
-      {
-        "name": "HUA DA 617",
-        "code": "HUD7003",
-        "type": "INTERNATIONAL"
-      }
-    ],
+    "alongside": [],
     "schedule": [
       {
         "name": "MCC ANDALAS",
@@ -358,7 +352,16 @@
         "closeC": "05/01/2027 21:00"
       }
     ],
-    "departed": [],
+    "departed": [
+      {
+        "name": "HUA DA 617",
+        "code": "HUD7003",
+        "voyage": "014E         / 015W",
+        "type": "INTERNATIONAL",
+        "atb": "31/12/2026 23:43",
+        "atd": "02/01/2027 03:55"
+      }
+    ],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
