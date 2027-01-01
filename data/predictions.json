@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:00:49.198091",
+  "generated_at": "2027-01-01T13:30:43.362584",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -120,17 +120,6 @@
       "interval_stddev_days": 0.1,
       "avg_dwelling_hours": 25.0,
       "visits_recorded": 3,
-      "confidence": "medium"
-    },
-    {
-      "vessel_name": "ES TREASURE",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-22T15:02:00",
-      "predicted_next_arrival": "2026-12-29T05:39:20",
-      "avg_interval_days": 6.6,
-      "interval_stddev_days": 3.8,
-      "avg_dwelling_hours": 28.6,
-      "visits_recorded": 19,
       "confidence": "medium"
     },
     {
@@ -362,6 +351,17 @@
       "interval_stddev_days": 3.4,
       "avg_dwelling_hours": 28.9,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "ES TREASURE",
+      "terminal": "TPS",
+      "last_arrival": "2027-01-01T20:20:00",
+      "predicted_next_arrival": "2027-01-08T15:31:03.157895",
+      "avg_interval_days": 6.8,
+      "interval_stddev_days": 3.7,
+      "avg_dwelling_hours": 28.6,
+      "visits_recorded": 20,
       "confidence": "medium"
     },
     {
