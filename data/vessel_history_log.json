@@ -4427,8 +4427,8 @@
     "vessel_name": "MSC VAIGA III",
     "terminal": "TPS",
     "arrival": "2026-12-31T22:40:00",
-    "departure": null,
-    "recorded_at": "2026-12-31T16:00:56.198068"
+    "departure": "2027-01-01T10:38:00",
+    "recorded_at": "2027-01-01T04:00:54.228698"
   },
   {
     "vessel_name": "HUA DA 617",

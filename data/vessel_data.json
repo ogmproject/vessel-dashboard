@@ -1,14 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:33:25+00:00",
+  "generated_at": "2027-01-01T04:00:54+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I3 - MSC VAIGA III",
-        "code": "HV649A / HV649A",
-        "atb": "31/12/2026 22:40",
-        "etd": "01/01/2027 10:00",
-        "verified": false
-      },
       {
         "name": "I2 - HONG TAI 656",
         "code": "652N / 652N",
@@ -204,6 +197,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "MSC VAIGA III",
+        "berth": "31/12/2026 22:40",
+        "dep": "01/01/2027 10:38"
+      },
       {
         "name": "EVER CANDID",
         "berth": "31/12/2026 20:35",
