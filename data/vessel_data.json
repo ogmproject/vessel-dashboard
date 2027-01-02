@@ -1,7 +1,14 @@
 {
-  "generated_at": "2027-01-02T18:30:54+00:00",
+  "generated_at": "2027-01-02T19:00:48+00:00",
   "tps": {
     "alongside": [
+      {
+        "name": "I4 - SINAR SULAWESI",
+        "code": "108S / 108N",
+        "atb": "03/01/2027 01:40",
+        "etd": "05/01/2027 16:00",
+        "verified": false
+      },
       {
         "name": "I3 - WHUTTHI BHUM",
         "code": "2649S / 2649N",
@@ -18,16 +25,6 @@
       }
     ],
     "schedule": [
-      {
-        "name": "SINAR SULAWESI",
-        "code": "108S / 108N",
-        "eta": "02/01/2027 23:00",
-        "etd": "05/01/2027 16:00",
-        "openstack": "28/12/2026 12:00",
-        "closeC": "02/01/2027 06:00",
-        "closeD": "02/01/2027 09:00",
-        "verified": false
-      },
       {
         "name": "AS CASPRIA",
         "code": "383S / 383N",

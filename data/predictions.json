@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:30:54.687959",
+  "generated_at": "2027-01-02T19:00:48.260579",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -165,17 +165,6 @@
       "avg_dwelling_hours": 22.2,
       "visits_recorded": 4,
       "confidence": "medium"
-    },
-    {
-      "vessel_name": "SINAR SULAWESI",
-      "terminal": "TPS",
-      "last_arrival": "2026-12-25T08:20:00",
-      "predicted_next_arrival": "2027-01-02T23:00:20",
-      "avg_interval_days": 8.6,
-      "interval_stddev_days": 0.7,
-      "avg_dwelling_hours": 39.2,
-      "visits_recorded": 16,
-      "confidence": "high"
     },
     {
       "vessel_name": "EVER BLINK",
@@ -429,6 +418,17 @@
       "avg_dwelling_hours": 19.7,
       "visits_recorded": 4,
       "confidence": "medium"
+    },
+    {
+      "vessel_name": "SINAR SULAWESI",
+      "terminal": "TPS",
+      "last_arrival": "2027-01-03T01:40:00",
+      "predicted_next_arrival": "2027-01-11T16:30:18.750000",
+      "avg_interval_days": 8.6,
+      "interval_stddev_days": 0.7,
+      "avg_dwelling_hours": 39.2,
+      "visits_recorded": 17,
+      "confidence": "high"
     },
     {
       "vessel_name": "STARSHIP VENUS",

@@ -4471,5 +4471,12 @@
     "arrival": "2027-01-03T00:40:00",
     "departure": null,
     "recorded_at": "2027-01-02T18:00:52.083439"
+  },
+  {
+    "vessel_name": "SINAR SULAWESI",
+    "terminal": "TPS",
+    "arrival": "2027-01-03T01:40:00",
+    "departure": null,
+    "recorded_at": "2027-01-02T19:00:48.260579"
   }
 ]
