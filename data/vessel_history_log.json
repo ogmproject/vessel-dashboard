@@ -4457,5 +4457,12 @@
     "arrival": "2027-01-02T05:25:00",
     "departure": null,
     "recorded_at": "2027-01-01T23:00:53.182815"
+  },
+  {
+    "vessel_name": "XIN YAN TAI",
+    "terminal": "TPS",
+    "arrival": "2027-01-02T20:29:00",
+    "departure": null,
+    "recorded_at": "2027-01-02T14:00:47.790879"
   }
 ]
