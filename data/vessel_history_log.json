@@ -4485,5 +4485,12 @@
     "arrival": "2027-01-03T02:55:00",
     "departure": null,
     "recorded_at": "2027-01-02T20:30:42.598318"
+  },
+  {
+    "vessel_name": "MCC ANDALAS",
+    "terminal": "TL",
+    "arrival": "2027-01-03T03:48:00",
+    "departure": null,
+    "recorded_at": "2027-01-02T21:00:59.296622"
   }
 ]

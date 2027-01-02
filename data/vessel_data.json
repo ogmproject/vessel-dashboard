@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:32:17+00:00",
+  "generated_at": "2027-01-02T21:00:59+00:00",
   "tps": {
     "alongside": [
       {
@@ -230,18 +230,23 @@
     "note": "TPS's public page does not label Domestic/International — verify manually."
   },
   "teluk_lamong": {
-    "alongside": [],
-    "schedule": [
+    "alongside": [
       {
         "name": "MCC ANDALAS",
         "code": "MCAN001",
         "type": "INTERNATIONAL",
         "carrier": "PT. MERATUS LINE",
-        "etb": "03/01/2027 02:00",
-        "etd": "03/01/2027 14:00",
-        "openstack": "25/12/2026 12:00",
-        "closeC": "02/01/2027 21:00"
+        "atb": "03/01/2027 03:48",
+        "etd": "03/01/2027 14:00"
       },
+      {
+        "name": "MCC ANDALAS",
+        "code": "MCAN001",
+        "type": "INTERNATIONAL",
+        "carrier": "PT. MERATUS LINE"
+      }
+    ],
+    "schedule": [
       {
         "name": "HMM HARVEST",
         "code": "HMAR009",
@@ -329,16 +334,7 @@
         "closeC": "06/01/2027 19:00"
       }
     ],
-    "departed": [
-      {
-        "name": "HUA DA 617",
-        "code": "HUD7003",
-        "voyage": "014E         / 015W",
-        "type": "INTERNATIONAL",
-        "atb": "31/12/2026 23:43",
-        "atd": "02/01/2027 03:55"
-      }
-    ],
+    "departed": [],
     "note": "Filtered to INTERNATIONAL-labeled vessels only."
   }
 }
