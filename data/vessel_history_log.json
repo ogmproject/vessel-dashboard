@@ -4448,8 +4448,8 @@
     "vessel_name": "ES TREASURE",
     "terminal": "TPS",
     "arrival": "2027-01-01T20:20:00",
-    "departure": null,
-    "recorded_at": "2027-01-01T13:30:43.362584"
+    "departure": "2027-01-02T10:22:00",
+    "recorded_at": "2027-01-02T04:00:49.292351"
   },
   {
     "vessel_name": "EVER OPTIMA",

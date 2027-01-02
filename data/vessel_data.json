@@ -1,14 +1,7 @@
 {
-  "generated_at": "2027-01-02T03:30:47+00:00",
+  "generated_at": "2027-01-02T04:00:49+00:00",
   "tps": {
     "alongside": [
-      {
-        "name": "I4 - ES TREASURE",
-        "code": "652S / 652S",
-        "atb": "01/01/2027 20:20",
-        "etd": "02/01/2027 09:00",
-        "verified": false
-      },
       {
         "name": "I1 - EVER OPTIMA",
         "code": "0508-053S / 0508-053N",
@@ -214,6 +207,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "ES TREASURE",
+        "berth": "01/01/2027 20:20",
+        "dep": "02/01/2027 10:22"
+      },
       {
         "name": "EVER BLISS",
         "berth": "01/01/2027 17:05",
