@@ -1,19 +1,12 @@
 {
-  "generated_at": "2027-01-02T00:30:41+00:00",
+  "generated_at": "2027-01-02T01:00:58+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I4 - ES TREASURE",
         "code": "652S / 652S",
         "atb": "01/01/2027 20:20",
-        "etd": "02/01/2027 10:00",
-        "verified": false
-      },
-      {
-        "name": "I2 - EVER BLISS",
-        "code": "1224-118A / 1224-118A",
-        "atb": "01/01/2027 17:05",
-        "etd": "02/01/2027 06:00",
+        "etd": "02/01/2027 09:00",
         "verified": false
       },
       {
@@ -221,6 +214,11 @@
       }
     ],
     "movement": [
+      {
+        "name": "EVER BLISS",
+        "berth": "01/01/2027 17:05",
+        "dep": "02/01/2027 07:47"
+      },
       {
         "name": "HONG TAI 656",
         "berth": "31/12/2026 06:35",

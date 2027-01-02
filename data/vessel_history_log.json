@@ -4441,8 +4441,8 @@
     "vessel_name": "EVER BLISS",
     "terminal": "TPS",
     "arrival": "2027-01-01T17:05:00",
-    "departure": null,
-    "recorded_at": "2027-01-01T10:30:49.256202"
+    "departure": "2027-01-02T07:47:00",
+    "recorded_at": "2027-01-02T01:00:58.921499"
   },
   {
     "vessel_name": "ES TREASURE",
