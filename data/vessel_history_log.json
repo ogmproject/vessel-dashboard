@@ -4464,5 +4464,12 @@
     "arrival": "2027-01-02T20:29:00",
     "departure": null,
     "recorded_at": "2027-01-02T14:00:47.790879"
+  },
+  {
+    "vessel_name": "WHUTTHI BHUM",
+    "terminal": "TPS",
+    "arrival": "2027-01-03T00:40:00",
+    "departure": null,
+    "recorded_at": "2027-01-02T18:00:52.083439"
   }
 ]
