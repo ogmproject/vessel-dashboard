@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T16:30:48+00:00",
+  "generated_at": "2027-01-02T17:00:48+00:00",
   "tps": {
     "alongside": [
       {
         "name": "I2 - XIN YAN TAI",
         "code": "277S / 277N",
         "atb": "02/01/2027 20:29",
-        "etd": "03/01/2027 18:00",
+        "etd": "03/01/2027 23:00",
         "verified": false
       }
     ],
@@ -34,8 +34,8 @@
       {
         "name": "AS CASPRIA",
         "code": "383S / 383N",
-        "eta": "03/01/2027 04:00",
-        "etd": "04/01/2027 02:00",
+        "eta": "03/01/2027 02:00",
+        "etd": "04/01/2027 00:30",
         "openstack": "27/12/2026 21:00",
         "closeC": "01/01/2027 15:00",
         "closeD": "01/01/2027 18:00",
@@ -192,6 +192,16 @@
         "closeC": "06/01/2027 20:00",
         "closeD": "06/01/2027 23:00",
         "verified": false
+      },
+      {
+        "name": "EVER BLINK",
+        "code": "1225-086A / 1225-086A",
+        "eta": "07/01/2027 08:00",
+        "etd": "08/01/2027 09:30",
+        "openstack": "02/01/2027 08:00",
+        "closeC": "07/01/2027 02:00",
+        "closeD": "07/01/2027 05:00",
+        "verified": false
       }
     ],
     "movement": [
@@ -224,26 +234,6 @@
         "name": "EVER CANDID",
         "berth": "31/12/2026 20:35",
         "dep": "01/01/2027 07:55"
-      },
-      {
-        "name": "SIMAG SHANGHAI",
-        "berth": "31/12/2026 08:30",
-        "dep": "31/12/2026 15:40"
-      },
-      {
-        "name": "EVER BEFIT",
-        "berth": "30/12/2026 22:25",
-        "dep": "31/12/2026 14:24"
-      },
-      {
-        "name": "MSC SPARKLE III",
-        "berth": "30/12/2026 07:20",
-        "dep": "31/12/2026 04:20"
-      },
-      {
-        "name": "CMA CGM SAINTE ANNE",
-        "berth": "29/12/2026 12:30",
-        "dep": "31/12/2026 02:25"
       }
     ],
     "note": "TPS's public page does not label Domestic/International — verify manually."
