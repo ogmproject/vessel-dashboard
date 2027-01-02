@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:01:09.620507",
+  "generated_at": "2027-01-02T20:30:42.598318",
   "predictions": [
     {
       "vessel_name": "JOANNA",
@@ -66,17 +66,6 @@
       "avg_dwelling_hours": 12.7,
       "visits_recorded": 5,
       "confidence": "high"
-    },
-    {
-      "vessel_name": "AS CASPRIA",
-      "terminal": "TPS",
-      "last_arrival": "2026-11-24T07:30:00",
-      "predicted_next_arrival": "2026-12-20T03:00:00",
-      "avg_interval_days": 25.8,
-      "interval_stddev_days": 17.0,
-      "avg_dwelling_hours": 25.5,
-      "visits_recorded": 4,
-      "confidence": "medium"
     },
     {
       "vessel_name": "WAN HAI 376",
@@ -1055,6 +1044,17 @@
       "interval_stddev_days": 3.1,
       "avg_dwelling_hours": 21.5,
       "visits_recorded": 4,
+      "confidence": "medium"
+    },
+    {
+      "vessel_name": "AS CASPRIA",
+      "terminal": "TPS",
+      "last_arrival": "2027-01-03T02:55:00",
+      "predicted_next_arrival": "2027-02-01T10:23:45",
+      "avg_interval_days": 29.3,
+      "interval_stddev_days": 15.9,
+      "avg_dwelling_hours": 25.5,
+      "visits_recorded": 5,
       "confidence": "medium"
     },
     {

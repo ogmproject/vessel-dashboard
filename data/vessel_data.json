@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:01:09+00:00",
+  "generated_at": "2027-01-02T20:30:42+00:00",
   "tps": {
     "alongside": [
       {
@@ -22,19 +22,16 @@
         "atb": "02/01/2027 20:29",
         "etd": "03/01/2027 23:00",
         "verified": false
+      },
+      {
+        "name": "I1 - AS CASPRIA",
+        "code": "383S / 383N",
+        "atb": "03/01/2027 02:55",
+        "etd": "04/01/2027 00:30",
+        "verified": false
       }
     ],
     "schedule": [
-      {
-        "name": "AS CASPRIA",
-        "code": "383S / 383N",
-        "eta": "03/01/2027 02:00",
-        "etd": "04/01/2027 00:30",
-        "openstack": "27/12/2026 21:00",
-        "closeC": "01/01/2027 15:00",
-        "closeD": "01/01/2027 18:00",
-        "verified": false
-      },
       {
         "name": "MSC CORINNA III",
         "code": "HV650A / HV650A",

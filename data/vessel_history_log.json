@@ -4478,5 +4478,12 @@
     "arrival": "2027-01-03T01:40:00",
     "departure": null,
     "recorded_at": "2027-01-02T19:00:48.260579"
+  },
+  {
+    "vessel_name": "AS CASPRIA",
+    "terminal": "TPS",
+    "arrival": "2027-01-03T02:55:00",
+    "departure": null,
+    "recorded_at": "2027-01-02T20:30:42.598318"
   }
 ]
